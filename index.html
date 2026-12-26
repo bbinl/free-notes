@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>তাপ, তাপগতিবিদ্যা ও বিকিরণ | অনার্স ১ম বর্ষ পদার্থবিজ্ঞান</title>
+<title>অনার্স ১ম বর্ষ পদার্থবিজ্ঞান নোটস | হোমপেজ</title>
 <style>
   * {
     box-sizing: border-box;
@@ -19,7 +19,7 @@
   }
 
   .container {
-    max-width: 920px;
+    max-width: 980px;
     margin: 0 auto;
     padding: 32px 24px 48px 24px;
   }
@@ -27,10 +27,10 @@
   header {
     background: #ffffff;
     border-radius: 12px;
-    padding: 24px 28px;
+    padding: 26px 28px;
     border-top: 5px solid #0c4b52;
     box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
-    margin-bottom: 24px;
+    margin-bottom: 26px;
   }
 
   .kicker {
@@ -57,34 +57,37 @@
     color: #0c4b52;
     font-size: 14pt;
     font-weight: 700;
-    margin: 0 0 14px 0;
+    margin: 0 0 16px 0;
     padding-bottom: 6px;
     border-bottom: 2px solid #cbd5e1;
   }
 
   .grid {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
     gap: 16px;
   }
 
   .card {
     background: #ffffff;
     border-radius: 10px;
-    padding: 20px 24px;
+    padding: 20px 22px;
     border: 1px solid #e2e8f0;
-    border-left: 5px solid #0c4b52;
+    border-top: 4px solid #0c4b52;
     box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
   }
 
   .card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(12, 75, 82, 0.1);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(12, 75, 82, 0.1);
   }
 
   .card.upcoming {
-    border-left-color: #94a3b8;
+    border-top-color: #94a3b8;
     opacity: 0.78;
   }
 
@@ -93,21 +96,13 @@
     box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
   }
 
-  .card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-bottom: 8px;
-  }
-
   .badge {
     display: inline-block;
-    font-size: 9.5pt;
+    font-size: 9pt;
     font-weight: 700;
-    padding: 3px 10px;
+    padding: 2px 10px;
     border-radius: 999px;
+    margin-bottom: 8px;
   }
 
   .badge-ready {
@@ -122,73 +117,53 @@
 
   .card-title {
     color: #0c4b52;
-    font-size: 14pt;
+    font-size: 13.5pt;
     font-weight: 700;
-    margin: 0;
+    margin: 0 0 4px 0;
+    line-height: 1.35;
+  }
+
+  .card-code {
+    color: #c96a1c;
+    font-size: 9.8pt;
+    font-weight: 700;
+    margin-bottom: 8px;
   }
 
   .card-desc {
     color: #475569;
-    font-size: 10.8pt;
-    margin: 6px 0 14px 0;
-  }
-
-  .topic-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-bottom: 14px;
-  }
-
-  .tag {
-    background: #f1f5f9;
-    color: #334155;
-    font-size: 9.5pt;
-    padding: 2px 9px;
-    border-radius: 5px;
-    border: 1px solid #e2e8f0;
-  }
-
-  .actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
+    font-size: 10.3pt;
+    margin: 0 0 16px 0;
   }
 
   .btn {
     display: inline-block;
+    text-align: center;
     text-decoration: none;
     font-weight: 700;
     font-size: 10.5pt;
-    padding: 8px 16px;
+    padding: 8px 14px;
     border-radius: 6px;
+    background: #0c4b52;
+    color: #ffffff;
     transition: background-color 0.15s ease;
   }
 
-  .btn-primary {
-    background: #0c4b52;
-    color: #ffffff;
-  }
-
-  .btn-primary:hover {
+  .btn:hover {
     background: #09383e;
   }
 
-  .btn-secondary {
-    background: #fff7ed;
-    color: #c96a1c;
-    border: 1.5px solid #c96a1c;
-  }
-
-  .btn-secondary:hover {
-    background: #ffedd5;
+  .btn-disabled {
+    background: #e2e8f0;
+    color: #64748b;
+    pointer-events: none;
   }
 
   footer {
     text-align: center;
     color: #64748b;
     font-size: 9.8pt;
-    margin-top: 32px;
+    margin-top: 34px;
     padding-top: 16px;
     border-top: 1px solid #e2e8f0;
   }
@@ -197,56 +172,83 @@
 <body>
   <div class="container">
     <header>
-      <div style="margin-bottom: 10px;">
-        <a href="../index.html" style="text-decoration: none; color: #0c4b52; font-weight: 700; font-size: 10.5pt;">&larr; সকল বিষয় (হোমপেজ)</a>
-      </div>
       <div class="kicker">জাতীয় বিশ্ববিদ্যালয় | অনার্স ১ম বর্ষ (পদার্থবিজ্ঞান)</div>
-      <h1>তাপ, তাপগতিবিদ্যা ও বিকিরণ</h1>
-      <p class="subtitle">কোর্স কোড: 212705 — অধ্যায়ভিত্তিক পূর্ণাঙ্গ হ্যান্ডনোট ও পরীক্ষার প্রস্তুতি</p>
+      <h1>সকল বিষয়ের হ্যান্ডনোট ও প্রস্তুতি</h1>
+      <p class="subtitle">বিষয় নির্বাচন করে অধ্যায়ভিত্তিক নোট ও PDF দেখুন</p>
     </header>
 
-    <h2 class="section-title">অধ্যায়সমূহ</h2>
+    <h2 class="section-title">বিষয়সমূহ (Subjects)</h2>
 
     <div class="grid">
-      <!-- Chapter 5 (Ready) -->
+      <!-- Subject 1: Ready -->
       <div class="card">
-        <div class="card-header">
-          <h3 class="card-title">অধ্যায় ৫: তাপগতিবিদ্যার দ্বিতীয় সূত্র ও এনট্রপি</h3>
-          <span class="badge badge-ready">সম্পূর্ণ নোট প্রস্তুত</span>
+        <div>
+          <span class="badge badge-ready">নোট প্রস্তুত (অধ্যায় ৫)</span>
+          <h3 class="card-title">তাপ, তাপগতিবিদ্যা ও বিকিরণ</h3>
+          <div class="card-code">কোর্স কোড: 212705 (Heat &amp; Thermodynamics)</div>
+          <p class="card-desc">তাপগতিবিদ্যার দ্বিতীয় সূত্র, কার্ণো চক্র, কার্নোর উপপাদ্য, কর্মদক্ষতা, এনট্রপি ও পরীক্ষার প্রস্তুতি।</p>
         </div>
-        <p class="card-desc">
-          ক্লাস ১ থেকে ৭ পর্যন্ত সকল প্রতিপাদন, চিত্রসহ কার্নোর উপপাদ্য, কর্মদক্ষতা, এনট্রপির ভৌত তাৎপর্য, ক্লসিয়াস-ক্ল্যাপেরন সমীকরণ এবং ক, খ, গ বিভাগের চূড়ান্ত পরীক্ষার প্রস্তুতি।
-        </p>
-        <div class="topic-tags">
-          <span class="tag">প্রত্যাবর্তী ও অপ্রত্যাবর্তী প্রক্রিয়া</span>
-          <span class="tag">কার্ণো চক্র ও কৃতকাজ</span>
-          <span class="tag">কার্নোর উপপাদ্য</span>
-          <span class="tag">কর্মদক্ষতা (η)</span>
-          <span class="tag">এনট্রপির ভৌত তাৎপর্য</span>
-          <span class="tag">আদর্শ গ্যাসের এনট্রপি</span>
-          <span class="tag">ক্লসিয়াস-ক্ল্যাপেরন সমীকরণ</span>
-          <span class="tag">ক, খ, গ বিভাগ + সূত্রাবলি</span>
-        </div>
-        <div class="actions">
-          <a class="btn btn-primary" href="Heat_Thermodynamics_Chapter5_Notes.html">ওয়েব নোট পড়ুন (HTML)</a>
-          <a class="btn btn-secondary" href="Heat_Thermodynamics_Chapter5_Notes.pdf" target="_blank">PDF দেখুন / ডাউনলোড</a>
-        </div>
+        <a class="btn" href="তাপ,%20তাপগতিবিদ্যা%20ও%20বিকিরণ/index.html">অধ্যায়সমূহ দেখুন &rarr;</a>
       </div>
 
-      <!-- Other Chapters (Placeholder) -->
+      <!-- Subject 2 -->
       <div class="card upcoming">
-        <div class="card-header">
-          <h3 class="card-title">অন্যান্য অধ্যায়সমূহ (অধ্যায় ১ – ৪ ও ৬)</h3>
+        <div>
           <span class="badge badge-soon">শীঘ্রই আসছে</span>
+          <h3 class="card-title">বলবিদ্যা (Mechanics)</h3>
+          <div class="card-code">পদার্থবিজ্ঞান (মেজর)</div>
+          <p class="card-desc">অধ্যায়ভিত্তিক হ্যান্ডনোট ও গাণিতিক সমাধান শীঘ্রই যুক্ত হবে।</p>
         </div>
-        <p class="card-desc" style="margin-bottom: 0;">
-          পরবর্তী অধ্যায়গুলোর নোট তৈরি হলে এখানে একইভাবে লিংক যুক্ত করা হবে।
-        </p>
+        <span class="btn btn-disabled">প্রস্তুত হচ্ছে</span>
+      </div>
+
+      <!-- Subject 3 -->
+      <div class="card upcoming">
+        <div>
+          <span class="badge badge-soon">শীঘ্রই আসছে</span>
+          <h3 class="card-title">পদার্থের ধর্ম, তরঙ্গ ও স্পন্দন</h3>
+          <div class="card-code">Properties of Matter, Waves &amp; Oscillations</div>
+          <p class="card-desc">অধ্যায়ভিত্তিক হ্যান্ডনোট ও গাণিতিক সমাধান শীঘ্রই যুক্ত হবে।</p>
+        </div>
+        <span class="btn btn-disabled">প্রস্তুত হচ্ছে</span>
+      </div>
+
+      <!-- Subject 4 -->
+      <div class="card upcoming">
+        <div>
+          <span class="badge badge-soon">শীঘ্রই আসছে</span>
+          <h3 class="card-title">মৌলিক পরিসংখ্যান (Statistics)</h3>
+          <div class="card-code">নন-মেজর</div>
+          <p class="card-desc">অধ্যায়ভিত্তিক হ্যান্ডনোট ও গাণিতিক সমাধান শীঘ্রই যুক্ত হবে।</p>
+        </div>
+        <span class="btn btn-disabled">প্রস্তুত হচ্ছে</span>
+      </div>
+
+      <!-- Subject 5 -->
+      <div class="card upcoming">
+        <div>
+          <span class="badge badge-soon">শীঘ্রই আসছে</span>
+          <h3 class="card-title">ক্যালকুলাস ১ (Calculus 1)</h3>
+          <div class="card-code">নন-মেজর গণিত</div>
+          <p class="card-desc">অধ্যায়ভিত্তিক হ্যান্ডনোট ও গাণিতিক সমাধান শীঘ্রই যুক্ত হবে।</p>
+        </div>
+        <span class="btn btn-disabled">প্রস্তুত হচ্ছে</span>
+      </div>
+
+      <!-- Subject 6 -->
+      <div class="card upcoming">
+        <div>
+          <span class="badge badge-soon">শীঘ্রই আসছে</span>
+          <h3 class="card-title">রসায়ন ১ (Chemistry 1)</h3>
+          <div class="card-code">নন-মেজর রসায়ন</div>
+          <p class="card-desc">অধ্যায়ভিত্তিক হ্যান্ডনোট ও গাণিতিক সমাধান শীঘ্রই যুক্ত হবে।</p>
+        </div>
+        <span class="btn btn-disabled">প্রস্তুত হচ্ছে</span>
       </div>
     </div>
 
     <footer>
-      তাপ, তাপগতিবিদ্যা ও বিকিরণ (212705) &bull; অনার্স ১ম বর্ষ পদার্থবিজ্ঞান নোটস
+      অনার্স ১ম বর্ষ পদার্থবিজ্ঞান &bull; হ্যান্ডনোট সংগ্রহশালা
     </footer>
   </div>
 </body>
