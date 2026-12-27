@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<title>পদার্থের ধর্ম, তরঙ্গ ও স্পন্দন | অধ্যায় ৩</title>
+<style>
+  @page {
+    size: A4;
+    margin: 11mm 12mm 12mm 12mm;
+    @bottom-left {
+      content: "পদার্থের ধর্ম, তরঙ্গ ও স্পন্দন | অধ্যায় ৩";
+      font-family: 'Kalpurush', 'Siyam Rupali', 'Nirmala UI', sans-serif;
+      font-size: 8.5pt;
+      color: #64748b;
+    }
+    @bottom-right {
+      content: "পৃষ্ঠা " counter(page) " / " counter(pages);
+      font-family: 'Kalpurush', 'Siyam Rupali', 'Nirmala UI', sans-serif;
+      font-size: 8.5pt;
+      color: #64748b;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Kalpurush', 'Siyam Rupali', 'Nirmala UI', sans-serif;
+    font-size: 11.5pt;
+    line-height: 1.6;
+    color: #1e293b;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 28px 36px;
+    background: #ffffff;
+  }
+
+  @media print {
+    body {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      font-size: 10.4pt;
+      line-height: 1.48;
+    }
+    .screen-only-nav {
+      display: none !important;
+    }
+    .class-box {
+      padding: 6px 12px !important;
+      margin-bottom: 6px !important;
+    }
+    .highlight-box, .math-block, .final-eq-box {
+      padding: 6px 12px !important;
+      margin: 5px 0 !important;
+    }
+    table.diff-table th, table.diff-table td {
+      padding: 4px 7px !important;
+      font-size: 9.4pt !important;
+    }
+    .class-box, .question-heading {
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .class-box, .fig-col, .highlight-box, .math-block, .final-eq-box, table.diff-table tr {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .class-box, .fig-col, .highlight-box, .math-block {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+  }
+
+  .header-kicker {
+    color: #c96a1c;
+    font-weight: 700;
+    font-size: 10.5pt;
+    margin-bottom: 2px;
+  }
+
+  .header-title {
+    color: #0c4b52;
+    font-size: 23pt;
+    font-weight: 700;
+    margin: 0 0 2px 0;
+    line-height: 1.25;
+  }
+
+  .header-subtitle {
+    color: #334155;
+    font-size: 13pt;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+  }
+
+  .header-divider {
+    border: none;
+    border-top: 2px solid #0c4b52;
+    margin: 0 0 14px 0;
+  }
+
+  .class-box {
+    background-color: #f1f5f9;
+    border-left: 4px solid #0c4b52;
+    border-radius: 6px;
+    padding: 9px 14px;
+    margin-bottom: 12px;
+  }
+
+  .class-title {
+    color: #0c4b52;
+    font-size: 13pt;
+    font-weight: 700;
+    margin: 0 0 2px 0;
+  }
+
+  .class-link {
+    font-size: 10.5pt;
+    color: #334155;
+    margin: 0;
+  }
+
+  .question-heading {
+    color: #0c4b52;
+    font-size: 12.2pt;
+    font-weight: 700;
+    margin: 10px 0 8px 0;
+  }
+
+  .two-col {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 8px;
+  }
+
+  .two-col .text-col {
+    flex: 1.2;
+  }
+
+  .two-col .fig-col {
+    flex: 0.85;
+    text-align: center;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 8px;
+  }
+
+  .fig-caption {
+    font-size: 9.8pt;
+    font-weight: 700;
+    color: #0c4b52;
+    margin-top: 4px;
+  }
+
+  .highlight-box {
+    background: #fff7ed;
+    border-left: 4px solid #c96a1c;
+    border-radius: 5px;
+    padding: 9px 14px;
+    margin: 8px 0;
+  }
+
+  .highlight-title {
+    color: #9a3412;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .math-block {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 9px 14px;
+    margin: 8px 0;
+  }
+
+  .frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 3px;
+    line-height: 1.15;
+    font-size: 10.5pt;
+  }
+
+  .frac .num {
+    border-bottom: 1.2px solid #1e293b;
+    padding: 0 4px 2px 4px;
+  }
+
+  .frac .den {
+    padding: 2px 4px 0 4px;
+  }
+
+  .final-eq-box {
+    background: #ecfeff;
+    border: 1.5px solid #0c4b52;
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Cambria Math', 'Times New Roman', 'Kalpurush', serif;
+    font-size: 11.5pt;
+    font-weight: 600;
+  }
+
+  .eq-num {
+    color: #c96a1c;
+    font-weight: 700;
+    font-family: 'Kalpurush', sans-serif;
+  }
+
+  .page-break {
+    page-break-before: auto;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1.5px dashed #cbd5e1;
+  }
+
+  .m {
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+    font-style: italic;
+  }
+
+  .m-norm {
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+    font-style: normal;
+  }
+
+  ul.clean-list, ol.clean-list {
+    padding-left: 20px;
+    margin: 4px 0 8px 0;
+  }
+
+  ul.clean-list li, ol.clean-list li {
+    margin-bottom: 5px;
+  }
+
+  table.diff-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0 8px 0;
+    font-size: 10.2pt;
+  }
+
+  table.diff-table th {
+    background-color: #0c4b52;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 7px 10px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+  }
+
+  table.diff-table td {
+    padding: 6px 9px;
+    border: 1px solid #cbd5e1;
+    vertical-align: top;
+  }
+
+  table.diff-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+  }
+
+  table.diff-table td.num {
+    text-align: center;
+    font-weight: 700;
+    color: #0c4b52;
+    width: 48px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="screen-only-nav" style="margin-bottom: 14px;">
+    <a href="index.html" style="text-decoration: none; color: #0c4b52; font-weight: 700; font-size: 10.5pt; background: #f1f5f9; padding: 6px 12px; border-radius: 6px; border: 1px solid #cbd5e1;">&larr; অধ্যায়সমূহ</a>
+  </div>
+
+  <!-- ==================== HEADER ==================== -->
+  <div class="header-kicker">অনার্স ১ম বর্ষ | পদার্থবিজ্ঞান (কোর্স কোড: 212703)</div>
+  <h1 class="header-title">পদার্থের ধর্ম, তরঙ্গ ও স্পন্দন</h1>
+  <div class="header-subtitle">অধ্যায় ৩: পৃষ্ঠটান (Surface Tension)</div>
+  <hr class="header-divider" />
+
+  <!-- ==================== CLASS 1 ==================== -->
+  <div class="class-box">
+    <div class="class-title">ক্লাস ১ — আণবিক তত্ত্বের সাহায্যে পৃষ্ঠটানের ব্যাখ্যা</div>
+    <p class="class-link">টপিক: সংশক্তি ও আসঞ্জন বল, আণবিক পাল্লা, প্রভাব গোলক এবং পৃষ্ঠটানের উদ্ভব (রচনামূলক)</p>
+  </div>
+
+  <div class="question-heading">প্রশ্ন: পৃষ্ঠটানের আণবিক তত্ত্বটি ব্যাখ্যা করো।</div>
+
+  <div class="math-block">
+    <strong style="color: #0c4b52;">১. ল্যাপ্লাসের আণবিক তত্ত্ব ও মৌলিক ধারণা:</strong>
+    <p style="margin: 4px 0 6px 0;">
+      বিজ্ঞানী ল্যাপ্লাস আণবিক আকর্ষণের সাহায্যে পৃষ্ঠটান ব্যাখ্যা করেন বলে একে <strong>ল্যাপ্লাসের আণবিক তত্ত্ব</strong> বলা হয়। এর মূল ভিত্তি হলো দুটি আণবিক বল ও প্রভাব গোলক:
+    </p>
+    <ul class="clean-list" style="margin-bottom: 2px;">
+      <li><strong>সংশক্তি বল (Cohesive Force):</strong> একই পদার্থের অণুগুলোর (যেমন: তরলের কণাসমূহের) নিজেদের মধ্যকার পারস্পরিক আকর্ষণ বল।</li>
+      <li><strong>আসঞ্জন বল (Adhesive Force):</strong> একটি তরলের সাথে ভিন্ন কোনো পদার্থের (যেমন: বাতাস বা কঠিন পাত্রের) অণুগুলোর মধ্যকার আকর্ষণ বল। <em>(তরলের সংশক্তি বল বাতাসের সাথে আসঞ্জন বলের চেয়ে অনেক বড় হয়।)</em></li>
+      <li><strong>প্রভাব গোলক (Sphere of Influence):</strong> কোনো কণাকে কেন্দ্র করে কল্পিত যে গোলকের ভেতরের অন্য কণাগুলো একে আকর্ষণ করতে পারে (এবং বাইরের কণাগুলো আকর্ষণ করতে পারে না), তাকে প্রভাব গোলক বলে।</li>
+    </ul>
+  </div>
+
+  <div class="two-col" style="margin-top: 8px;">
+    <div class="text-col">
+      <strong style="color: #0c4b52;">২. চারটি কণার (<span class="m">A, B, C, D</span>) ওপর বলের বিশ্লেষণ:</strong>
+      <p style="margin: 4px 0 6px 0;">
+        ধরি, একটি পাত্রে কিছু তরল (পানি) আছে। এই ব্যবস্থায় চারটি কণা বিবেচনা করি—একদম ভেতরে <span class="m">A</span>, উপরি-তলের কাছাকাছি কিন্তু ভেতরে <span class="m">B</span>, ঠিক উপরি-তলে <span class="m">C</span> এবং তরলের বাইরে বাতাসে <span class="m">D</span>:
+      </p>
+      <ol class="clean-list" style="margin-bottom: 2px;">
+        <li>
+          <strong>কণা <span class="m">A</span> (তরলের গভীরে):</strong> এর প্রভাব গোলকের ভেতরের সব কণাই তরলের কণা। ফলে চারদিকে সমান <strong>সংশক্তি বল</strong> কাজ করে এবং প্রতিটি টান তার বিপরীত টানকে নাকচ করে দেয়। তাই <span class="m">A</span> কণার ওপর <strong>মোট লব্ধি বল শূন্য (<span class="m">F</span> = 0)</strong> এবং এটি স্থির থাকে।
+        </li>
+        <li>
+          <strong>কণা <span class="m">B</span> (উপরি-তলের নিচে):</strong> এর প্রভাব গোলকও সম্পূর্ণ তরলের ভেতরে অবস্থিত। আগের মতোই চারদিকের সংশক্তি বল পরস্পরকে নাকচ করে দেয়, ফলে <span class="m">B</span> কণার ওপরও <strong>মোট লব্ধি বল শূন্য (<span class="m">F</span> = 0)</strong>।
+        </li>
+        <li>
+          <strong>কণা <span class="m">C</span> (ঠিক তরলের উপরি-তলে):</strong> এর প্রভাব গোলকের নিচের অর্ধেক তরলে এবং উপরের অর্ধেক বাতাসে থাকে। নিচের তরলের কণাগুলো একে নিচের দিকে প্রবল <strong>সংশক্তি বলে</strong> টানে, আর উপরের বাতাসের কণাগুলো উপরের দিকে অতি দুর্বল <strong>আসঞ্জন বলে</strong> টানে। যেহেতু সংশক্তি বল &gt; আসঞ্জন বল, তাই <span class="m">C</span> কণা <strong>তরলের ভেতরের দিকে (নিচের দিকে) একটি নিট লব্ধি বল (<span class="m">F</span>)</strong> অনুভব করে।
+        </li>
+        <li>
+          <strong>কণা <span class="m">D</span> (তরলের বাইরে বাতাসে):</strong> এটি সম্পূর্ণ বাতাসে অবস্থিত এবং মুক্ত গ্যাসীয় কণার মতো চলাচল করে; তরলের সাথে এর কোনো সম্পর্ক নেই।
+        </li>
+      </ol>
+    </div>
+    <div class="fig-col">
+      <svg viewBox="0 0 265 270" width="100%" height="248" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-down" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c96a1c" />
+          </marker>
+          <marker id="arr-small" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+        </defs>
+
+        <!-- Container -->
+        <polyline points="20,62 20,254 245,254 245,62" fill="none" stroke="#334155" stroke-width="2.2" />
+
+        <!-- Liquid body -->
+        <rect x="21" y="94" width="223" height="159" fill="#ecfeff" />
+        <!-- Free surface -->
+        <line x1="21" y1="94" x2="244" y2="94" stroke="#0c4b52" stroke-width="2" />
+        <text x="238" y="88" text-anchor="end" font-size="9.5" font-weight="bold" fill="#0c4b52">তরল পৃষ্ঠ</text>
+        <text x="42" y="84" font-size="9.5" fill="#64748b">বাতাস</text>
+
+        <!-- Molecule D (in air, completely outside) -->
+        <circle cx="105" cy="34" r="24" fill="#f8fafc" stroke="#64748b" stroke-width="1.3" stroke-dasharray="3,2" />
+        <circle cx="105" cy="34" r="3.5" fill="#64748b" />
+        <text x="112" y="30" font-size="11" font-weight="bold" fill="#334155">D</text>
+
+        <!-- Molecule C (on free surface) -->
+        <circle cx="188" cy="94" r="28" fill="#fff7ed" fill-opacity="0.45" stroke="#c96a1c" stroke-width="1.5" stroke-dasharray="3,2" />
+        <circle cx="188" cy="94" r="3.5" fill="#c96a1c" />
+        <text x="195" y="87" font-size="11" font-weight="bold" fill="#9a3412">C</text>
+        <!-- Weak upward adhesive arrows -->
+        <line x1="188" y1="90" x2="188" y2="75" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr-small)" />
+        <!-- Strong downward resultant F -->
+        <line x1="188" y1="98" x2="188" y2="136" stroke="#c96a1c" stroke-width="2.3" marker-end="url(#arr-down)" />
+        <text x="195" y="135" font-size="10.5" font-style="italic" font-weight="bold" fill="#c96a1c">F</text>
+
+        <!-- Molecule B (just below surface, sphere fully inside) -->
+        <circle cx="110" cy="138" r="28" fill="#ffffff" fill-opacity="0.55" stroke="#0c4b52" stroke-width="1.5" stroke-dasharray="3,2" />
+        <circle cx="110" cy="138" r="3.5" fill="#0c4b52" />
+        <text x="117" y="132" font-size="11" font-weight="bold" fill="#0c4b52">B</text>
+        <line x1="110" y1="134" x2="110" y2="118" stroke="#0c4b52" stroke-width="1.2" marker-end="url(#arr-small)" />
+        <line x1="110" y1="142" x2="110" y2="158" stroke="#0c4b52" stroke-width="1.2" marker-end="url(#arr-small)" />
+        <line x1="106" y1="138" x2="90" y2="138" stroke="#0c4b52" stroke-width="1.2" marker-end="url(#arr-small)" />
+        <line x1="114" y1="138" x2="130" y2="138" stroke="#0c4b52" stroke-width="1.2" marker-end="url(#arr-small)" />
+
+        <!-- Molecule A (deep inside liquid) -->
+        <circle cx="68" cy="204" r="28" fill="#ffffff" fill-opacity="0.55" stroke="#0c4b52" stroke-width="1.5" stroke-dasharray="3,2" />
+        <circle cx="68" cy="204" r="3.5" fill="#0c4b52" />
+        <text x="75" y="198" font-size="11" font-weight="bold" fill="#0c4b52">A</text>
+        <line x1="68" y1="200" x2="68" y2="184" stroke="#0c4b52" stroke-width="1.2" marker-end="url(#arr-small)" />
+        <line x1="68" y1="208" x2="68" y2="224" stroke="#0c4b52" stroke-width="1.2" marker-end="url(#arr-small)" />
+        <line x1="64" y1="204" x2="48" y2="204" stroke="#0c4b52" stroke-width="1.2" marker-end="url(#arr-small)" />
+        <line x1="72" y1="204" x2="88" y2="204" stroke="#0c4b52" stroke-width="1.2" marker-end="url(#arr-small)" />
+
+        <text x="155" y="242" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0c4b52">A ও B-তে লব্ধি বল F = 0</text>
+      </svg>
+      <div class="fig-caption">চিত্র: ল্যাপ্লাসের আণবিক তত্ত্ব (<span class="m">A, B, C, D</span> কণা)</div>
+    </div>
+  </div>
+
+  <div class="highlight-box">
+    <div class="highlight-title">৩. পৃষ্ঠটানের উদ্ভব (উপসংহার):</div>
+    তরলের উপরি-তলে <span class="m">C</span>-এর মতো কোটি কোটি কণা অবস্থান করে। এই প্রতিটি কণাই নিচের দিকে (তরলের ভেতরের দিকে) একটি নিট আকর্ষণ বল <span class="m">F</span> অনুভব করে। পৃষ্ঠের সকল কণার ওপর এই নিম্নমুখী লব্ধি বলের সম্মিলিত প্রভাবেই তরলের মুক্ততলে একটি অভ্যন্তরীণ টানের সৃষ্টি হয়—যাকে <strong>পৃষ্ঠটান</strong> বলে।
+  </div>
+
+  <!-- ==================== CLASS 2 ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box">
+    <div class="class-title">ক্লাস ২ — পৃষ্ঠটান ও পৃষ্ঠশক্তির মধ্যে সম্পর্ক</div>
+    <p class="class-link">টপিক: তারের ফ্রেম ও সাবানের পর্দার সাহায্যে প্রমাণ করো যে, তরলের পৃষ্ঠটান = পৃষ্ঠশক্তি (<span class="m">T = E</span>)</p>
+  </div>
+
+  <div class="question-heading">প্রশ্ন: তরলের পৃষ্ঠটান ও পৃষ্ঠশক্তির মধ্যে সম্পর্ক স্থাপন করো।</div>
+
+  <div class="two-col">
+    <div class="text-col">
+      <p style="margin: 0 0 6px 0;">
+        <strong>উত্তর:</strong> মনে করি, <span class="m-norm">ABCD</span> একটি ক্ষুদ্র আয়তাকার তারের ফ্রেম। যার <span class="m-norm">AB</span>, <span class="m-norm">AC</span> ও <span class="m-norm">BD</span> বাহুগুলো স্থির, কিন্তু <span class="m-norm">CD</span> বাহু ভেতরে বা বাইরের দিকে চলাচল করতে পারে।
+      </p>
+      <p style="margin: 0 0 6px 0;">
+        এই ফ্রেমকে সাবান পানিতে ডুবিয়ে তুলে আনলে <span class="m-norm">ABCD</span> আকারের একটি সাবানের পর্দা তৈরি হয়। <span class="m-norm">CD</span> বাহুটি পৃষ্ঠটানের জন্য ভেতরের দিকে চলে যেতে চায়।
+      </p>
+      <p style="margin: 0;">
+        যদি <span class="m-norm">CD</span> বাহুর দৈর্ঘ্য <span class="m">l</span> এবং তরলের পৃষ্ঠটান <span class="m">T</span> হয়, তবে পর্দাটির <strong>দুটি মুক্ত পৃষ্ঠ</strong> (উপরের ও নিচের পৃষ্ঠ) থাকায় মোট কার্যকর দৈর্ঘ্য হবে <span class="m">2l</span>।
+      </p>
+    </div>
+    <div class="fig-col" style="flex: 0.78;">
+      <svg viewBox="0 0 250 160" width="100%" height="145" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-l" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+          <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c96a1c" />
+          </marker>
+        </defs>
+
+        <!-- Soap film ABCD -->
+        <rect x="46" y="34" width="114" height="88" fill="#ccfbf1" opacity="0.65" />
+        <!-- Extended strip CD D'C' -->
+        <rect x="160" y="34" width="38" height="88" fill="#fff7ed" opacity="0.75" />
+
+        <!-- Wire frame (extended tracks) -->
+        <polyline points="46,34 216,34" fill="none" stroke="#334155" stroke-width="2" />
+        <polyline points="46,122 216,122" fill="none" stroke="#334155" stroke-width="2" />
+        <line x1="46" y1="34" x2="46" y2="122" stroke="#334155" stroke-width="2.2" />
+
+        <!-- Movable bar CD -->
+        <line x1="160" y1="31" x2="160" y2="125" stroke="#0c4b52" stroke-width="2.6" />
+        <!-- New position C'D' -->
+        <line x1="198" y1="31" x2="198" y2="125" stroke="#c96a1c" stroke-width="2" stroke-dasharray="4,3" />
+
+        <!-- Surface tension arrows pulling CD inward -->
+        <line x1="158" y1="54" x2="132" y2="54" stroke="#0c4b52" stroke-width="1.5" marker-end="url(#arr-l)" />
+        <line x1="158" y1="78" x2="132" y2="78" stroke="#0c4b52" stroke-width="1.5" marker-end="url(#arr-l)" />
+        <line x1="158" y1="102" x2="132" y2="102" stroke="#0c4b52" stroke-width="1.5" marker-end="url(#arr-l)" />
+
+        <!-- Length l indicator -->
+        <line x1="28" y1="34" x2="28" y2="122" stroke="#0c4b52" stroke-width="1.3" />
+        <line x1="23" y1="34" x2="33" y2="34" stroke="#0c4b52" stroke-width="1.3" />
+        <line x1="23" y1="122" x2="33" y2="122" stroke="#0c4b52" stroke-width="1.3" />
+        <text x="16" y="82" font-size="12" font-style="italic" font-weight="bold" fill="#0c4b52">l</text>
+
+        <!-- Displacement x -->
+        <line x1="162" y1="78" x2="195" y2="78" stroke="#c96a1c" stroke-width="1.6" marker-end="url(#arr-r)" />
+        <text x="178" y="71" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="bold" fill="#c96a1c">x</text>
+
+        <!-- Vertex labels -->
+        <text x="41" y="25" font-size="11" font-weight="bold">A</text>
+        <text x="41" y="139" font-size="11" font-weight="bold">B</text>
+        <text x="155" y="25" font-size="11" font-weight="bold" fill="#0c4b52">C</text>
+        <text x="155" y="139" font-size="11" font-weight="bold" fill="#0c4b52">D</text>
+        <text x="193" y="25" font-size="11" font-weight="bold" fill="#9a3412">C&prime;</text>
+        <text x="193" y="139" font-size="11" font-weight="bold" fill="#9a3412">D&prime;</text>
+      </svg>
+      <div class="fig-caption">চিত্র: তারের ফ্রেমে সাবানের পর্দা</div>
+    </div>
+  </div>
+
+  <div class="math-block" style="line-height: 1.8;">
+    <div>
+      আমরা জানি, &nbsp;
+      <span class="m">T</span> = <span class="frac"><span class="num"><span class="m">F</span></span><span class="den">2<span class="m">l</span></span></span>
+      &nbsp; <em>[দুটি পৃষ্ঠের জন্য]</em>
+      &nbsp;&nbsp;&rArr;&nbsp;&nbsp;
+      <strong><span class="m">F</span> = 2<span class="m">lT</span></strong>
+    </div>
+    <div style="margin-top: 4px;">
+      <span class="m-norm">CD</span>-কে স্থির রাখতে হলে সমপরিমাণ বল (<span class="m">F</span> = 2<span class="m">lT</span>) বিপরীত দিকে প্রয়োগ করতে হবে। <span class="m-norm">CD</span>-কে <span class="m">x</span> দূরত্বে <span class="m-norm">C&prime;D&prime;</span> অবস্থানে নিয়ে যেতে কৃতকাজ:
+    </div>
+    <div style="margin-left: 24px;">
+      <span class="m">W</span> = বল &times; সরণ = <span class="m">F</span> &times; <span class="m">x</span> = <strong>2<span class="m">lTx</span></strong>
+    </div>
+    <div style="margin-top: 4px;">
+      এক্ষেত্রে উভয় তল মিলে তরল পৃষ্ঠের ক্ষেত্রফল বৃদ্ধি: &nbsp; <strong><span class="m">&Delta;A</span> = 2<span class="m">lx</span></strong>
+    </div>
+    <div style="margin-top: 4px;">
+      আমরা জানি, পৃষ্ঠশক্তি: &nbsp;
+      <span class="m">E</span> = <span class="frac"><span class="num"><span class="m">W</span></span><span class="den"><span class="m">&Delta;A</span></span></span>
+      = <span class="frac"><span class="num">2<span class="m">lTx</span></span><span class="den">2<span class="m">lx</span></span></span>
+      = <span class="m">T</span>
+    </div>
+  </div>
+
+  <div class="final-eq-box">
+    <span>&there4; <span class="m">E</span> = <span class="m">T</span> &nbsp;&nbsp;&nbsp; অর্থাৎ, তরলের পৃষ্ঠটান = পৃষ্ঠশক্তি</span>
+    <span class="eq-num">——— (প্রমাণিত)</span>
+  </div>
+
+  <div class="highlight-box" style="margin-top: 10px;">
+    <div class="highlight-title">গুরুত্বপূর্ণ অতিরিক্ত তথ্য (ক ও খ বিভাগের জন্য):</div>
+    <ul class="clean-list" style="margin-bottom: 2px;">
+      <li><strong>সংজ্ঞা, একক ও মাত্রা:</strong> পৃষ্ঠের একক দৈর্ঘ্যে লম্বভাবে ক্রিয়াশীল বলকে <strong>পৃষ্ঠটান</strong> (<span class="m">T = F/L</span>, একক: <span class="m-norm">N&middot;m<sup>&minus;1</sup></span>) এবং একক ক্ষেত্রফল বৃদ্ধিতে কৃতকাজকে <strong>পৃষ্ঠশক্তি</strong> (<span class="m">E = W/&Delta;A</span>, একক: <span class="m-norm">J&middot;m<sup>&minus;2</sup></span>) বলে। উভয়েরই মাত্রা <strong><span class="m-norm">[MT<sup>&minus;2</sup>]</span></strong>।</li>
+      <li><strong>সতর্কতা (মুক্ত পৃষ্ঠ সংখ্যা):</strong> সাবানের পর্দা বা সাবানের বুদবুদের <strong>২টি মুক্ত পৃষ্ঠ</strong> থাকে বলে <span class="m">2l</span> ও <span class="m">2lx</span> ধরা হয়; কিন্তু তরলের ফোঁটার <strong>১টি মুক্ত পৃষ্ঠ</strong> থাকে।</li>
+      <li><strong>তাপমাত্রার প্রভাব:</strong> তাপমাত্রা বাড়ালে তরলের পৃষ্ঠটান <strong>হ্রাস পায়</strong> এবং সঙ্কট তাপমাত্রায় (Critical Temperature) পৃষ্ঠটান শূন্য হয়ে যায়।</li>
+      <li><strong>অপদ্রব্যের প্রভাব:</strong> পানিতে অজৈব লবণ (যেমন <span class="m-norm">NaCl</span>) মেশালে পৃষ্ঠটান <strong>বাড়ে</strong>, কিন্তু সাবান বা ডিটারজেন্ট মেশালে পৃষ্ঠটান <strong>কমে যায়</strong> (ফলে সাবান পানি কাপড়ের সূক্ষ্ম ছিদ্রে সহজে প্রবেশ করে ময়লা পরিষ্কার করে)।</li>
+    </ul>
+  </div>
+
+  <!-- ==================== CLASS 2 ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box">
+    <div class="class-title">ক্লাস ২ — পৃষ্ঠটান ও পৃষ্ঠশক্তির মধ্যে সম্পর্ক</div>
+    <p class="class-link">টপিক: তারের ফ্রেম ও সাবানের পর্দার সাহায্যে প্রমাণ করো যে, তরলের পৃষ্ঠটান = পৃষ্ঠশক্তি (<span class="m">T = E</span>)</p>
+  </div>
+
+  <div class="question-heading">প্রশ্ন: তরলের পৃষ্ঠটান ও পৃষ্ঠশক্তির মধ্যে সম্পর্ক স্থাপন করো।</div>
+
+  <div class="two-col">
+    <div class="text-col">
+      <p style="margin: 0 0 6px 0;">
+        <strong>উত্তর:</strong> মনে করি, <span class="m-norm">ABCD</span> একটি ক্ষুদ্র আয়তাকার তারের ফ্রেম। যার <span class="m-norm">AB</span>, <span class="m-norm">AC</span> ও <span class="m-norm">BD</span> বাহুগুলো স্থির, কিন্তু <span class="m-norm">CD</span> বাহু ভেতরে বা বাইরের দিকে চলাচল করতে পারে।
+      </p>
+      <p style="margin: 0 0 6px 0;">
+        এই ফ্রেমকে সাবান পানিতে ডুবিয়ে তুলে আনলে <span class="m-norm">ABCD</span> আকারের একটি সাবানের পর্দা তৈরি হয়। <span class="m-norm">CD</span> বাহুটি পৃষ্ঠটানের জন্য ভেতরের দিকে চলে যেতে চায়।
+      </p>
+      <p style="margin: 0;">
+        যদি <span class="m-norm">CD</span> বাহুর দৈর্ঘ্য <span class="m">l</span> এবং তরলের পৃষ্ঠটান <span class="m">T</span> হয়, তবে পর্দাটির <strong>দুটি মুক্ত পৃষ্ঠ</strong> (উপরের ও নিচের পৃষ্ঠ) থাকায় মোট কার্যকর দৈর্ঘ্য হবে <span class="m">2l</span>।
+      </p>
+    </div>
+    <div class="fig-col" style="flex: 0.78;">
+      <svg viewBox="0 0 250 160" width="100%" height="145" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-l" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+          <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c96a1c" />
+          </marker>
+        </defs>
+
+        <!-- Soap film ABCD -->
+        <rect x="46" y="34" width="114" height="88" fill="#ccfbf1" opacity="0.65" />
+        <!-- Extended strip CD D'C' -->
+        <rect x="160" y="34" width="38" height="88" fill="#fff7ed" opacity="0.75" />
+
+        <!-- Wire frame (extended tracks) -->
+        <polyline points="46,34 216,34" fill="none" stroke="#334155" stroke-width="2" />
+        <polyline points="46,122 216,122" fill="none" stroke="#334155" stroke-width="2" />
+        <line x1="46" y1="34" x2="46" y2="122" stroke="#334155" stroke-width="2.2" />
+
+        <!-- Movable bar CD -->
+        <line x1="160" y1="31" x2="160" y2="125" stroke="#0c4b52" stroke-width="2.6" />
+        <!-- New position C'D' -->
+        <line x1="198" y1="31" x2="198" y2="125" stroke="#c96a1c" stroke-width="2" stroke-dasharray="4,3" />
+
+        <!-- Surface tension arrows pulling CD inward -->
+        <line x1="158" y1="54" x2="132" y2="54" stroke="#0c4b52" stroke-width="1.5" marker-end="url(#arr-l)" />
+        <line x1="158" y1="78" x2="132" y2="78" stroke="#0c4b52" stroke-width="1.5" marker-end="url(#arr-l)" />
+        <line x1="158" y1="102" x2="132" y2="102" stroke="#0c4b52" stroke-width="1.5" marker-end="url(#arr-l)" />
+
+        <!-- Length l indicator -->
+        <line x1="28" y1="34" x2="28" y2="122" stroke="#0c4b52" stroke-width="1.3" />
+        <line x1="23" y1="34" x2="33" y2="34" stroke="#0c4b52" stroke-width="1.3" />
+        <line x1="23" y1="122" x2="33" y2="122" stroke="#0c4b52" stroke-width="1.3" />
+        <text x="16" y="82" font-size="12" font-style="italic" font-weight="bold" fill="#0c4b52">l</text>
+
+        <!-- Displacement x -->
+        <line x1="162" y1="78" x2="195" y2="78" stroke="#c96a1c" stroke-width="1.6" marker-end="url(#arr-r)" />
+        <text x="178" y="71" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="bold" fill="#c96a1c">x</text>
+
+        <!-- Vertex labels -->
+        <text x="41" y="25" font-size="11" font-weight="bold">A</text>
+        <text x="41" y="139" font-size="11" font-weight="bold">B</text>
+        <text x="155" y="25" font-size="11" font-weight="bold" fill="#0c4b52">C</text>
+        <text x="155" y="139" font-size="11" font-weight="bold" fill="#0c4b52">D</text>
+        <text x="193" y="25" font-size="11" font-weight="bold" fill="#9a3412">C&prime;</text>
+        <text x="193" y="139" font-size="11" font-weight="bold" fill="#9a3412">D&prime;</text>
+      </svg>
+      <div class="fig-caption">চিত্র: তারের ফ্রেমে সাবানের পর্দা</div>
+    </div>
+  </div>
+
+  <div class="math-block" style="line-height: 1.8;">
+    <div>
+      আমরা জানি, &nbsp;
+      <span class="m">T</span> = <span class="frac"><span class="num"><span class="m">F</span></span><span class="den">2<span class="m">l</span></span></span>
+      &nbsp; <em>[দুটি পৃষ্ঠের জন্য]</em>
+      &nbsp;&nbsp;&rArr;&nbsp;&nbsp;
+      <strong><span class="m">F</span> = 2<span class="m">lT</span></strong>
+    </div>
+    <div style="margin-top: 4px;">
+      <span class="m-norm">CD</span>-কে স্থির রাখতে হলে সমপরিমাণ বল (<span class="m">F</span> = 2<span class="m">lT</span>) বিপরীত দিকে প্রয়োগ করতে হবে। <span class="m-norm">CD</span>-কে <span class="m">x</span> দূরত্বে <span class="m-norm">C&prime;D&prime;</span> অবস্থানে নিয়ে যেতে কৃতকাজ:
+    </div>
+    <div style="margin-left: 24px;">
+      <span class="m">W</span> = বল &times; সরণ = <span class="m">F</span> &times; <span class="m">x</span> = <strong>2<span class="m">lTx</span></strong>
+    </div>
+    <div style="margin-top: 4px;">
+      এক্ষেত্রে উভয় তল মিলে তরল পৃষ্ঠের ক্ষেত্রফল বৃদ্ধি: &nbsp; <strong><span class="m">&Delta;A</span> = 2<span class="m">lx</span></strong>
+    </div>
+    <div style="margin-top: 4px;">
+      আমরা জানি, পৃষ্ঠশক্তি: &nbsp;
+      <span class="m">E</span> = <span class="frac"><span class="num"><span class="m">W</span></span><span class="den"><span class="m">&Delta;A</span></span></span>
+      = <span class="frac"><span class="num">2<span class="m">lTx</span></span><span class="den">2<span class="m">lx</span></span></span>
+      = <span class="m">T</span>
+    </div>
+  </div>
+
+  <div class="final-eq-box">
+    <span>&there4; <span class="m">E</span> = <span class="m">T</span> &nbsp;&nbsp;&nbsp; অর্থাৎ, তরলের পৃষ্ঠটান = পৃষ্ঠশক্তি</span>
+    <span class="eq-num">——— (প্রমাণিত)</span>
+  </div>
+
+  <div class="highlight-box" style="margin-top: 10px;">
+    <div class="highlight-title">গুরুত্বপূর্ণ অতিরিক্ত তথ্য (ক ও খ বিভাগের জন্য):</div>
+    <ul class="clean-list" style="margin-bottom: 2px;">
+      <li><strong>সংজ্ঞা, একক ও মাত্রা:</strong> পৃষ্ঠের একক দৈর্ঘ্যে লম্বভাবে ক্রিয়াশীল বলকে <strong>পৃষ্ঠটান</strong> (<span class="m">T = F/L</span>, একক: <span class="m-norm">N&middot;m<sup>&minus;1</sup></span>) এবং একক ক্ষেত্রফল বৃদ্ধিতে কৃতকাজকে <strong>পৃষ্ঠশক্তি</strong> (<span class="m">E = W/&Delta;A</span>, একক: <span class="m-norm">J&middot;m<sup>&minus;2</sup></span>) বলে। উভয়েরই মাত্রা <strong><span class="m-norm">[MT<sup>&minus;2</sup>]</span></strong>।</li>
+      <li><strong>সতর্কতা (মুক্ত পৃষ্ঠ সংখ্যা):</strong> সাবানের পর্দা বা সাবানের বুদবুদের <strong>২টি মুক্ত পৃষ্ঠ</strong> থাকে বলে <span class="m">2l</span> ও <span class="m">2lx</span> ধরা হয়; কিন্তু তরলের ফোঁটার <strong>১টি মুক্ত পৃষ্ঠ</strong> থাকে।</li>
+      <li><strong>তাপমাত্রার প্রভাব:</strong> তাপমাত্রা বাড়ালে তরলের পৃষ্ঠটান <strong>হ্রাস পায়</strong> এবং সঙ্কট তাপমাত্রায় (Critical Temperature) পৃষ্ঠটান শূন্য হয়ে যায়।</li>
+      <li><strong>অপদ্রব্যের প্রভাব:</strong> পানিতে অজৈব লবণ (যেমন <span class="m-norm">NaCl</span>) মেশালে পৃষ্ঠটান <strong>বাড়ে</strong>, কিন্তু সাবান বা ডিটারজেন্ট মেশালে পৃষ্ঠটান <strong>কমে যায়</strong> (ফলে সাবান পানি কাপড়ের সূক্ষ্ম ছিদ্রে সহজে প্রবেশ করে ময়লা পরিষ্কার করে)।</li>
+    </ul>
+  </div>
+
+  <!-- ==================== CLASS 3 ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box">
+    <div class="class-title">ক্লাস ৩ — কৈশিক নলের সাহায্যে তরলের পৃষ্ঠটান ও উত্থান নির্ণয়</div>
+    <p class="class-link">টপিক: কৈশিক নলে তরলের উত্থানের গাণিতিক রাশিমালা ও পৃষ্ঠটান <span class="m">T</span> নির্ণয়</p>
+  </div>
+
+  <div class="highlight-box" style="margin-bottom: 8px;">
+    <div class="highlight-title">যে যেভাবে প্রশ্ন আসতে পারে (সবগুলোর সমাধান একই):</div>
+    <ol class="clean-list" style="margin-bottom: 2px;">
+      <li>পৃষ্ঠটান কী? তত্ত্বসহ কৈশিক নলের সাহায্যে পানির পৃষ্ঠটান নির্ণয়ের একটি পদ্ধতি বর্ণনা করো।</li>
+      <li>কৈশিক নল কী? কৈশিক নলে উত্থানের দরুন তরলের পৃষ্ঠটানের রাশিমালা বের করো।</li>
+      <li>স্পর্শকোণ কাকে বলে? কৈশিক নলের ভিতরে তরলের উত্থানের গাণিতিক রাশিমালা (<span class="m">h</span>) নির্ণয় করো।</li>
+      <li>প্রমাণ করো যে, পানির পৃষ্ঠটান <span class="m">T</span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span> <span class="m">r&rho;g</span> (<span class="m">h</span> + <span class="frac"><span class="num"><span class="m">r</span></span><span class="den">3</span></span>)।</li>
+      <li>জুরিনের সূত্র (Jurin's Law) বিবৃত ও প্রমাণ করো অথবা দেখাও যে, <span class="m">h &prop; 1/r</span> (বা <span class="m">hr</span> = ধ্রুবক)।</li>
+    </ol>
+  </div>
+
+  <div class="math-block" style="margin-bottom: 8px;">
+    <strong style="color: #0c4b52;">প্রয়োজনীয় সংজ্ঞা (প্রশ্নে চাইলে শুরুতে লিখবেন):</strong>
+    <ul class="clean-list" style="margin-bottom: 2px;">
+      <li><strong>স্পর্শকোণ (<span class="m">&theta;</span>):</strong> কঠিন ও তরলের স্পর্শ বিন্দু হতে বক্র তরল তলে অঙ্কিত স্পর্শক কঠিন বস্তুর সাথে তরলের মধ্যে যে কোণ উৎপন্ন করে, তাকে স্পর্শকোণ বলে।</li>
+      <li><strong>কৈশিক নল (Capillary Tube):</strong> ল্যাটিন শব্দ <em>Capillus</em> (অর্থ কেশ) হতে এর উৎপত্তি। সূক্ষ্ম ও সুষম ছিদ্রবিশিষ্ট কোনো নলকে কৈশিক নল বলে।</li>
+    </ul>
+  </div>
+
+  <div class="two-col">
+    <div class="text-col">
+      <strong style="color: #0c4b52;">রাশিমালা প্রতিপাদন:</strong>
+      <p style="margin: 4px 0 6px 0;">
+        ধরি, <span class="m">r</span> ব্যাসার্ধের একটি কৈশিক নলকে পানি বা অন্য কোনো তরলে নিমজ্জনের ফলে তরল তল বাইরের তল অপেক্ষা <span class="m">h</span> উচ্চতা উপরে উঠে গেল। পৃষ্ঠটানের জন্য উত্থিত তরল তল বেঁকে অবতল আকার (<span class="m-norm">AEB</span>) ধারণ করেছে।
+      </p>
+      <p style="margin: 0 0 6px 0;">
+        তরলের স্পর্শকোণ <span class="m">&theta;</span> হলে, স্পর্শ রেখার প্রতি বিন্দুতে পৃষ্ঠটান <span class="m">T</span> উল্লম্ব রেখার সাথে <span class="m">&theta;</span> কোণ করে নিম্নমুখে ক্রিয়া করে। নিউটনের তৃতীয় সূত্রানুসারে, কাচও তরলের ওপর উল্টা দিকে (বাইরের দিকে) <span class="m">T</span> টান প্রয়োগ করে।
+      </p>
+      <p style="margin: 0;">
+        এই টানের দুটি উপাংশ থাকে: উল্লম্ব উপাংশ <strong><span class="m">T</span> cos<span class="m">&theta;</span></strong> (ঊর্ধ্বমুখী) এবং আনুভূমিক উপাংশ <strong><span class="m">T</span> sin<span class="m">&theta;</span></strong> (বহির্মুখী)। সমগ্র স্পর্শ বৃত্ত বিবেচনা করলে পরস্পর বিপরীতমুখী <span class="m">T</span> sin<span class="m">&theta;</span> উপাংশগুলো একে অপরকে নাকচ করে দেয়। ফলে কেবল <strong><span class="m">T</span> cos<span class="m">&theta;</span></strong> উপাংশগুলোই কার্যকর হয়।
+      </p>
+    </div>
+    <div class="fig-col" style="flex: 0.92;">
+      <svg viewBox="0 0 295 205" width="100%" height="185" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-cap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+          <marker id="arr-cap-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c96a1c" />
+          </marker>
+        </defs>
+
+        <!-- Left diagram: Capillary tube in beaker -->
+        <polyline points="12,72 12,186 155,186 155,72" fill="none" stroke="#334155" stroke-width="1.8" />
+        <!-- Outer liquid -->
+        <rect x="13" y="130" width="141" height="55" fill="#ecfeff" />
+        <!-- Liquid inside capillary -->
+        <rect x="68" y="68" width="32" height="117" fill="#ccfbf1" />
+        <!-- Meniscus AEB -->
+        <path d="M 68 62 Q 84 82 100 62" fill="#ffffff" stroke="#0c4b52" stroke-width="1.5" />
+        <line x1="13" y1="130" x2="68" y2="130" stroke="#0c4b52" stroke-width="1.3" />
+        <line x1="100" y1="130" x2="154" y2="130" stroke="#0c4b52" stroke-width="1.3" />
+
+        <!-- Capillary walls -->
+        <line x1="68" y1="36" x2="68" y2="155" stroke="#1e293b" stroke-width="1.8" />
+        <line x1="100" y1="36" x2="100" y2="155" stroke="#1e293b" stroke-width="1.8" />
+
+        <!-- T cos theta (upward) -->
+        <line x1="68" y1="62" x2="68" y2="24" stroke="#0c4b52" stroke-width="1.6" marker-end="url(#arr-cap)" />
+        <text x="68" y="16" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0c4b52">T cos&theta;</text>
+
+        <!-- T sin theta (leftward) -->
+        <line x1="68" y1="62" x2="36" y2="62" stroke="#0c4b52" stroke-width="1.5" marker-end="url(#arr-cap)" />
+        <text x="14" y="65" font-size="9.5" font-weight="bold" fill="#0c4b52">T sin&theta;</text>
+
+        <!-- Reaction T (angled up-left) -->
+        <line x1="68" y1="62" x2="46" y2="34" stroke="#c96a1c" stroke-width="1.7" marker-end="url(#arr-cap-o)" />
+        <text x="38" y="34" font-size="10" font-weight="bold" fill="#c96a1c">T</text>
+        <text x="58" y="45" font-size="8.5" fill="#9a3412">&theta;</text>
+
+        <!-- Height h -->
+        <line x1="84" y1="72" x2="128" y2="72" stroke="#64748b" stroke-width="0.9" stroke-dasharray="2,2" />
+        <line x1="122" y1="72" x2="122" y2="130" stroke="#c96a1c" stroke-width="1.3" />
+        <text x="128" y="104" font-size="10.5" font-style="italic" font-weight="bold" fill="#c96a1c">h</text>
+
+        <text x="72" y="60" font-size="8.5" font-weight="bold">A</text>
+        <text x="84" y="83" text-anchor="middle" font-size="8.5" font-weight="bold">E</text>
+        <text x="95" y="60" font-size="8.5" font-weight="bold">B</text>
+
+        <!-- Right diagram: Meniscus cylinder ABCD - hemisphere AEB -->
+        <line x1="190" y1="65" x2="190" y2="165" stroke="#1e293b" stroke-width="1.6" />
+        <line x1="270" y1="65" x2="270" y2="165" stroke="#1e293b" stroke-width="1.6" />
+        <rect x="190" y="90" width="80" height="40" fill="#ccfbf1" opacity="0.55" />
+        <path d="M 190 90 A 40 40 0 0 0 270 90 Z" fill="#ffffff" stroke="#0c4b52" stroke-width="1.6" />
+        <line x1="190" y1="90" x2="270" y2="90" stroke="#0c4b52" stroke-width="1.1" stroke-dasharray="3,2" />
+        <line x1="190" y1="130" x2="270" y2="130" stroke="#0c4b52" stroke-width="1.2" stroke-dasharray="3,2" />
+        <line x1="230" y1="90" x2="230" y2="130" stroke="#c96a1c" stroke-width="1.3" />
+        <text x="235" y="114" font-size="10" font-style="italic" font-weight="bold" fill="#c96a1c">r</text>
+        <text x="178" y="93" font-size="9" font-weight="bold">A</text>
+        <text x="274" y="93" font-size="9" font-weight="bold">B</text>
+        <text x="178" y="133" font-size="9" font-weight="bold">D</text>
+        <text x="274" y="133" font-size="9" font-weight="bold">C</text>
+        <text x="230" y="142" text-anchor="middle" font-size="9" font-weight="bold">E</text>
+      </svg>
+      <div class="fig-caption">চিত্র: কৈশিক নলে তরলের উত্থান ও বক্র অংশ</div>
+    </div>
+  </div>
+
+  <div class="math-block" style="line-height: 1.75;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>&there4; তরলের সাথে স্পর্শ রেখা বরাবর মোট ঊর্ধ্বমুখী কার্যকরী বল = <span class="m">T</span> cos<span class="m">&theta;</span> &times; 2<span class="m">&pi;r</span> = <strong>2<span class="m">&pi;rT</span> cos<span class="m">&theta;</span></strong></span>
+    </div>
+    <div style="margin-top: 3px;">
+      এই ঊর্ধ্বমুখী বল নলের মধ্যে তরল স্তম্ভের ওজনকে ধারণ করে। পাত্রের তরল তল হতে অবতল পৃষ্ঠের সর্বনিম্ন বিন্দু <span class="m-norm">E</span> পর্যন্ত উচ্চতা <span class="m">h</span> হলে, কৈশিক নলে উত্থিত তরলের মোট আয়তন:
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>&nbsp;&nbsp;&nbsp; <span class="m">V</span> = <span class="m">&pi;r</span><sup>2</sup><span class="m">h</span> + <span class="m">v</span> &nbsp; <em>(যেখানে <span class="m">v</span> হলো বক্র অংশের তরলের আয়তন)</em></span>
+      <span class="eq-num">——— (i)</span>
+    </div>
+    <div style="margin-top: 3px;">
+      &there4; <span class="m">v</span> = <span class="m-norm">ABCD</span> চোঙের আয়তন &minus; <span class="m-norm">AEB</span> অর্ধগোলকের আয়তন = <span class="m">&pi;r</span><sup>2</sup> &times; <span class="m">r</span> &minus; <span class="frac"><span class="num">1</span><span class="den">2</span></span> &times; <span class="frac"><span class="num">4</span><span class="den">3</span></span><span class="m">&pi;r</span><sup>3</sup> = <span class="m">&pi;r</span><sup>3</sup> &minus; <span class="frac"><span class="num">2</span><span class="den">3</span></span><span class="m">&pi;r</span><sup>3</sup> = <strong><span class="frac"><span class="num">1</span><span class="den">3</span></span><span class="m">&pi;r</span><sup>3</sup></strong>
+    </div>
+    <div style="margin-top: 3px;">
+      (i) নং সমীকরণে <span class="m">v</span>-এর মান বসিয়ে পাই: &nbsp;
+      <span class="m">V</span> = <span class="m">&pi;r</span><sup>2</sup><span class="m">h</span> + <span class="frac"><span class="num">1</span><span class="den">3</span></span><span class="m">&pi;r</span><sup>3</sup>
+    </div>
+    <div>
+      &there4; তরল স্তম্ভের মোট ওজন, <span class="m">W</span> = <span class="m">V&rho;g</span> = <span style="font-size:13pt;">(</span><span class="m">&pi;r</span><sup>2</sup><span class="m">h</span> + <span class="frac"><span class="num">1</span><span class="den">3</span></span><span class="m">&pi;r</span><sup>3</sup><span style="font-size:13pt;">)</span><span class="m">&rho;g</span> &nbsp; <em>[<span class="m">&rho;</span> = তরলের ঘনত্ব, <span class="m">g</span> = অভিকর্ষজ ত্বরণ]</em>
+    </div>
+    <div style="margin-top: 4px;">
+      এখন সাম্যাবস্থায়, &nbsp; 2<span class="m">&pi;rT</span> cos<span class="m">&theta;</span> = <span style="font-size:13pt;">(</span><span class="m">&pi;r</span><sup>2</sup><span class="m">h</span> + <span class="frac"><span class="num">1</span><span class="den">3</span></span><span class="m">&pi;r</span><sup>3</sup><span style="font-size:13pt;">)</span><span class="m">&rho;g</span>
+      &nbsp;&rArr;&nbsp;
+      2<span class="m">T</span> cos<span class="m">&theta;</span> = <span style="font-size:13pt;">(</span><span class="m">rh</span> + <span class="frac"><span class="num">1</span><span class="den">3</span></span><span class="m">r</span><sup>2</sup><span style="font-size:13pt;">)</span><span class="m">&rho;g</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px; font-weight: 600;">
+      <span>
+        &rArr; <span class="m">T</span> = <span class="frac"><span class="num"><span class="m">r&rho;g</span> <span style="font-size:12pt;">(</span><span class="m">h</span> + <span class="frac"><span class="num"><span class="m">r</span></span><span class="den">3</span></span><span style="font-size:12pt;">)</span></span><span class="den">2 cos<span class="m">&theta;</span></span></span>
+        &nbsp; <em>(এটিই সাধারণ নির্ণেয় রাশিমালা)</em>
+      </span>
+      <span class="eq-num">——— (ii)</span>
+    </div>
+  </div>
+
+  <div class="final-eq-box" style="flex-direction: column; align-items: flex-start; gap: 4px;">
+    <div style="width: 100%; display: flex; justify-content: space-between; align-items: center;">
+      <span>
+        <strong>কাচ ও বিশুদ্ধ পানির ক্ষেত্রে (<span class="m">&theta;</span> &approx; 0&deg; &rArr; cos<span class="m">&theta;</span> = 1):</strong> &nbsp;
+        <span style="white-space: nowrap;"><span class="m">T</span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span> <span class="m">r&rho;g</span> <span style="font-size:13pt;">(</span><span class="m">h</span> + <span class="frac"><span class="num"><span class="m">r</span></span><span class="den">3</span></span><span style="font-size:13pt;">)</span></span>
+        &nbsp;&nbsp;এবং,&nbsp;&nbsp;
+        <span style="white-space: nowrap;"><span class="m">h</span> = <span class="frac"><span class="num">2<span class="m">T</span></span><span class="den"><span class="m">r&rho;g</span></span></span> &minus; <span class="frac"><span class="num"><span class="m">r</span></span><span class="den">3</span></span></span>
+      </span>
+      <span class="eq-num">——— (প্রমাণিত)</span>
+    </div>
+    <div style="font-size: 9.8pt; font-weight: 400; color: #334155;">
+      <em>বিশেষ দ্রষ্টব্য: কৈশিক নলের ব্যাসার্ধ <span class="m">r</span> অতি ক্ষুদ্র হলে <span class="m">r</span>/3 উপেক্ষা করে <span class="m">T</span> = <span class="frac"><span class="num"><span class="m">r&rho;gh</span></span><span class="den">2</span></span> লেখা যায়।</em>
+    </div>
+  </div>
+
+  <!-- ==================== CLASS 4 ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box">
+    <div class="class-title">ক্লাস ৪ — তরলের বক্রতলের অভ্যন্তরে অতিরিক্ত চাপের রাশিমালা</div>
+    <p class="class-link">টপিক: <span class="m">P</span> = 2<span class="m">T</span>(1/<span class="m">r</span><sub>1</sub> + 1/<span class="m">r</span><sub>2</sub>) অথবা <span class="m">P</span> = 2<span class="m">T</span>(1/<span class="m">r</span><sub>1</sub> &minus; 1/<span class="m">r</span><sub>2</sub>) প্রতিপাদন</p>
+  </div>
+
+  <div class="question-heading">প্রশ্ন: কোনো তরল পদার্থের বক্রতলের অভ্যন্তরে অতিরিক্ত চাপ <span class="m">P</span> = 2<span class="m">T</span> (<span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>1</sub></span></span> + <span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>2</sub></span></span>) অথবা <span class="m">P</span> = 2<span class="m">T</span> (<span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>1</sub></span></span> &minus; <span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>2</sub></span></span>) প্রতিপাদন করো।</div>
+
+  <div class="two-col">
+    <div class="text-col">
+      <p style="margin: 0 0 6px 0;">
+        <strong>উত্তর:</strong> কোনো তরল পৃষ্ঠের উভয় দিকে চাপ সমান হলে পৃষ্ঠ সমতল হয়। চাপের তারতম্য থাকলে পৃষ্ঠ বক্রতল হয় এবং অধিক চাপের দিকে অবতল হয়। সাম্যাবস্থায় অতিরিক্ত চাপের দরুন মোট বল পৃষ্ঠটানের জন্য মোট বলের সমান হয়।
+      </p>
+      <p style="margin: 0 0 6px 0;">
+        ধরি, একটি বক্রতলের (সাবানের পর্দা বা দুটি মুক্ত তলবিশিষ্ট পৃষ্ঠ) ক্ষুদ্র আয়তাকার অংশ <span class="m-norm">ABCD</span>। যার <span class="m-norm">AB</span> পাশের দৈর্ঘ্য <span class="m">x</span>, বক্রতার কেন্দ্র <span class="m">O</span> এবং বক্রতার ব্যাসার্ধ <span class="m">r</span><sub>1</sub>। একইভাবে <span class="m-norm">BC</span> অংশের দৈর্ঘ্য <span class="m">y</span>, বক্রতার কেন্দ্র <span class="m">O&prime;</span> এবং বক্রতার ব্যাসার্ধ <span class="m">r</span><sub>2</sub>।
+      </p>
+      <p style="margin: 0;">
+        &there4; <span class="m-norm">ABCD</span> অংশের ক্ষেত্রফল = <span class="m">xy</span>। অতিরিক্ত চাপ <span class="m">P</span> হলে চাপজনিত ঊর্ধ্বমুখী বল, <strong><span class="m">F</span> = <span class="m">Pxy</span></strong>।
+      </p>
+    </div>
+    <div class="fig-col" style="flex: 0.85;">
+      <svg viewBox="0 0 265 215" width="100%" height="190" xmlns="http://www.w3.org/2000/svg">
+        <!-- Radii lines from O and O' -->
+        <line x1="132" y1="202" x2="54" y2="80" stroke="#64748b" stroke-width="1.3" />
+        <line x1="132" y1="202" x2="132" y2="105" stroke="#64748b" stroke-width="1.3" />
+        <line x1="136" y1="180" x2="132" y2="105" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2" />
+        <line x1="136" y1="180" x2="215" y2="82" stroke="#64748b" stroke-width="1.3" />
+
+        <!-- Lower curved patch ABCD -->
+        <path d="M 54 80 Q 92 100 132 105 Q 174 98 215 82 Q 172 64 132 62 Q 92 66 54 80 Z" fill="#ccfbf1" opacity="0.7" stroke="#0c4b52" stroke-width="1.6" />
+
+        <!-- Vertical displacements delta z -->
+        <line x1="54" y1="80" x2="40" y2="54" stroke="#c96a1c" stroke-width="1.3" />
+        <line x1="132" y1="105" x2="132" y2="75" stroke="#c96a1c" stroke-width="1.4" />
+        <line x1="215" y1="82" x2="228" y2="56" stroke="#c96a1c" stroke-width="1.3" />
+        <line x1="132" y1="62" x2="132" y2="32" stroke="#c96a1c" stroke-width="1.2" stroke-dasharray="3,2" />
+
+        <!-- Upper displaced patch EFGH -->
+        <path d="M 40 54 Q 84 74 132 75 Q 182 72 228 56 Q 182 36 132 32 Q 84 36 40 54 Z" fill="#fff7ed" opacity="0.65" stroke="#c96a1c" stroke-width="1.6" />
+
+        <!-- Labels -->
+        <text x="41" y="88" font-size="10.5" font-weight="bold" fill="#0c4b52">A</text>
+        <text x="128" y="120" font-size="10.5" font-weight="bold" fill="#0c4b52">B</text>
+        <text x="220" y="91" font-size="10.5" font-weight="bold" fill="#0c4b52">C</text>
+        <text x="120" y="57" font-size="10" font-weight="bold" fill="#0c4b52">D</text>
+
+        <text x="27" y="56" font-size="10.5" font-weight="bold" fill="#9a3412">E</text>
+        <text x="135" y="72" font-size="10.5" font-weight="bold" fill="#9a3412">F</text>
+        <text x="232" y="58" font-size="10.5" font-weight="bold" fill="#9a3412">G</text>
+        <text x="132" y="25" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#9a3412">H</text>
+
+        <!-- Dimension labels -->
+        <text x="86" y="102" font-size="10.5" font-style="italic" font-weight="bold" fill="#0c4b52">x</text>
+        <text x="176" y="100" font-size="10.5" font-style="italic" font-weight="bold" fill="#0c4b52">y</text>
+        <text x="74" y="61" font-size="9.5" font-style="italic" font-weight="bold" fill="#9a3412">x+&delta;x</text>
+        <text x="174" y="61" font-size="9.5" font-style="italic" font-weight="bold" fill="#9a3412">y+&delta;y</text>
+        <text x="118" y="88" font-size="9.5" font-style="italic" font-weight="bold" fill="#c96a1c">&delta;z</text>
+
+        <text x="76" y="148" font-size="10.5" font-style="italic" font-weight="bold">r₁</text>
+        <text x="182" y="145" font-size="10.5" font-style="italic" font-weight="bold">r₂</text>
+        <text x="128" y="213" font-size="10" font-weight="bold">O</text>
+        <text x="142" y="182" font-size="10" font-weight="bold">O&prime;</text>
+      </svg>
+      <div class="fig-caption">চিত্র: বক্রতল <span class="m-norm">ABCD</span> ও সরণ <span class="m-norm">EFGH</span></div>
+    </div>
+  </div>
+
+  <div class="math-block" style="line-height: 1.72;">
+    <div>
+      <span class="m-norm">ABCD</span> তলকে অভিলম্বভাবে ক্ষুদ্র সরণ <span class="m">&delta;z</span> পরিমাণ উপরে উঠানো হলে নতুন তল হয় <span class="m-norm">EFGH</span>। এক্ষেত্রে কৃতকাজ:
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>&nbsp;&nbsp;&nbsp; <span class="m">W</span> = বল &times; সরণ = <strong><span class="m">Pxy &delta;z</span></strong></span>
+      <span class="eq-num">——— (i)</span>
+    </div>
+    <div style="margin-top: 3px;">
+      উপরোক্ত সরণের ফলে <span class="m-norm">EF</span> = <span class="m">x</span> + <span class="m">&delta;x</span> এবং <span class="m-norm">FG</span> = <span class="m">y</span> + <span class="m">&delta;y</span>। সুতরাং নতুন ক্ষেত্রফল:
+    </div>
+    <div style="margin-left: 20px;">
+      (<span class="m">x</span> + <span class="m">&delta;x</span>)(<span class="m">y</span> + <span class="m">&delta;y</span>) = <span class="m">xy</span> + <span class="m">x&delta;y</span> + <span class="m">y&delta;x</span> + <span class="m">&delta;x&delta;y</span> &approx; <span class="m">xy</span> + <span class="m">x&delta;y</span> + <span class="m">y&delta;x</span> &nbsp; <em>[<span class="m">&delta;x&delta;y</span> অগ্রাহ্য করে]</em>
+    </div>
+    <div>
+      &there4; এক তলের ক্ষেত্রফল বৃদ্ধি = (<span class="m">xy</span> + <span class="m">x&delta;y</span> + <span class="m">y&delta;x</span>) &minus; <span class="m">xy</span> = (<span class="m">x&delta;y</span> + <span class="m">y&delta;x</span>)
+    </div>
+    <div>
+      যেহেতু পৃষ্ঠের <strong>দুটি মুক্ত তল</strong> আছে, সুতরাং মোট ক্ষেত্রফল বৃদ্ধি <span class="m">&Delta;A</span> = <strong>2(<span class="m">x&delta;y</span> + <span class="m">y&delta;x</span>)</strong> এবং পৃষ্ঠশক্তি বৃদ্ধি = <strong>2(<span class="m">x&delta;y</span> + <span class="m">y&delta;x</span>)<span class="m">T</span></strong>।
+    </div>
+    <div style="margin-top: 3px;">
+      আমরা জানি, কৃতকাজ = পৃষ্ঠশক্তি বৃদ্ধি &nbsp;&rArr;&nbsp; <span class="m">Pxy &delta;z</span> = 2(<span class="m">x&delta;y</span> + <span class="m">y&delta;x</span>)<span class="m">T</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
+      <span>
+        উভয় পক্ষকে <span class="m">xy&delta;z</span> দ্বারা ভাগ করে: &nbsp;
+        <span class="m">P</span> = 2<span class="m">T</span> <span style="font-size:13pt;">(</span> <span class="frac"><span class="num"><span class="m">x&delta;y</span></span><span class="den"><span class="m">xy&delta;z</span></span></span> + <span class="frac"><span class="num"><span class="m">y&delta;x</span></span><span class="den"><span class="m">xy&delta;z</span></span></span> <span style="font-size:13pt;">)</span>
+        = 2<span class="m">T</span> <span style="font-size:13pt;">(</span> <span class="frac"><span class="num">1</span><span class="den"><span class="m">y</span></span></span><span class="frac"><span class="num"><span class="m">&delta;y</span></span><span class="den"><span class="m">&delta;z</span></span></span> + <span class="frac"><span class="num">1</span><span class="den"><span class="m">x</span></span></span><span class="frac"><span class="num"><span class="m">&delta;x</span></span><span class="den"><span class="m">&delta;z</span></span></span> <span style="font-size:13pt;">)</span>
+      </span>
+      <span class="eq-num">——— (ii)</span>
+    </div>
+  </div>
+
+  <div class="math-block" style="line-height: 1.72;">
+    <div>
+      এখন, <span class="m-norm">AB</span> ও <span class="m-norm">EF</span> সমান্তরাল এবং খুবই ক্ষুদ্র; সুতরাং &triangle;<span class="m-norm">OAB</span> ও &triangle;<span class="m-norm">OEF</span> সদৃশকোণী। অতএব:
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>
+        <span class="frac"><span class="num"><span class="m-norm">EF</span></span><span class="den"><span class="m-norm">AB</span></span></span> = <span class="frac"><span class="num"><span class="m-norm">FO</span></span><span class="den"><span class="m-norm">BO</span></span></span>
+        &nbsp;&rArr;&nbsp;
+        <span class="frac"><span class="num"><span class="m">x</span> + <span class="m">&delta;x</span></span><span class="den"><span class="m">x</span></span></span> = <span class="frac"><span class="num"><span class="m">r</span><sub>1</sub> + <span class="m">&delta;z</span></span><span class="den"><span class="m">r</span><sub>1</sub></span></span>
+        &nbsp;&rArr;&nbsp;
+        1 + <span class="frac"><span class="num"><span class="m">&delta;x</span></span><span class="den"><span class="m">x</span></span></span> = 1 + <span class="frac"><span class="num"><span class="m">&delta;z</span></span><span class="den"><span class="m">r</span><sub>1</sub></span></span>
+        &nbsp;&rArr;&nbsp;
+        <strong><span class="frac"><span class="num">1</span><span class="den"><span class="m">x</span></span></span><span class="frac"><span class="num"><span class="m">&delta;x</span></span><span class="den"><span class="m">&delta;z</span></span></span> = <span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>1</sub></span></span></strong>
+      </span>
+      <span class="eq-num">——— (iii)</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 3px;">
+      <span>
+        অনুরূপভাবে &triangle;<span class="m-norm">O&prime;BC</span> ও &triangle;<span class="m-norm">O&prime;FG</span> হতে: &nbsp;
+        <strong><span class="frac"><span class="num">1</span><span class="den"><span class="m">y</span></span></span><span class="frac"><span class="num"><span class="m">&delta;y</span></span><span class="den"><span class="m">&delta;z</span></span></span> = <span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>2</sub></span></span></strong>
+        &nbsp; <em>(বিপরীতমুখী বক্রতা হলে &minus;1/<span class="m">r</span><sub>2</sub>)</em>
+      </span>
+      <span class="eq-num">——— (iv)</span>
+    </div>
+  </div>
+
+  <div class="final-eq-box" style="flex-direction: column; align-items: flex-start; gap: 4px;">
+    <div style="width: 100%; display: flex; justify-content: space-between; align-items: center;">
+      <span>
+        <strong>(iii) ও (iv) নং-এর মান (ii) নং-এ বসিয়ে:</strong> &nbsp;
+        <span style="white-space: nowrap;"><span class="m">P</span> = 2<span class="m">T</span> <span style="font-size:13pt;">(</span><span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>1</sub></span></span> + <span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>2</sub></span></span><span style="font-size:13pt;">)</span></span>
+        &nbsp;এবং বিপরীতমুখী বক্রতায়,&nbsp;
+        <span style="white-space: nowrap;"><span class="m">P</span> = 2<span class="m">T</span> <span style="font-size:13pt;">(</span><span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>1</sub></span></span> &minus; <span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>2</sub></span></span><span style="font-size:13pt;">)</span></span>
+      </span>
+      <span class="eq-num">——— (প্রমাণিত)</span>
+    </div>
+    <div style="font-size: 9.8pt; font-weight: 400; color: #334155;">
+      <em>বিশেষ ক্ষেত্র: সাবানের বুদবুদের জন্য <span class="m">r</span><sub>1</sub> = <span class="m">r</span><sub>2</sub> = <span class="m">r</span> হলে <span class="m">P</span> = 4<span class="m">T</span>/<span class="m">r</span>; আর একটিমাত্র মুক্ত তল (তরল বিন্দু) হলে <span class="m">P</span> = 2<span class="m">T</span>/<span class="m">r</span>।</em>
+    </div>
+  </div>
+
+  <!-- ==================== EXTRA PREP: PART B ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box">
+    <div class="class-title">অতিরিক্ত প্রস্তুতি: খ-বিভাগ</div>
+  </div>
+
+  <div class="question-heading">প্রশ্ন ১ (বড় প্রশ্ন): জুরিনের সূত্র (Jurin's Law) বিবৃত ও প্রমাণ করো — দেখাও যে, <span class="m">h &prop; 1/r</span> বা <span class="m">hr</span> = ধ্রুবক।</div>
+  <div class="highlight-box" style="margin-bottom: 6px;">
+    <div class="highlight-title">জুরিনের সূত্রের বিবৃতি:</div>
+    নির্দিষ্ট তাপমাত্রায় কোনো নির্দিষ্ট তরল ও কৈশিক নলের ক্ষেত্রে, নলের অভ্যন্তরে উত্থিত (বা অবনমিত) তরল স্তম্ভের উচ্চতা (<span class="m">h</span>) কৈশিক নলের ব্যাসার্ধের (<span class="m">r</span>) ব্যস্তানুপাতিক; অর্থাৎ <strong><span class="m">h &prop; 1/r</span></strong> বা <strong><span class="m">hr</span> = ধ্রুবক</strong>।
+  </div>
+
+  <div class="two-col" style="margin-bottom: 6px;">
+    <div class="text-col">
+      <strong style="color: #0c4b52;">পূর্ণ প্রমাণ:</strong>
+      <p style="margin: 3px 0 5px 0;">
+        মনে করি, <span class="m">&rho;</span> ঘনত্ব ও <span class="m">T</span> পৃষ্ঠটানবিশিষ্ট কোনো তরলে <span class="m">r</span> ব্যাসার্ধের একটি সূক্ষ্ম কৈশিক নল খাড়াভাবে নিমজ্জিত করা হলো। পৃষ্ঠটানের কারণে তরল নলের ভেতরে বাইরের তল অপেক্ষা <span class="m">h</span> উচ্চতা উপরে উঠে গেল এবং তরল পৃষ্ঠটি অবতল (<span class="m-norm">AEB</span>) আকার ধারণ করল।
+      </p>
+      <p style="margin: 0 0 5px 0;">
+        তরল ও কাচের স্পর্শকোণ <span class="m">&theta;</span> হলে, স্পর্শ বৃত্তের প্রতি বিন্দুতে তরল কাচের ওপর উল্লম্বের সাথে <span class="m">&theta;</span> কোণে নিম্নমুখী <span class="m">T</span> টান প্রয়োগ করে। নিউটনের তৃতীয় সূত্রানুসারে, কাচও তরলের ওপর বিপরীত দিকে সমান ও ঊর্ধ্বমুখী প্রতিক্রিয়া বল <span class="m">T</span> প্রয়োগ করে।
+      </p>
+      <p style="margin: 0;">
+        এই <span class="m">T</span> টানের আনুভূমিক উপাংশ <span class="m">T</span> sin<span class="m">&theta;</span> পরস্পরকে নাকচ করে দেয় এবং কেবল উল্লম্ব ঊর্ধ্বমুখী উপাংশ <strong><span class="m">T</span> cos<span class="m">&theta;</span></strong> কার্যকর থাকে।
+      </p>
+    </div>
+    <div class="fig-col" style="flex: 0.72;">
+      <svg viewBox="0 0 185 170" width="100%" height="155" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-jurin" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+          <marker id="arr-jurin-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c96a1c" />
+          </marker>
+        </defs>
+        <polyline points="15,65 15,155 170,155 170,65" fill="none" stroke="#334155" stroke-width="1.6" />
+        <rect x="16" y="112" width="153" height="42" fill="#ecfeff" />
+        <rect x="76" y="54" width="32" height="100" fill="#ccfbf1" />
+        <path d="M 76 50 Q 92 68 108 50" fill="#ffffff" stroke="#0c4b52" stroke-width="1.5" />
+        <line x1="16" y1="112" x2="76" y2="112" stroke="#0c4b52" stroke-width="1.2" />
+        <line x1="108" y1="112" x2="169" y2="112" stroke="#0c4b52" stroke-width="1.2" />
+        <line x1="76" y1="24" x2="76" y2="132" stroke="#1e293b" stroke-width="1.6" />
+        <line x1="108" y1="24" x2="108" y2="132" stroke="#1e293b" stroke-width="1.6" />
+        <line x1="76" y1="50" x2="76" y2="18" stroke="#0c4b52" stroke-width="1.5" marker-end="url(#arr-jurin)" />
+        <text x="76" y="12" text-anchor="middle" font-size="9" font-weight="bold" fill="#0c4b52">T cos&theta;</text>
+        <line x1="76" y1="50" x2="48" y2="50" stroke="#0c4b52" stroke-width="1.4" marker-end="url(#arr-jurin)" />
+        <text x="24" y="53" font-size="8.5" font-weight="bold" fill="#0c4b52">T sin&theta;</text>
+        <line x1="76" y1="50" x2="55" y2="26" stroke="#c96a1c" stroke-width="1.5" marker-end="url(#arr-jurin-o)" />
+        <text x="48" y="25" font-size="9" font-weight="bold" fill="#c96a1c">T</text>
+        <text x="67" y="37" font-size="8" fill="#9a3412">&theta;</text>
+        <line x1="92" y1="59" x2="135" y2="59" stroke="#64748b" stroke-width="0.8" stroke-dasharray="2,2" />
+        <line x1="129" y1="59" x2="129" y2="112" stroke="#c96a1c" stroke-width="1.2" />
+        <text x="135" y="88" font-size="10" font-style="italic" font-weight="bold" fill="#c96a1c">h</text>
+        <line x1="76" y1="88" x2="108" y2="88" stroke="#0c4b52" stroke-width="1" stroke-dasharray="2,1" />
+        <text x="92" y="85" text-anchor="middle" font-size="8.5" font-style="italic" font-weight="bold" fill="#0c4b52">2r</text>
+      </svg>
+      <div class="fig-caption">চিত্র: কৈশিক নলে তরলের উত্থান</div>
+    </div>
+  </div>
+
+  <div class="math-block" style="line-height: 1.72;">
+    <div>&there4; <span class="m">2&pi;r</span> পরিধির সমগ্র স্পর্শ বৃত্ত বরাবর মোট ঊর্ধ্বমুখী কার্যকরী বল, <span class="m">F</span> = <span class="m">T</span> cos<span class="m">&theta;</span> &times; 2<span class="m">&pi;r</span> = <strong>2<span class="m">&pi;rT</span> cos<span class="m">&theta;</span></strong></div>
+    <div>অন্যদিকে, কৈশিক নলের ব্যাসার্ধ <span class="m">r</span> অতি ক্ষুদ্র হওয়ায় (<span class="m">r &ll; h</span>) বক্র অংশের আয়তন (<span class="m">&frac13;&pi;r</span><sup>3</sup>) নগণ্য ধরে <span class="m">h</span> উচ্চতার তরল স্তম্ভের আয়তন <span class="m">V</span> = <span class="m">&pi;r</span><sup>2</sup><span class="m">h</span> এবং ভর <span class="m">m</span> = <span class="m">V&rho;</span> = <span class="m">&pi;r</span><sup>2</sup><span class="m">h&rho;</span>।</div>
+    <div>&there4; উত্থিত তরল স্তম্ভের নিম্নমুখী ওজন, <span class="m">W</span> = <span class="m">mg</span> = <strong><span class="m">&pi;r</span><sup>2</sup><span class="m">h&rho;g</span></strong></div>
+    <div>সাম্যাবস্থায়, মোট ঊর্ধ্বমুখী বল = তরল স্তম্ভের ওজন:</div>
+    <div style="margin-left: 16px;">
+      2<span class="m">&pi;rT</span> cos<span class="m">&theta;</span> = <span class="m">&pi;r</span><sup>2</sup><span class="m">h&rho;g</span> &nbsp;&rArr;&nbsp; <span class="m">h</span> = <span class="frac"><span class="num">2<span class="m">T</span> cos<span class="m">&theta;</span></span><span class="den"><span class="m">r&rho;g</span></span></span> &nbsp;&rArr;&nbsp; <span class="m">hr</span> = <span class="frac"><span class="num">2<span class="m">T</span> cos<span class="m">&theta;</span></span><span class="den"><span class="m">&rho;g</span></span></span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px;">
+      <span>যেহেতু নির্দিষ্ট তরল, নির্দিষ্ট নল এবং স্থির তাপমাত্রায় <span class="m">T, &theta;, &rho;, g</span> সবগুলোই ধ্রুবক, তাই <strong><span class="m">hr</span> = ধ্রুবক</strong> বা <strong><span class="m">h &prop; 1/r</span></strong>।</span>
+      <span class="proof-end">(প্রমাণিত)</span>
+    </div>
+  </div>
+
+  <div class="question-heading">প্রশ্ন ২: কাচ ও পানির স্পর্শকোণ সূক্ষ্মকোণ, কিন্তু কাচ ও পারদের স্পর্শকোণ স্থূলকোণ কেন?</div>
+  <div class="two-col" style="margin-bottom: 4px;">
+    <div class="text-col">
+      <div class="math-block" style="margin: 0;">
+        <ul class="clean-list" style="margin: 0;">
+          <li><strong>কাচ ও পানি:</strong> কাচ ও পানির অণুর মধ্যকার <strong>আসঞ্জন বল</strong>, পানির অণুগুলোর নিজস্ব <strong>সংশক্তি বলের চেয়ে বেশি</strong>। ফলে পানি কাচকে ভিজিয়ে দেয় ও কিনারায় উপরে উঠে অবতল তল তৈরি করে—তাই স্পর্শকোণ সূক্ষ্মকোণ (<span class="m">&theta;</span> &lt; 90&deg;, বিশুদ্ধ পানিতে &approx; 0&deg;)।</li>
+          <li><strong>কাচ ও পারদ:</strong> পারদের অণুগুলোর নিজস্ব <strong>সংশক্তি বল</strong>, কাচ ও পারদের মধ্যকার <strong>আসঞ্জন বলের চেয়ে অনেক বেশি</strong>। ফলে পারদ কাচকে ভেজায় না ও কিনারায় নিচে নেমে উত্তল তল তৈরি করে—তাই স্পর্শকোণ স্থূলকোণ (<span class="m">&theta;</span> &gt; 90&deg;, &approx; 140&deg;)।</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fig-col" style="flex: 0.68;">
+      <svg viewBox="0 0 220 115" width="100%" height="100" xmlns="http://www.w3.org/2000/svg">
+        <!-- Glass + Water -->
+        <line x1="20" y1="15" x2="20" y2="95" stroke="#1e293b" stroke-width="2" />
+        <path d="M 20 45 Q 45 70 95 70 L 95 95 L 20 95 Z" fill="#ccfbf1" />
+        <path d="M 20 45 Q 45 70 95 70" fill="none" stroke="#0c4b52" stroke-width="1.6" />
+        <line x1="20" y1="45" x2="36" y2="74" stroke="#c96a1c" stroke-width="1.4" stroke-dasharray="3,2" />
+        <text x="27" y="68" font-size="9" font-weight="bold" fill="#9a3412">&theta;</text>
+        <text x="58" y="109" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0c4b52">পানি (&theta; &lt; 90&deg;)</text>
+
+        <!-- Glass + Mercury -->
+        <line x1="125" y1="15" x2="125" y2="95" stroke="#1e293b" stroke-width="2" />
+        <path d="M 125 82 Q 145 55 200 55 L 200 95 L 125 95 Z" fill="#e2e8f0" />
+        <path d="M 125 82 Q 145 55 200 55" fill="none" stroke="#475569" stroke-width="1.6" />
+        <line x1="125" y1="82" x2="146" y2="45" stroke="#c96a1c" stroke-width="1.4" stroke-dasharray="3,2" />
+        <text x="132" y="62" font-size="9" font-weight="bold" fill="#9a3412">&theta;</text>
+        <text x="163" y="109" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#334155">পারদ (&theta; &gt; 90&deg;)</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="question-heading">প্রশ্ন ৩: কৈশিক নলের দৈর্ঘ্য পর্যাপ্ত না হলে পানি নলের বাইরে উপচে পড়ে না কেন?</div>
+  <div class="math-block">
+    কৈশিক নলে পানির উচ্চতা <span class="m">h</span> = <span class="frac"><span class="num">2<span class="m">T</span></span><span class="den"><span class="m">R&rho;g</span></span></span> (যেখানে <span class="m">R</span> = বক্রতলের বক্রতার ব্যাসার্ধ ও <span class="m">R</span> = <span class="m">r</span>/cos<span class="m">&theta;</span>)। নলের দৈর্ঘ্য <span class="m">h</span>&prime; &lt; <span class="m">h</span> হলে পানি নলের মুখ পর্যন্ত উঠে থেমে যায়; তখন বক্রতলটি চ্যাপ্টা হয়ে <strong>বক্রতার ব্যাসার্ধ <span class="m">R</span> বেড়ে যায়</strong> (অর্থাৎ cos<span class="m">&theta;</span> কমে স্পর্শকোণ <span class="m">&theta;</span> বেড়ে যায়) যেন <span class="m">h&prime;R&prime;</span> = <span class="m">hR</span> ধ্রুবক থাকে। ফলে চাপের ভারসাম্য বজায় থাকে এবং পানি উপচে পড়ে না।
+  </div>
+
+  <div class="question-heading">প্রশ্ন ৪: দুটি ভিন্ন ব্যাসার্ধের সাবানের বুদবুদ সংযুক্ত হলে কী ঘটে এবং কেন?</div>
+  <div class="math-block">
+    সাবানের বুদবুদের অভ্যন্তরে অতিরিক্ত চাপ <span class="m">P</span> = <span class="frac"><span class="num">4<span class="m">T</span></span><span class="den"><span class="m">r</span></span></span> অর্থাৎ <strong><span class="m">P &prop; 1/r</span></strong>। তাই বড় বুদবুদের তুলনায় <strong>ছোট বুদবুদের ভেতরে চাপ বেশি</strong> থাকে। দুটি বুদবুদকে একটি নলের মাধ্যমে যুক্ত করলে উচ্চচাপ থেকে নিম্নচাপের দিকে (ছোট বুদবুদ থেকে বড় বুদবুদে) বায়ু প্রবাহিত হয়—ফলে <strong>ছোট বুদবুদটি আরও ছোট হয়ে যায় এবং বড় বুদবুদটি আরও বড় হয়</strong>।
+  </div>
+
+  <div class="question-heading">প্রশ্ন ৫: সংশক্তি বল ও আসঞ্জন বলের তাৎপর্য আলোচনা করো।</div>
+  <div class="math-block">
+    <ul class="clean-list" style="margin: 0;">
+      <li><strong>পৃষ্ঠটান সৃষ্টি:</strong> তরলের অণুগুলোর নিজস্ব <strong>সংশক্তি বলের</strong> কারণেই পৃষ্ঠের অণুগুলো ভেতরের দিকে আকৃষ্ট হয় এবং পৃষ্ঠটানের উদ্ভব ঘটে।</li>
+      <li><strong>কঠিনকে ভেজানো বা না ভেজানো:</strong> আসঞ্জন বল &gt; সংশক্তি বল হলে তরল কঠিনকে ভেজায় (যেমন পানি ও কাচ); বিপরীতে সংশক্তি বল &gt; আসঞ্জন বল হলে তরল কঠিনকে ভেজায় না (যেমন পারদ ও কাচ)।</li>
+      <li><strong>কৈশিকতা ও উদ্ভিদে পানি পরিবহন:</strong> আসঞ্জন বলের কারণে পানি নলের দেয়াল বেয়ে উপরে ওঠে (যেমন উদ্ভিদের জাইলেম নালিতে মাটি থেকে পাতায় পানি ও খনিজ লবণ পৌঁছানো)।</li>
+      <li><strong>ব্লটিং পেপার ও কলমের কালি:</strong> কাগজে কালি ছড়ানো এবং তোয়ালে দিয়ে পানি শোষণ আসঞ্জন ও কৈশিক ক্রিয়ারই ফল।</li>
+    </ul>
+  </div>
+
+  <div class="question-heading">প্রশ্ন ৬: পৃষ্ঠটান ও পৃষ্ঠশক্তির মধ্যে পার্থক্য লিখো।</div>
+  <table class="diff-table">
+    <thead>
+      <tr>
+        <th style="width: 16%;">বিষয়</th>
+        <th style="width: 42%;">পৃষ্ঠটান (<span class="m">T</span>)</th>
+        <th style="width: 42%;">পৃষ্ঠশক্তি (<span class="m">E</span>)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>সংজ্ঞা</strong></td>
+        <td>তরল পৃষ্ঠের একক দৈর্ঘ্যের কাল্পনিক রেখার সাথে লম্বভাবে ক্রিয়াশীল বল।</td>
+        <td>স্থির তাপমাত্রায় তরল পৃষ্ঠের ক্ষেত্রফল একক পরিমাণ বৃদ্ধিতে সঞ্চিত স্থিতিশক্তি বা কৃতকাজ।</td>
+      </tr>
+      <tr>
+        <td><strong>গাণিতিক রূপ</strong></td>
+        <td><span class="m">T</span> = <span class="frac"><span class="num"><span class="m">F</span></span><span class="den"><span class="m">L</span></span></span> (একক দৈর্ঘ্যে বল)।</td>
+        <td><span class="m">E</span> = <span class="frac"><span class="num"><span class="m">W</span></span><span class="den"><span class="m">&Delta;A</span></span></span> (একক ক্ষেত্রফলে কাজ)।</td>
+      </tr>
+      <tr>
+        <td><strong>SI একক ও মাত্রা</strong></td>
+        <td>একক: <span class="m-norm">N&middot;m<sup>&minus;1</sup></span>, মাত্রা: <span class="m-norm">[MT<sup>&minus;2</sup>]</span>।</td>
+        <td>একক: <span class="m-norm">J&middot;m<sup>&minus;2</sup></span>, মাত্রা: <span class="m-norm">[MT<sup>&minus;2</sup>]</span> (সংখ্যাগতভাবে <span class="m">E = T</span>)।</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="question-heading">প্রশ্ন ৭: দৈনন্দিন জীবনে পৃষ্ঠটানের কয়েকটি ব্যবহারিক প্রয়োগ লিখো।</div>
+  <div class="highlight-box">
+    <ol class="clean-list" style="margin: 0;">
+      <li><strong>বৃষ্টির ফোঁটা গোল হওয়া:</strong> পৃষ্ঠটানের জন্য তরল সর্বনিম্ন ক্ষেত্রফল নিতে চায় বলে বৃষ্টির ফোঁটা গোলাকার হয়।</li>
+      <li><strong>পানিতে সুচ বা মশা ভাসা:</strong> পৃষ্ঠটানের কারণে পানির উপরি-তল স্থিতিস্থাপক পর্দার মতো কাজ করে, যা হালকা সুচ বা মশার ওজন ধরে রাখে।</li>
+      <li><strong>কাপড় পরিষ্কার ও তেল ছড়ানো:</strong> সাবান বা ডিটারজেন্ট পানির পৃষ্ঠটান কমিয়ে দেয় বলে ময়লা সহজে পরিষ্কার হয়; সমুদ্রে ঢেউ কমাতে তেল ঢাললেও পৃষ্ঠটান কমে।</li>
+      <li><strong>গরম স্যুপ বেশি সুস্বাদু লাগা:</strong> গরম অবস্থায় পৃষ্ঠটান কম থাকায় স্যুপ জিহ্বার স্বাদকোরকে সহজে ছড়িয়ে পড়ে।</li>
+    </ol>
+  </div>
+
+  <!-- ==================== EXTRA PREP: PART A & FORMULAS ==================== -->
+  <div class="class-box" style="margin-top: 10px;">
+    <div class="class-title">অতিরিক্ত প্রস্তুতি: ক-বিভাগ ও দ্রুত রিভিশন সূত্রাবলি</div>
+  </div>
+
+  <table class="diff-table">
+    <thead>
+      <tr>
+        <th style="width: 45px;">ক্রমিক</th>
+        <th style="width: 28%;">প্রশ্ন / বিষয়</th>
+        <th>সংক্ষিপ্ত উত্তর</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">১</td>
+        <td><strong>পৃষ্ঠটানের একক ও মাত্রা</strong></td>
+        <td>SI একক: <span class="m-norm">N&middot;m<sup>&minus;1</sup></span> বা <span class="m-norm">J&middot;m<sup>&minus;2</sup></span>; মাত্রা: <span class="m-norm">[MT<sup>&minus;2</sup>]</span>।</td>
+      </tr>
+      <tr>
+        <td class="num">২</td>
+        <td><strong>সঙ্কট তাপমাত্রায় পৃষ্ঠটান</strong></td>
+        <td>সঙ্কট তাপমাত্রায় (Critical Temperature) তরলের পৃষ্ঠটান <strong>শূন্য (0)</strong> হয়।</td>
+      </tr>
+      <tr>
+        <td class="num">৩</td>
+        <td><strong>কৈশিকতা (Capillarity)</strong></td>
+        <td>কৈশিক নলে তরলের স্বতঃস্ফূর্তভাবে উপরে ওঠা বা নিচে নামার ঘটনাকে কৈশিকতা বলে।</td>
+      </tr>
+      <tr>
+        <td class="num">৪</td>
+        <td><strong>পানি ও পারদের স্পর্শকোণ</strong></td>
+        <td>কাচ ও বিশুদ্ধ পানির জন্য &approx; 0&deg; (সাধারণ পানির 8&deg;); কাচ ও পারদের জন্য &approx; 140&deg;।</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table class="diff-table">
+    <thead>
+      <tr>
+        <th style="width: 45px;">ক্রমিক</th>
+        <th style="width: 38%;">সূত্রের নাম</th>
+        <th>গাণিতিক সূত্র</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="num">১</td><td>পৃষ্ঠটান ও পৃষ্ঠশক্তি</td><td><span class="m">T</span> = <span class="frac"><span class="num"><span class="m">F</span></span><span class="den"><span class="m">L</span></span></span> &nbsp; এবং &nbsp; <span class="m">E</span> = <span class="frac"><span class="num"><span class="m">W</span></span><span class="den"><span class="m">&Delta;A</span></span></span> = <span class="m">T</span></td></tr>
+      <tr><td class="num">২</td><td>কৈশিক নলে পৃষ্ঠটান</td><td><span class="m">T</span> = <span class="frac"><span class="num"><span class="m">r&rho;g</span>(<span class="m">h</span> + <span class="m">r</span>/3)</span><span class="den">2 cos<span class="m">&theta;</span></span></span> &nbsp;&nbsp;(জুরিনের সূত্র: <span class="m">hr</span> = ধ্রুবক)</td></tr>
+      <tr><td class="num">৩</td><td>বক্রতলের অতিরিক্ত চাপ</td><td><span class="m">P</span> = 2<span class="m">T</span>(<span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>1</sub></span></span> &plusmn; <span class="frac"><span class="num">1</span><span class="den"><span class="m">r</span><sub>2</sub></span></span>) &nbsp;&nbsp;|&nbsp;&nbsp; বুদবুদ: <span class="frac"><span class="num">4<span class="m">T</span></span><span class="den"><span class="m">r</span></span></span>, তরল বিন্দু: <span class="frac"><span class="num">2<span class="m">T</span></span><span class="den"><span class="m">r</span></span></span></td></tr>
+    </tbody>
+  </table>
+
+</body>
+</html>

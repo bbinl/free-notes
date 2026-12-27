@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>পদার্থের ধর্ম, তরঙ্গ ও স্পন্দন | অনার্স ১ম বর্ষ পদার্থবিজ্ঞান</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Kalpurush', 'Siyam Rupali', 'Nirmala UI', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+  }
+
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 32px 24px 48px 24px;
+  }
+
+  header {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px 28px;
+    border-top: 5px solid #0c4b52;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    margin-bottom: 24px;
+  }
+
+  .kicker {
+    color: #c96a1c;
+    font-weight: 700;
+    font-size: 11pt;
+    margin-bottom: 4px;
+  }
+
+  h1 {
+    color: #0c4b52;
+    font-size: 24pt;
+    margin: 0 0 6px 0;
+    line-height: 1.25;
+  }
+
+  .subtitle {
+    color: #475569;
+    font-size: 11.5pt;
+    margin: 0;
+  }
+
+  .section-title {
+    color: #0c4b52;
+    font-size: 14pt;
+    font-weight: 700;
+    margin: 0 0 14px 0;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #cbd5e1;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px 24px;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #0c4b52;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(12, 75, 82, 0.1);
+  }
+
+  .card.upcoming {
+    border-left-color: #94a3b8;
+    opacity: 0.78;
+  }
+
+  .card.upcoming:hover {
+    transform: none;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 9.5pt;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  .badge-ready {
+    background: #ccfbf1;
+    color: #0c4b52;
+  }
+
+  .badge-soon {
+    background: #f1f5f9;
+    color: #64748b;
+  }
+
+  .card-title {
+    color: #0c4b52;
+    font-size: 14pt;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .card-desc {
+    color: #475569;
+    font-size: 10.8pt;
+    margin: 6px 0 14px 0;
+  }
+
+  .topic-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+
+  .tag {
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 9.5pt;
+    padding: 2px 9px;
+    border-radius: 5px;
+    border: 1px solid #e2e8f0;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 10.5pt;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.15s ease;
+  }
+
+  .btn-primary {
+    background: #0c4b52;
+    color: #ffffff;
+  }
+
+  .btn-primary:hover {
+    background: #09383e;
+  }
+
+  .btn-secondary {
+    background: #fff7ed;
+    color: #c96a1c;
+    border: 1.5px solid #c96a1c;
+  }
+
+  .btn-secondary:hover {
+    background: #ffedd5;
+  }
+
+  footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 9.8pt;
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div style="margin-bottom: 10px;">
+        <a href="../index.html" style="text-decoration: none; color: #0c4b52; font-weight: 700; font-size: 10.5pt;">&larr; সকল বিষয় (হোমপেজ)</a>
+      </div>
+      <div class="kicker">জাতীয় বিশ্ববিদ্যালয় | অনার্স ১ম বর্ষ (পদার্থবিজ্ঞান)</div>
+      <h1>পদার্থের ধর্ম, তরঙ্গ ও স্পন্দন</h1>
+      <p class="subtitle">কোর্স কোড: 212703 — অধ্যায়ভিত্তিক পূর্ণাঙ্গ হ্যান্ডনোট ও পরীক্ষার প্রস্তুতি</p>
+    </header>
+
+    <h2 class="section-title">অধ্যায়সমূহ</h2>
+
+    <div class="grid">
+      <!-- Chapter 3 (Ready) -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">অধ্যায় ৩: পৃষ্ঠটান (Surface Tension)</h3>
+          <span class="badge badge-ready">নোট প্রস্তুত (ক্লাস ১ – ৪)</span>
+        </div>
+        <p class="card-desc">
+          ক্লাস ১ থেকে ৪: পৃষ্ঠটানের আণবিক তত্ত্ব, পৃষ্ঠটান ও পৃষ্ঠশক্তির সম্পর্ক (<span class="m">T = E</span>), কৈশিক নলে তরলের উত্থান এবং বক্রতলের অভ্যন্তরে অতিরিক্ত চাপ।
+        </p>
+        <div class="topic-tags">
+          <span class="tag">পৃষ্ঠটানের আণবিক তত্ত্ব</span>
+          <span class="tag">পৃষ্ঠটান ও পৃষ্ঠশক্তি</span>
+          <span class="tag">কৈশিক নল ও স্পর্শকোণ</span>
+          <span class="tag">বক্রতলে অতিরিক্ত চাপ</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="Properties_Chapter3_Notes.html">ওয়েব নোট পড়ুন (HTML)</a>
+          <a class="btn btn-secondary" href="Properties_Chapter3_Notes.pdf" target="_blank">PDF দেখুন / ডাউনলোড</a>
+        </div>
+      </div>
+
+      <!-- Other Chapters (Placeholder) -->
+      <div class="card upcoming">
+        <div class="card-header">
+          <h3 class="card-title">অন্যান্য অধ্যায়সমূহ (অধ্যায় ১, ২, ৪ ও পরবর্তী)</h3>
+          <span class="badge badge-soon">শীঘ্রই আসছে</span>
+        </div>
+        <p class="card-desc" style="margin-bottom: 0;">
+          পরবর্তী অধ্যায়গুলোর নোট তৈরি হলে এখানে একইভাবে লিংক যুক্ত করা হবে।
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      পদার্থের ধর্ম, তরঙ্গ ও স্পন্দন (212703) &bull; অনার্স ১ম বর্ষ পদার্থবিজ্ঞান নোটস
+    </footer>
+  </div>
+</body>
+</html>
