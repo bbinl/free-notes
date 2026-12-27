@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<title>তাপ, তাপগতিবিদ্যা ও বিকিরণ | অধ্যায় ৫</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+    @bottom-left {
+      content: "তাপ, তাপগতিবিদ্যা ও বিকিরণ | অধ্যায় ৫";
+      font-family: 'Kalpurush', 'Siyam Rupali', 'Nirmala UI', sans-serif;
+      font-size: 9pt;
+      color: #64748b;
+    }
+    @bottom-right {
+      content: "পৃষ্ঠা " counter(page) " / " counter(pages);
+      font-family: 'Kalpurush', 'Siyam Rupali', 'Nirmala UI', sans-serif;
+      font-size: 9pt;
+      color: #64748b;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Kalpurush', 'Siyam Rupali', 'Nirmala UI', sans-serif;
+    font-size: 11.5pt;
+    line-height: 1.6;
+    color: #1e293b;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 28px 36px;
+    background: #ffffff;
+  }
+
+  @media print {
+    body {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+    }
+    .screen-only-nav {
+      display: none !important;
+    }
+  }
+
+  @media screen {
+    .page-break {
+      margin-top: 30px;
+      padding-top: 22px;
+      border-top: 1.5px dashed #cbd5e1;
+    }
+  }
+
+  .header-kicker {
+    color: #c96a1c;
+    font-weight: 700;
+    font-size: 10.5pt;
+    margin-bottom: 2px;
+  }
+
+  .header-title {
+    color: #0c4b52;
+    font-size: 23pt;
+    font-weight: 700;
+    margin: 0 0 2px 0;
+    line-height: 1.25;
+  }
+
+  .header-subtitle {
+    color: #334155;
+    font-size: 13pt;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+  }
+
+  .header-divider {
+    border: none;
+    border-top: 2px solid #0c4b52;
+    margin: 0 0 16px 0;
+  }
+
+  .class-box {
+    background-color: #f1f5f9;
+    border-left: 4px solid #0c4b52;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    page-break-inside: avoid;
+  }
+
+  .class-title {
+    color: #0c4b52;
+    font-size: 13pt;
+    font-weight: 700;
+    margin: 0 0 2px 0;
+  }
+
+  .class-link {
+    font-size: 10.5pt;
+    color: #334155;
+    margin: 0;
+  }
+
+  .class-link a {
+    color: #0f766e;
+    text-decoration: underline;
+  }
+
+  .question-heading {
+    color: #0c4b52;
+    font-size: 12.5pt;
+    font-weight: 700;
+    margin: 12px 0 10px 0;
+  }
+
+  table.diff-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 6px;
+    font-size: 10.8pt;
+  }
+
+  table.diff-table th {
+    background-color: #0c4b52;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 9px 10px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+  }
+
+  table.diff-table td {
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    vertical-align: top;
+  }
+
+  table.diff-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+  }
+
+  table.diff-table td.num {
+    text-align: center;
+    font-weight: 700;
+    color: #0c4b52;
+    width: 55px;
+  }
+
+  .page-break {
+    page-break-before: always;
+  }
+
+  .two-col {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 10px;
+  }
+
+  .two-col .text-col {
+    flex: 1.25;
+  }
+
+  .two-col .fig-col {
+    flex: 0.95;
+    text-align: center;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 8px;
+  }
+
+  .fig-caption {
+    font-size: 10pt;
+    font-weight: 700;
+    color: #0c4b52;
+    margin-top: 4px;
+  }
+
+  .math-block {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-family: 'Cambria Math', 'Times New Roman', 'Kalpurush', serif;
+    font-size: 11.8pt;
+    line-height: 2.0;
+  }
+
+  .math-row {
+    display: flex;
+    align-items: baseline;
+    margin: 4px 0;
+    flex-wrap: wrap;
+  }
+
+  .math-lhs {
+    min-width: 72px;
+    font-weight: 600;
+  }
+
+  .math-eq {
+    margin: 0 8px;
+  }
+
+  .frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 3px;
+    line-height: 1.15;
+    font-size: 10.5pt;
+  }
+
+  .frac .num {
+    border-bottom: 1.2px solid #1e293b;
+    padding: 0 4px 2px 4px;
+  }
+
+  .frac .den {
+    padding: 2px 4px 0 4px;
+  }
+
+  .sub-note {
+    font-size: 8.5pt;
+    color: #0f766e;
+    font-family: 'Kalpurush', sans-serif;
+    vertical-align: sub;
+    margin-left: 1px;
+  }
+
+  .strike-term {
+    position: relative;
+    color: #64748b;
+  }
+
+  .strike-term::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    border-top: 1.5px solid #dc2626;
+    transform: rotate(-8deg);
+  }
+
+  .final-eq-box {
+    background: #ecfeff;
+    border: 1.5px solid #0c4b52;
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Cambria Math', 'Times New Roman', 'Kalpurush', serif;
+    font-size: 12.2pt;
+    font-weight: 600;
+  }
+
+  .eq-num {
+    color: #c96a1c;
+    font-weight: 700;
+    font-family: 'Kalpurush', sans-serif;
+  }
+
+  .highlight-box {
+    background: #fff7ed;
+    border-left: 4px solid #c96a1c;
+    border-radius: 5px;
+    padding: 10px 14px;
+    margin: 10px 0;
+  }
+
+  .highlight-title {
+    color: #9a3412;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  ol.proof-steps {
+    padding-left: 20px;
+    margin: 8px 0;
+  }
+
+  ol.proof-steps li {
+    margin-bottom: 6px;
+  }
+
+  .m {
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+    font-style: italic;
+  }
+  .m-norm {
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+    font-style: normal;
+  }
+</style>
+</head>
+<body>
+
+  <div class="screen-only-nav" style="margin-bottom: 14px;">
+    <a href="index.html" style="text-decoration: none; color: #0c4b52; font-weight: 700; font-size: 10.5pt; background: #f1f5f9; padding: 6px 12px; border-radius: 6px; border: 1px solid #cbd5e1;">&larr; অধ্যায়সমূহ</a>
+  </div>
+
+  <!-- ==================== PAGE 1: CLASS 1 ==================== -->
+  <div class="header-kicker">অনার্স ১ম বর্ষ | পদার্থবিজ্ঞান</div>
+  <h1 class="header-title">তাপ, তাপগতিবিদ্যা ও বিকিরণ</h1>
+  <div class="header-subtitle">অধ্যায় ৫: তাপগতিবিদ্যার দ্বিতীয় সূত্র (Second Law of Thermodynamics)</div>
+  <hr class="header-divider" />
+
+  <div class="class-box">
+    <div class="class-title">ক্লাস ১ — প্রত্যাবর্তী ও অপ্রত্যাবর্তী প্রক্রিয়া</div>
+    <p class="class-link">টপিক: প্রত্যাবর্তী এবং অপ্রত্যাবর্তী প্রক্রিয়ার মধ্যে পার্থক্য</p>
+  </div>
+
+  <div class="question-heading">প্রশ্ন: প্রত্যাবর্তী এবং অপ্রত্যাবর্তী প্রক্রিয়ার মধ্যে পার্থক্য লিখ?</div>
+
+  <table class="diff-table">
+    <thead>
+      <tr>
+        <th style="width: 55px;">ক্রমিক</th>
+        <th>প্রত্যাবর্তী প্রক্রিয়া</th>
+        <th>অপ্রত্যাবর্তী প্রক্রিয়া</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">১</td>
+        <td>যে প্রক্রিয়ায় কোনো সিস্টেমের সম্মুখবর্তী পরিবর্তনের পর বিপরীতমুখী হয়ে প্রত্যাবর্তন করতে পারে এবং সম্মুখবর্তী ও বিপরীতমুখী পরিবর্তনের প্রতি স্তরে তাপ ও কাজের ফলাফল সমান ও বিপরীত হয়, তাকে প্রত্যাবর্তী প্রক্রিয়া বলে।</td>
+        <td>যে প্রক্রিয়ায় কোনো সিস্টেমের সম্মুখবর্তী পরিবর্তনের পর বিপরীতমুখী হয়ে প্রত্যাবর্তন করতে পারে না এবং সম্মুখবর্তী ও বিপরীতমুখী পরিবর্তনের প্রতি স্তরে তাপ ও কাজের ফলাফল সমান ও বিপরীত হয় না, তাকে অপ্রত্যাবর্তী প্রক্রিয়া বলে।</td>
+      </tr>
+      <tr>
+        <td class="num">২</td>
+        <td>এ প্রক্রিয়া অত্যন্ত ধীরে ধীরে সংঘটিত হয়।</td>
+        <td>এ প্রক্রিয়া দ্রুততার সাথে সংঘটিত হয়।</td>
+      </tr>
+      <tr>
+        <td class="num">৩</td>
+        <td>এ প্রক্রিয়া স্বতঃস্ফূর্তভাবে ঘটে না।</td>
+        <td>এ প্রক্রিয়া হঠাৎ স্বতঃস্ফূর্তভাবে ঘটে।</td>
+      </tr>
+      <tr>
+        <td class="num">৪</td>
+        <td>সিস্টেম প্রাথমিক অবস্থায় ফিরে আসে।</td>
+        <td>সিস্টেম প্রাথমিক অবস্থায় ফিরে আসতে পারে না।</td>
+      </tr>
+      <tr>
+        <td class="num">৫</td>
+        <td>এ প্রক্রিয়ায় সিস্টেমের তাপগতীয় সাম্যাবস্থা বজায় থাকে।</td>
+        <td>এ প্রক্রিয়ায় সিস্টেমের তাপগতীয় সাম্যাবস্থা বজায় থাকে না।</td>
+      </tr>
+      <tr>
+        <td class="num">৬</td>
+        <td>এ প্রক্রিয়ায় শক্তির অপচয় হয় না।</td>
+        <td>এ প্রক্রিয়ায় শক্তির অপচয় হয়।</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ==================== PAGE 2: CLASS 2 ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box">
+    <div class="class-title">ক্লাস ২ (অংশ ১) — কার্ণো চক্রে কৃতকাজের রাশিমালা</div>
+    <p class="class-link">টপিক: কার্ণো চক্রের P-V গ্রাফ ও মোট কৃতকাজ প্রতিপাদন</p>
+  </div>
+
+  <div class="question-heading">প্রশ্ন: কার্ণো চক্রে কৃতকাজের রাশিমালা প্রতিপাদন করো?</div>
+
+  <div class="two-col">
+    <div class="text-col">
+      <p style="margin-top: 0;">
+        ধরি, <span class="m-norm">ABCD</span> একটি কার্ণো চক্র। যেখানে <span class="m-norm">AB</span> ও <span class="m-norm">CD</span> সমোষ্ণ প্রক্রিয়া এবং <span class="m-norm">BC</span> ও <span class="m-norm">DA</span> রুদ্ধতাপীয় প্রক্রিয়া নির্দেশ করে। সম্পূর্ণ চক্রে কৃতকাজ <span class="m-norm">ABCD</span> দ্বারা আবদ্ধ ক্ষেত্রফলের সমান হবে।
+      </p>
+      <p style="margin-bottom: 0;">
+        এখানে, <span class="m-norm">AB</span> সমোষ্ণ রেখার তাপমাত্রা <span class="m">T</span><sub>1</sub> এবং <span class="m-norm">CD</span> সমোষ্ণ রেখার তাপমাত্রা <span class="m">T</span><sub>2</sub>।
+      </p>
+    </div>
+    <div class="fig-col">
+      <svg viewBox="0 0 280 215" width="100%" height="185" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+          <marker id="arrow-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c96a1c" />
+          </marker>
+        </defs>
+        <!-- Axes -->
+        <line x1="35" y1="185" x2="260" y2="185" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)" />
+        <line x1="35" y1="185" x2="35" y2="15" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)" />
+        <text x="20" y="24" font-size="14" font-style="italic" font-weight="bold" fill="#0c4b52">P</text>
+        <text x="255" y="198" font-size="14" font-style="italic" font-weight="bold" fill="#0c4b52">V</text>
+        <text x="20" y="198" font-size="13" font-weight="bold" fill="#334155">O</text>
+
+        <!-- Shaded Carnot area -->
+        <path d="M 75 48 Q 125 78 185 88 Q 202 128 220 155 Q 152 146 105 128 Q 88 92 75 48 Z" fill="#ccfbf1" opacity="0.55" />
+
+        <!-- AB: Isothermal expansion (T1) -->
+        <path d="M 75 48 Q 125 78 185 88" fill="none" stroke="#0c4b52" stroke-width="2.2" marker-mid="url(#arrow-red)" />
+        <!-- BC: Adiabatic expansion -->
+        <path d="M 185 88 Q 202 128 220 155" fill="none" stroke="#0c4b52" stroke-width="2.2" />
+        <!-- CD: Isothermal compression (T2) -->
+        <path d="M 220 155 Q 152 146 105 128" fill="none" stroke="#0c4b52" stroke-width="2.2" />
+        <!-- DA: Adiabatic compression -->
+        <path d="M 105 128 Q 88 92 75 48" fill="none" stroke="#0c4b52" stroke-width="2.2" />
+
+        <!-- Direction arrows on curves -->
+        <polygon points="133,71 124,65 125,74" fill="#c96a1c" />
+        <polygon points="204,126 196,119 205,116" fill="#c96a1c" />
+        <polygon points="155,144 164,149 164,140" fill="#c96a1c" />
+        <polygon points="88,83 96,90 87,93" fill="#c96a1c" />
+
+        <!-- Points -->
+        <circle cx="75" cy="48" r="3.5" fill="#c96a1c" />
+        <circle cx="185" cy="88" r="3.5" fill="#c96a1c" />
+        <circle cx="220" cy="155" r="3.5" fill="#c96a1c" />
+        <circle cx="105" cy="128" r="3.5" fill="#c96a1c" />
+
+        <!-- Labels -->
+        <text x="64" y="40" font-size="11.5" font-weight="bold" fill="#1e293b">A (P₁, V₁)</text>
+        <text x="190" y="84" font-size="11.5" font-weight="bold" fill="#1e293b">B (P₂, V₂)</text>
+        <text x="212" y="172" font-size="11.5" font-weight="bold" fill="#1e293b">C (P₃, V₃)</text>
+        <text x="43" y="138" font-size="11.5" font-weight="bold" fill="#1e293b">D (P₄, V₄)</text>
+
+        <text x="132" y="60" font-size="12" font-style="italic" font-weight="bold" fill="#c96a1c">T₁</text>
+        <text x="155" y="162" font-size="12" font-style="italic" font-weight="bold" fill="#c96a1c">T₂</text>
+      </svg>
+      <div class="fig-caption">চিত্র: কার্ণো চক্রের P-V graph</div>
+    </div>
+  </div>
+
+  <div class="math-block">
+    <div class="math-row">
+      <span class="math-lhs"><span class="m">W</span><sub>total</sub></span>
+      <span class="math-eq">=</span>
+      <span>(<span class="m">W</span><sub>AB</sub>)<span class="sub-note">সমোষ্ণ</span> + (<span class="m">W</span><sub>BC</sub>)<span class="sub-note">রুদ্ধ</span> + (<span class="m">W</span><sub>CD</sub>)<span class="sub-note">সমোষ্ণ</span> + (<span class="m">W</span><sub>DA</sub>)<span class="sub-note">রুদ্ধ</span></span>
+    </div>
+
+    <div class="math-row">
+      <span class="math-lhs"></span>
+      <span class="math-eq">=</span>
+      <span>
+        <span class="m">nRT</span><sub>1</sub> ln
+        <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+        +
+        <span class="frac"><span class="num"><span class="m">nR</span></span><span class="den">&gamma; &minus; 1</span></span>
+        [<span class="m">T</span><sub>1</sub> &minus; <span class="m">T</span><sub>2</sub>]
+        +
+        <span class="m">nRT</span><sub>2</sub> ln
+        <span class="frac"><span class="num"><span class="m">V</span><sub>4</sub></span><span class="den"><span class="m">V</span><sub>3</sub></span></span>
+        +
+        <span class="frac"><span class="num"><span class="m">nR</span></span><span class="den">&gamma; &minus; 1</span></span>
+        [<span class="m">T</span><sub>2</sub> &minus; <span class="m">T</span><sub>1</sub>]
+      </span>
+    </div>
+
+    <div class="math-row">
+      <span class="math-lhs"></span>
+      <span class="math-eq">=</span>
+      <span>
+        <span class="m">nRT</span><sub>1</sub> ln
+        <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+        +
+        <span class="strike-term">
+          <span class="frac"><span class="num"><span class="m">nR</span></span><span class="den">&gamma; &minus; 1</span></span>
+          [<span class="m">T</span><sub>1</sub> &minus; <span class="m">T</span><sub>2</sub>]
+        </span>
+        +
+        <span class="m">nRT</span><sub>2</sub> ln
+        <span class="frac"><span class="num"><span class="m">V</span><sub>4</sub></span><span class="den"><span class="m">V</span><sub>3</sub></span></span>
+        &minus;
+        <span class="strike-term">
+          <span class="frac"><span class="num"><span class="m">nR</span></span><span class="den">&gamma; &minus; 1</span></span>
+          [<span class="m">T</span><sub>1</sub> &minus; <span class="m">T</span><sub>2</sub>]
+        </span>
+      </span>
+    </div>
+
+    <div class="math-row">
+      <span class="math-lhs"></span>
+      <span class="math-eq">=</span>
+      <span>
+        <span class="m">nR</span> <span style="font-size: 14pt; font-weight: 400;">[</span> <span class="m">T</span><sub>1</sub> ln
+        <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+        + <span class="m">T</span><sub>2</sub> ln
+        <span class="frac"><span class="num"><span class="m">V</span><sub>4</sub></span><span class="den"><span class="m">V</span><sub>3</sub></span></span>
+        <span style="font-size: 14pt; font-weight: 400;">]</span>
+      </span>
+    </div>
+  </div>
+
+  <div class="final-eq-box">
+    <span>
+      &there4; <span class="m">W</span><sub>total</sub> = <span class="m">nR</span> <span style="font-size: 14pt; font-weight: 400;">[</span> <span class="m">T</span><sub>1</sub> ln
+      <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+      &minus; <span class="m">T</span><sub>2</sub> ln
+      <span class="frac"><span class="num"><span class="m">V</span><sub>3</sub></span><span class="den"><span class="m">V</span><sub>4</sub></span></span>
+      <span style="font-size: 14pt; font-weight: 400;">]</span>
+    </span>
+    <span class="eq-num">——— (১)</span>
+  </div>
+
+  <p style="margin-top: 8px;">
+    যেখানে, কার্যনির্বাহী বস্তু হিসেবে <span class="m">n</span> মোল গ্যাস ব্যবহার করা হয়েছে এবং <span class="m-norm">AB</span> ও <span class="m-norm">CD</span> রেখার তাপমাত্রা যথাক্রমে <span class="m">T</span><sub>1</sub> এবং <span class="m">T</span><sub>2</sub>। এটিই (সমীকরণ ১) হচ্ছে কার্ণো চক্রে মোট কৃতকাজের রাশিমালা।
+  </p>
+
+  <!-- ==================== PAGE 3: CARNOT'S THEOREM ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 8px 14px; margin-bottom: 10px;">
+    <div class="class-title">ক্লাস ২ (অংশ ২) — কার্নোর উপপাদ্য (Carnot's Theorem)</div>
+    <p class="class-link">টপিক: একই তাপমাত্রা সীমার মধ্যে কার্যরত তাপ ইঞ্জিনের কর্মদক্ষতা</p>
+  </div>
+
+  <div class="question-heading" style="margin: 8px 0 6px 0;">প্রশ্ন: একই তাপমাত্রা পরিসরে কার্যরত প্রত্যাবর্তী ইঞ্জিনের দক্ষতা সর্বদা অপ্রত্যাবর্তী ইঞ্জিনের দক্ষতা অপেক্ষা বেশি (কার্নোর উপপাদ্য) — প্রমাণ করো।</div>
+
+  <div class="two-col" style="margin-top: 8px; margin-bottom: 6px;">
+    <div class="text-col" style="font-size: 10.8pt; line-height: 1.52;">
+      <p style="margin: 0 0 6px 0;">
+        <strong>উত্তর:</strong> মনে করি, একটি অপ্রত্যাবর্তী ইঞ্জিন <span class="m">H</span> ও একটি প্রত্যাবর্তী ইঞ্জিন <span class="m">H</span>&prime;-এর উভয়ই <span class="m">T</span><sub>1</sub> ও <span class="m">T</span><sub>2</sub> তাপমাত্রার মধ্যে কাজ করছে, যেখানে <span class="m">T</span><sub>1</sub> &gt; <span class="m">T</span><sub>2</sub>। এক্ষেত্রে <span class="m">H</span> অগ্রমুখে এবং <span class="m">H</span>&prime; হিমায়করূপে কাজ করছে, যেখানে তারা যান্ত্রিকভাবে যুক্ত।
+      </p>
+      <p style="margin: 4px 0;">এখানে,</p>
+      <ul style="padding-left: 18px; margin: 2px 0 6px 0;">
+        <li><span class="m">H</span> ইঞ্জিন <span class="m">T</span><sub>1</sub> তাপমাত্রায় <span class="m">Q</span><sub>1</sub> তাপ গ্রহণ করে এবং <span class="m">T</span><sub>2</sub> তাপমাত্রায় <span class="m">Q</span><sub>2</sub> ত্যাগ করে।</li>
+        <li>আর <span class="m">H</span>&prime; ইঞ্জিন কাজ করে <span class="m">T</span><sub>2</sub> ও <span class="m">T</span><sub>1</sub> এবং <span class="m">Q</span><sub>2</sub>&prime; ও <span class="m">Q</span><sub>1</sub>&prime;-এর মধ্যে।</li>
+      </ul>
+      <p style="margin: 4px 0;">
+        আপাতত ধরি, <span class="m">H</span>-এর দক্ষতা (<span class="m">&eta;</span>) হলো <span class="m">H</span>&prime;-এর দক্ষতা (<span class="m">&eta;</span>&prime;)-এর চেয়ে বেশি। অর্থাৎ, <strong><span class="m">&eta;</span> &gt; <span class="m">&eta;</span>&prime;</strong>
+      </p>
+    </div>
+    <div class="fig-col" style="padding: 6px; flex: 0.85;">
+      <svg viewBox="0 0 270 215" width="100%" height="182" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+          <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c96a1c" />
+          </marker>
+        </defs>
+        <!-- Source T1 -->
+        <rect x="20" y="14" width="230" height="24" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+        <text x="135" y="30" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#7f1d1d">T₁</text>
+
+        <!-- Net heat arrow into T1 -->
+        <line x1="135" y1="62" x2="135" y2="40" stroke="#c96a1c" stroke-width="1.6" marker-end="url(#arr-amber)" />
+        <text x="135" y="75" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#9a3412">Q₁&prime; &minus; Q₁</text>
+
+        <!-- Engine H (left) -->
+        <rect x="48" y="88" width="44" height="36" rx="4" fill="#ecfeff" stroke="#0c4b52" stroke-width="1.8" />
+        <text x="70" y="111" text-anchor="middle" font-size="13.5" font-weight="bold" font-style="italic" fill="#0c4b52">H</text>
+
+        <!-- Engine H' (right) -->
+        <rect x="178" y="88" width="44" height="36" rx="4" fill="#fff7ed" stroke="#c96a1c" stroke-width="1.8" />
+        <text x="200" y="111" text-anchor="middle" font-size="13.5" font-weight="bold" font-style="italic" fill="#9a3412">H&prime;</text>
+
+        <!-- Mechanical coupling W -->
+        <rect x="92" y="102" width="86" height="8" fill="#fed7aa" stroke="#c96a1c" stroke-width="1.2" />
+        <text x="135" y="124" text-anchor="middle" font-size="11" font-weight="bold" font-style="italic" fill="#c96a1c">W</text>
+
+        <!-- Sink T2 -->
+        <rect x="20" y="176" width="230" height="24" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+        <text x="135" y="192" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e3a8a">T₂</text>
+
+        <!-- Net heat arrow out of T2 -->
+        <line x1="135" y1="176" x2="135" y2="154" stroke="#c96a1c" stroke-width="1.6" marker-end="url(#arr-amber)" />
+        <text x="135" y="148" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#9a3412">Q₂&prime; &minus; Q₂</text>
+
+        <!-- H flows (downward) -->
+        <line x1="70" y1="38" x2="70" y2="86" stroke="#0c4b52" stroke-width="1.7" marker-end="url(#arr-teal)" />
+        <text x="54" y="66" font-size="11" font-weight="bold" fill="#0c4b52">Q₁</text>
+        <line x1="70" y1="124" x2="70" y2="174" stroke="#0c4b52" stroke-width="1.7" marker-end="url(#arr-teal)" />
+        <text x="54" y="155" font-size="11" font-weight="bold" fill="#0c4b52">Q₂</text>
+
+        <!-- H' flows (upward) -->
+        <line x1="200" y1="176" x2="200" y2="126" stroke="#c96a1c" stroke-width="1.7" marker-end="url(#arr-amber)" />
+        <text x="210" y="155" font-size="11" font-weight="bold" fill="#9a3412">Q₂&prime;</text>
+        <line x1="200" y1="88" x2="200" y2="40" stroke="#c96a1c" stroke-width="1.7" marker-end="url(#arr-amber)" />
+        <text x="210" y="66" font-size="11" font-weight="bold" fill="#9a3412">Q₁&prime;</text>
+      </svg>
+      <div class="fig-caption">চিত্র: সংযুক্ত ব্যবস্থা (<span class="m">H</span> ও <span class="m">H</span>&prime;)</div>
+    </div>
+  </div>
+
+  <div class="math-block" style="margin: 4px 0 8px 0; padding: 8px 14px; line-height: 1.8; font-size: 11pt;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>
+        বা, &nbsp; <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub> &minus; <span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub></span></span>
+        &gt;
+        <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub>&prime; &minus; <span class="m">Q</span><sub>2</sub>&prime;</span><span class="den"><span class="m">Q</span><sub>1</sub>&prime;</span></span>
+      </span>
+      <span class="eq-num">——— (i)</span>
+    </div>
+    <div style="margin-top: 3px;">
+      এক্ষেত্রে ইঞ্জিন দুটির বেলায় কৃত কাজ সমান। অর্থাৎ, <span class="m">W</span> = <span class="m">W</span>&prime;
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
+      <span>&there4; <span class="m">Q</span><sub>1</sub> &minus; <span class="m">Q</span><sub>2</sub> = <span class="m">Q</span><sub>1</sub>&prime; &minus; <span class="m">Q</span><sub>2</sub>&prime;</span>
+      <span class="eq-num">——— (ii)</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
+      <span>তাই, <span class="m">Q</span><sub>1</sub>&prime; &minus; <span class="m">Q</span><sub>1</sub> = <span class="m">Q</span><sub>2</sub>&prime; &minus; <span class="m">Q</span><sub>2</sub></span>
+      <span class="eq-num">——— (iii)</span>
+    </div>
+    <div style="margin-top: 4px;">
+      এখন, (ii) নং-কে (i) নং-এ বসিয়ে পাই: &nbsp;
+      <span class="frac"><span class="num">1</span><span class="den"><span class="m">Q</span><sub>1</sub></span></span>
+      &gt;
+      <span class="frac"><span class="num">1</span><span class="den"><span class="m">Q</span><sub>1</sub>&prime;</span></span>
+      &nbsp;&nbsp;বা,&nbsp;&nbsp;
+      <span class="m">Q</span><sub>1</sub>&prime; &gt; <span class="m">Q</span><sub>1</sub>
+      &nbsp;&nbsp;&there4;&nbsp;&nbsp;
+      <strong><span class="m">Q</span><sub>1</sub>&prime; &minus; <span class="m">Q</span><sub>1</sub> &gt; 0</strong>
+    </div>
+    <div style="margin-top: 2px;">
+      এবং তাই (iii) নং থেকে: &nbsp; <strong><span class="m">Q</span><sub>2</sub>&prime; &minus; <span class="m">Q</span><sub>2</sub> &gt; 0</strong>
+    </div>
+  </div>
+
+  <div class="highlight-box" style="padding: 9px 14px; margin: 6px 0 0 0; font-size: 10.8pt; line-height: 1.55;">
+    <div class="highlight-title" style="margin-bottom: 3px;">বৈপরীত্য ও সিদ্ধান্ত:</div>
+    অতএব, উষ্ণ উৎস পজিটিভ (<span class="m">Q</span><sub>1</sub>&prime; &minus; <span class="m">Q</span><sub>1</sub>) পরিমাণ তাপ লাভ করে এবং শীতল উৎস পজিটিভ (<span class="m">Q</span><sub>2</sub>&prime; &minus; <span class="m">Q</span><sub>2</sub>) পরিমাণ তাপ হারায়; অথচ সংযুক্ত সিস্টেম <span class="m">H</span> + <span class="m">H</span>&prime; দ্বারা কোনো কাজই সম্পাদিত হয় না—যা <strong>তাপগতিবিদ্যার দ্বিতীয় সূত্রের পরিপন্থী</strong>।
+    <br />
+    তাই <span class="m">&eta;</span> &gt; <span class="m">&eta;</span>&prime; হতে পারে না এবং <strong><span class="m">&eta;</span>&prime; &gt; <span class="m">&eta;</span></strong> হবে। অর্থাৎ, একই তাপমাত্রা পরিসরে কার্যরত প্রত্যাবর্তী ইঞ্জিনের দক্ষতা সর্বদা অপ্রত্যাবর্তী ইঞ্জিনের দক্ষতা অপেক্ষা বেশি, যা <strong>কার্নোর উপপাদ্য</strong>। <strong>(প্রমাণিত)</strong>
+  </div>
+
+  <!-- ==================== PAGE 4: CLASS 3 ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 8px 14px; margin-bottom: 10px;">
+    <div class="class-title">ক্লাস ৩ — কার্ণো ইঞ্জিনের কর্মদক্ষতা নির্ণয়</div>
+    <p class="class-link">টপিক: কার্ণো ইঞ্জিনের কর্মদক্ষতার রাশিমালা প্রতিপাদন</p>
+  </div>
+
+  <div class="question-heading" style="margin: 8px 0 6px 0;">প্রশ্ন: কার্ণো ইঞ্জিনের কর্মদক্ষতা নির্ণয়ের রাশিমালা প্রতিপাদন করো?</div>
+
+  <div class="two-col" style="margin-bottom: 6px;">
+    <div class="text-col" style="font-size: 11pt; line-height: 1.52;">
+      <p style="margin: 0 0 6px 0;">
+        কর্মদক্ষতাকে <span class="m">&eta;</span> (ইটা) দ্বারা প্রকাশ করা হয়। ধরি, একটি কার্ণো ইঞ্জিন <span class="m">T</span><sub>1</sub> তাপমাত্রার <strong>তাপ উৎস</strong> হতে <span class="m">Q</span><sub>1</sub> পরিমাণ তাপ গ্রহণ করে, <span class="m">W</span> পরিমাণ কাজ সম্পাদন করে এবং <span class="m">T</span><sub>2</sub> তাপমাত্রার <strong>তাপ গ্রাহকে</strong> <span class="m">Q</span><sub>2</sub> পরিমাণ তাপ বর্জন করে।
+      </p>
+      <p style="margin: 0 0 6px 0;">
+        অতএব, কৃতকাজ <span class="m">W</span> = <span class="m">Q</span><sub>1</sub> &minus; <span class="m">Q</span><sub>2</sub>।
+      </p>
+      <div class="math-block" style="margin: 4px 0; padding: 6px 12px; line-height: 1.75;">
+        <span class="m">&eta;</span> =
+        <span class="frac"><span class="num">কৃতকাজ</span><span class="den">গৃহীত তাপ</span></span>
+        =
+        <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub> &minus; <span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub></span></span>
+        = 1 &minus;
+        <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub></span></span>
+        &nbsp;&nbsp;<span class="eq-num">——— (১)</span>
+      </div>
+    </div>
+    <div class="fig-col" style="padding: 6px; flex: 0.75;">
+      <svg viewBox="0 0 230 175" width="100%" height="150" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-c3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+          <marker id="arr-c3w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c96a1c" />
+          </marker>
+        </defs>
+        <rect x="20" y="6" width="150" height="28" rx="5" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+        <text x="95" y="24" text-anchor="middle" font-size="11" font-weight="bold" fill="#7f1d1d">তাপ উৎস, T₁</text>
+
+        <line x1="95" y1="34" x2="95" y2="62" stroke="#0c4b52" stroke-width="1.8" marker-end="url(#arr-c3)" />
+        <text x="77" y="52" font-size="11" font-weight="bold" fill="#0c4b52">Q₁</text>
+
+        <circle cx="95" cy="87" r="22" fill="#ecfeff" stroke="#0c4b52" stroke-width="2" />
+        <text x="95" y="91" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0c4b52">ইঞ্জিন</text>
+
+        <line x1="117" y1="87" x2="172" y2="87" stroke="#c96a1c" stroke-width="1.8" marker-end="url(#arr-c3w)" />
+        <text x="176" y="91" font-size="10.5" font-weight="bold" fill="#c96a1c">W = Q₁&minus;Q₂</text>
+
+        <line x1="95" y1="109" x2="95" y2="137" stroke="#0c4b52" stroke-width="1.8" marker-end="url(#arr-c3)" />
+        <text x="77" y="127" font-size="11" font-weight="bold" fill="#0c4b52">Q₂</text>
+
+        <rect x="20" y="140" width="150" height="28" rx="5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+        <text x="95" y="158" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e3a8a">তাপ গ্রাহক, T₂</text>
+      </svg>
+      <div class="fig-caption">চিত্র: কার্ণো ইঞ্জিনের তাপ প্রবাহ</div>
+    </div>
+  </div>
+
+  <div class="two-col" style="margin-bottom: 6px;">
+    <div class="text-col" style="font-size: 11pt; line-height: 1.5;">
+      <p style="margin: 0 0 4px 0;">
+        এটি যেকোনো ইঞ্জিনের কর্মদক্ষতা। কার্ণো ইঞ্জিনের ক্ষেত্রে <span class="m">Q</span><sub>2</sub>/<span class="m">Q</span><sub>1</sub>-এর পরিবর্তে <span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub> আনতে হবে। কার্ণো চক্রে <span class="m-norm">AB</span> ও <span class="m-norm">CD</span> সমোষ্ণ রেখা এবং <span class="m-norm">BC</span> ও <span class="m-norm">AD</span> রুদ্ধতাপীয় রেখা।
+      </p>
+      <p style="margin: 0 0 4px 0;">
+        তাপগতিবিদ্যার ১ম সূত্র <span class="m">dQ</span> = <span class="m">dU</span> + <span class="m">dW</span> হতে, সমোষ্ণ প্রক্রিয়ায় <span class="m">dU</span> = 0 হওয়ায় <span class="m">Q</span> = <span class="m">W</span> = <span class="m">nRT</span> ln(<span class="m">V</span><sub>2</sub>/<span class="m">V</span><sub>1</sub>)।
+      </p>
+      <ul style="padding-left: 18px; margin: 4px 0;">
+        <li><span class="m-norm">A &rarr; B</span> সমোষ্ণ প্রসারণে গৃহীত তাপ: <span class="m">Q</span><sub>1</sub> = <span class="m">nRT</span><sub>1</sub> ln<span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span></li>
+        <li><span class="m-norm">C &rarr; D</span> সমোষ্ণ সংকোচনে বর্জিত তাপ: <span class="m">Q</span><sub>2</sub> = <span class="m">nRT</span><sub>2</sub> ln<span class="frac"><span class="num"><span class="m">V</span><sub>3</sub></span><span class="den"><span class="m">V</span><sub>4</sub></span></span></li>
+      </ul>
+    </div>
+    <div class="fig-col" style="padding: 6px; flex: 0.75;">
+      <svg viewBox="0 0 260 190" width="100%" height="150" xmlns="http://www.w3.org/2000/svg">
+        <line x1="30" y1="165" x2="245" y2="165" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr-c3)" />
+        <line x1="30" y1="165" x2="30" y2="12" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr-c3)" />
+        <text x="15" y="20" font-size="13" font-style="italic" font-weight="bold" fill="#0c4b52">P</text>
+        <text x="238" y="178" font-size="13" font-style="italic" font-weight="bold" fill="#0c4b52">V</text>
+        <path d="M 65 40 Q 112 66 168 75" fill="none" stroke="#0c4b52" stroke-width="2" />
+        <path d="M 168 75 Q 186 112 204 138" fill="none" stroke="#0c4b52" stroke-width="2" />
+        <path d="M 204 138 Q 140 130 95 114" fill="none" stroke="#0c4b52" stroke-width="2" />
+        <path d="M 95 114 Q 78 80 65 40" fill="none" stroke="#0c4b52" stroke-width="2" />
+        <circle cx="65" cy="40" r="3" fill="#c96a1c" />
+        <circle cx="168" cy="75" r="3" fill="#c96a1c" />
+        <circle cx="204" cy="138" r="3" fill="#c96a1c" />
+        <circle cx="95" cy="114" r="3" fill="#c96a1c" />
+        <text x="56" y="33" font-size="10.5" font-weight="bold">A (P₁,V₁)</text>
+        <text x="172" y="72" font-size="10.5" font-weight="bold">B (P₂,V₂)</text>
+        <text x="195" y="153" font-size="10.5" font-weight="bold">C (P₃,V₃)</text>
+        <text x="36" y="122" font-size="10.5" font-weight="bold">D (P₄,V₄)</text>
+        <text x="115" y="52" font-size="11" font-style="italic" font-weight="bold" fill="#c96a1c">T₁ (Q₁)</text>
+        <text x="138" y="146" font-size="11" font-style="italic" font-weight="bold" fill="#c96a1c">T₂ (Q₂)</text>
+      </svg>
+      <div class="fig-caption">চিত্র: কার্ণো চক্র</div>
+    </div>
+  </div>
+
+  <div class="math-block" style="margin: 6px 0; padding: 6px 12px; line-height: 1.7; font-size: 11.2pt;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>
+        &there4; <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">Q</span><sub>2</sub></span></span>
+        =
+        <span class="frac">
+          <span class="num"><span class="m">nRT</span><sub>1</sub> ln(<span class="m">V</span><sub>2</sub>/<span class="m">V</span><sub>1</sub>)</span>
+          <span class="den"><span class="m">nRT</span><sub>2</sub> ln(<span class="m">V</span><sub>3</sub>/<span class="m">V</span><sub>4</sub>)</span>
+        </span>
+        =
+        <span class="frac">
+          <span class="num"><span class="m">T</span><sub>1</sub> ln(<span class="m">V</span><sub>2</sub>/<span class="m">V</span><sub>1</sub>)</span>
+          <span class="den"><span class="m">T</span><sub>2</sub> ln(<span class="m">V</span><sub>3</sub>/<span class="m">V</span><sub>4</sub>)</span>
+        </span>
+      </span>
+      <span class="eq-num">——— (২)</span>
+    </div>
+  </div>
+
+  <p style="margin: 4px 0; font-size: 11pt;">
+    এখন, রুদ্ধতাপীয় প্রক্রিয়ার ক্ষেত্রে আমরা জানি <span class="m">T</span><sub>1</sub><span class="m">V</span><sub>1</sub><sup>&gamma;&minus;1</sup> = <span class="m">T</span><sub>2</sub><span class="m">V</span><sub>2</sub><sup>&gamma;&minus;1</sup>।
+  </p>
+
+  <div class="math-block" style="margin: 4px 0; padding: 6px 12px; line-height: 1.75; font-size: 11pt;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span><strong><span class="m-norm">BC</span> রুদ্ধতাপীয় রেখার জন্য:</strong> &nbsp; <span class="m">T</span><sub>1</sub><span class="m">V</span><sub>2</sub><sup>&gamma;&minus;1</sup> = <span class="m">T</span><sub>2</sub><span class="m">V</span><sub>3</sub><sup>&gamma;&minus;1</sup> &nbsp;&rArr;&nbsp; <span class="frac"><span class="num"><span class="m">T</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> = <span style="font-size:13pt;">(</span><span class="frac"><span class="num"><span class="m">V</span><sub>3</sub></span><span class="den"><span class="m">V</span><sub>2</sub></span></span><span style="font-size:13pt;">)</span><sup>&gamma;&minus;1</sup></span>
+      <span class="eq-num">——— (৩)</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px;">
+      <span><strong><span class="m-norm">AD</span> রুদ্ধতাপীয় রেখার জন্য:</strong> &nbsp; <span class="m">T</span><sub>1</sub><span class="m">V</span><sub>1</sub><sup>&gamma;&minus;1</sup> = <span class="m">T</span><sub>2</sub><span class="m">V</span><sub>4</sub><sup>&gamma;&minus;1</sup> &nbsp;&rArr;&nbsp; <span class="frac"><span class="num"><span class="m">T</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> = <span style="font-size:13pt;">(</span><span class="frac"><span class="num"><span class="m">V</span><sub>4</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span><span style="font-size:13pt;">)</span><sup>&gamma;&minus;1</sup></span>
+      <span class="eq-num">——— (৪)</span>
+    </div>
+    <div style="margin-top: 4px;">
+      (৩) ও (৪) তুলনা করে: &nbsp;
+      <span style="font-size:13pt;">(</span><span class="frac"><span class="num"><span class="m">V</span><sub>4</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span><span style="font-size:13pt;">)</span><sup>&gamma;&minus;1</sup>
+      =
+      <span style="font-size:13pt;">(</span><span class="frac"><span class="num"><span class="m">V</span><sub>3</sub></span><span class="den"><span class="m">V</span><sub>2</sub></span></span><span style="font-size:13pt;">)</span><sup>&gamma;&minus;1</sup>
+      &nbsp;&rArr;&nbsp;
+      <span class="frac"><span class="num"><span class="m">V</span><sub>4</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+      =
+      <span class="frac"><span class="num"><span class="m">V</span><sub>3</sub></span><span class="den"><span class="m">V</span><sub>2</sub></span></span>
+      &nbsp;&rArr;&nbsp;
+      <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+      =
+      <span class="frac"><span class="num"><span class="m">V</span><sub>3</sub></span><span class="den"><span class="m">V</span><sub>4</sub></span></span>
+    </div>
+  </div>
+
+  <p style="margin: 4px 0; font-size: 11pt;">
+    সুতরাং, সমীকরণ (২) থেকে ln(<span class="m">V</span><sub>2</sub>/<span class="m">V</span><sub>1</sub>) ও ln(<span class="m">V</span><sub>3</sub>/<span class="m">V</span><sub>4</sub>) কাটাকাটি গিয়ে পাই:
+    <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">Q</span><sub>2</sub></span></span> = <span class="frac"><span class="num"><span class="m">T</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span>
+    &nbsp;&rArr;&nbsp;
+    <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub></span></span> = <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>।
+    এই মান (১)-এ বসিয়ে পাই:
+  </p>
+
+  <div class="final-eq-box" style="margin: 6px 0; padding: 7px 14px;">
+    <span>
+      &there4; <span class="m">&eta;</span> = 1 &minus; <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>
+      &nbsp;&nbsp;অথবা শতকরায়,&nbsp;&nbsp;
+      <span class="m">&eta;</span> = <span style="font-size:14pt; font-weight:400;">(</span>1 &minus; <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span><span style="font-size:14pt; font-weight:400;">)</span> &times; 100%
+    </span>
+    <span class="eq-num">——— (প্রমাণিত)</span>
+  </div>
+
+  <!-- ==================== PAGE 5: CLASS 4 ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 8px 14px; margin-bottom: 10px;">
+    <div class="class-title">ক্লাস ৪ — এনট্রপি ও এনট্রপির ভৌত তাৎপর্য</div>
+    <p class="class-link">টপিক: এনট্রপির ধারণা, সূত্র ও ভৌত তাৎপর্য</p>
+  </div>
+
+  <div class="highlight-box" style="padding: 8px 12px; margin: 6px 0 10px 0; font-size: 10.8pt; line-height: 1.52;">
+    <div class="highlight-title" style="margin-bottom: 3px;">মূল ধারণা (Basic Concepts):</div>
+    <ul style="padding-left: 18px; margin: 2px 0;">
+      <li><strong>সংজ্ঞা (রুদ্ধতাপীয় প্রক্রিয়া):</strong> সমচাপ প্রক্রিয়ায় চাপ (<span class="m">P</span>), সমোষ্ণ প্রক্রিয়ায় তাপমাত্রা (<span class="m">T</span>) এবং সমআয়তন প্রক্রিয়ায় আয়তন (<span class="m">V</span>) স্থির থাকে। অনুরূপভাবে, <strong>রুদ্ধতাপীয় প্রক্রিয়ায় যে রাশিটি ধ্রুবক বা অপরিবর্তিত থাকে, তাকে এনট্রপি (<span class="m">S</span>) বলে।</strong></li>
+      <li><strong>বিশৃঙ্খলার পরিমাপ:</strong> কোনো সিস্টেম যত বেশি বিশৃঙ্খল, তার এনট্রপি তত বেশি। পদার্থের অবস্থার ক্ষেত্রে: <strong>কঠিন &lt; তরল &lt; গ্যাস &lt; প্লাজমা</strong> (বাম থেকে ডানে এনট্রপি <span class="m">S</span> বৃদ্ধি পায়)।</li>
+      <li><strong>গাণিতিক সূত্র ও একক:</strong> পরম এনট্রপি (<span class="m">S</span>) নয়, বরং এনট্রপির পরিবর্তন (<span class="m">&Delta;S</span>) পরিমাপ করা হয়:
+        <span class="m">&Delta;S</span> = <span class="frac"><span class="num"><span class="m">&Delta;Q</span></span><span class="den"><span class="m">T</span></span></span>
+        &nbsp; (যেখানে <span class="m">&Delta;Q</span> = তাপের আদান-প্রদান ও <span class="m">T</span> = পরম তাপমাত্রা)। <strong>SI একক:</strong> <span class="m-norm">J&middot;K<sup>&minus;1</sup></span> (জুল/কেলভিন)।
+      </li>
+      <li><strong>প্রক্রিয়াভেদে এনট্রপি:</strong> প্রত্যাবর্তী প্রক্রিয়ায় <span class="m">&Delta;S</span> = 0 এবং অপ্রত্যাবর্তী (স্বতঃস্ফূর্ত) প্রক্রিয়ায় <span class="m">&Delta;S</span> &gt; 0। স্বতঃস্ফূর্তভাবে তাপ সেই দিকেই প্রবাহিত হয় যেদিকে এনট্রপি বৃদ্ধি পায় (যেমন: গরম বস্তু হতে ঠান্ডা বস্তুতে)।</li>
+    </ul>
+  </div>
+
+  <div class="question-heading" style="margin: 8px 0 6px 0;">প্রশ্ন: এনট্রপির ভৌত তাৎপর্য (Physical Significance of Entropy) আলোচনা করো?</div>
+
+  <p style="margin: 0 0 6px 0; font-size: 11pt;">
+    এন্ট্রপি একটি ভৌত রাশি এবং তাপগতিবিদ্যায় এনট্রপি খুবই গুরুত্বপূর্ণ একটি রাশি। এর প্রধান কয়েকটি তাৎপর্য নিচে উল্লেখ করা হলো <em>(পরীক্ষায় যেকোনো ৪–৫টি পয়েন্ট লিখলেই চলবে)</em>:
+  </p>
+
+  <table class="diff-table" style="font-size: 10.6pt;">
+    <thead>
+      <tr>
+        <th style="width: 50px;">ক্রমিক</th>
+        <th>এন্ট্রপির ভৌত তাৎপর্য</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">১</td>
+        <td>এন্ট্রপি একটি বাস্তব ভৌত রাশি যা তাপের পরিবর্তনের (<span class="m">&Delta;Q</span>) সাথে পরম তাপমাত্রার (<span class="m">T</span>) অনুপাত (<span class="m">&Delta;Q</span>/<span class="m">T</span>) দ্বারা পরিমাপ করা হয়।</td>
+      </tr>
+      <tr>
+        <td class="num">২</td>
+        <td>এটি চাপ, আয়তন, তাপমাত্রা, অভ্যন্তরীণ শক্তি, চুম্বকণ ইত্যাদির মতো কোনো বস্তুর <strong>অবস্থা</strong> প্রকাশ করে।</td>
+      </tr>
+      <tr>
+        <td class="num">৩</td>
+        <td>এটি বস্তুর তাপীয় ধর্ম প্রকাশ করে যা <strong>তাপ সঞ্চালনের দিক</strong> নির্দেশ করে (যেদিকে এনট্রপি বাড়ে, তাপ সেদিকে প্রবাহিত হয়)।</td>
+      </tr>
+      <tr>
+        <td class="num">৪</td>
+        <td>এটি বস্তুর তাপগতীয় অবস্থা নির্ধারণে সহায়তা করে।</td>
+      </tr>
+      <tr>
+        <td class="num">৫</td>
+        <td>এন্ট্রপি বস্তু বা সিস্টেমের <strong>বিশৃঙ্খলার পরিমাপ নির্দেশক</strong>। বস্তুর এনট্রপির বৃদ্ধি তার শৃঙ্খল অবস্থা হতে বিশৃঙ্খল অবস্থার দিকে ধাবিত করে (<span class="m">S</span> &uarr; &rArr; বিশৃঙ্খলা &uarr;)।</td>
+      </tr>
+      <tr>
+        <td class="num">৬</td>
+        <td>এন্ট্রপি একটি <strong>পরিসাংখ্যিক রাশি</strong>। একে বাস্তব ভৌত রাশি দ্বারা প্রকাশ করা যায় না।</td>
+      </tr>
+      <tr>
+        <td class="num">৭</td>
+        <td>এন্ট্রপির কোনো <strong>স্পর্শীয় অনুভূতি</strong> নেই (স্পর্শ করে কোনো বস্তুর এনট্রপি অনুভব করা যায় না)।</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ==================== PAGE 6: CLASS 5 ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 8px 14px; margin-bottom: 10px;">
+    <div class="class-title">ক্লাস ৫ — কার্ণো চক্র একটি প্রত্যাবর্তক চক্র / প্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি স্থির থাকে</div>
+    <p class="class-link">টপিক: পূর্ণ চক্রে এন্ট্রপির পরিবর্তন শূন্য (&Delta;S = 0)</p>
+  </div>
+
+  <div class="question-heading" style="margin: 8px 0 6px 0;">প্রশ্ন: দেখাও যে, কার্ণো চক্র একটি প্রত্যাবর্তক চক্র? অথবা, দেখাও যে প্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি স্থির থাকে।</div>
+
+  <div class="two-col" style="margin-bottom: 6px;">
+    <div class="text-col" style="font-size: 11pt; line-height: 1.52;">
+      <p style="margin: 0 0 6px 0;">
+        <strong>উত্তর:</strong> মনে করি, <span class="m-norm">ABCD</span> একটি কার্ণো চক্র। এতে দুটি সমোষ্ণ রেখা <span class="m-norm">AB</span> ও <span class="m-norm">CD</span> এবং দুটি রুদ্ধতাপীয় রেখা <span class="m-norm">BC</span> ও <span class="m-norm">AD</span> রয়েছে। <span class="m-norm">AB</span> ও <span class="m-norm">CD</span> রেখার তাপমাত্রা যথাক্রমে <span class="m">T</span><sub>1</sub> এবং <span class="m">T</span><sub>2</sub>।
+      </p>
+      <p style="margin: 0 0 4px 0;">
+        <strong>(ক)</strong> মনে করি, <span class="m-norm">AB</span> রেখায় <span class="m">T</span><sub>1</sub> তাপমাত্রায় শোষিত তাপ <span class="m">Q</span><sub>1</sub>। অতএব কার্যরত বস্তুর এন্ট্রপি পরিবর্তন,
+        &nbsp; <span class="m">&Delta;S</span><sub>AB</sub> = <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>
+      </p>
+      <p style="margin: 0 0 4px 0;">
+        <strong>(খ)</strong> <span class="m-norm">BC</span> রুদ্ধতাপীয় রেখা ফলে এন্ট্রপির কোনো পরিবর্তন হয় না। এতে বস্তুর তাপমাত্রা <span class="m">T</span><sub>1</sub> থেকে <span class="m">T</span><sub>2</sub>-তে নামে। অর্থাৎ,
+        &nbsp; <span class="m">&Delta;S</span><sub>BC</sub> = 0
+      </p>
+    </div>
+    <div class="fig-col" style="padding: 6px; flex: 0.78;">
+      <svg viewBox="0 0 260 190" width="100%" height="155" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-c5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+          <marker id="arr-c5b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+          </marker>
+        </defs>
+        <line x1="30" y1="168" x2="245" y2="168" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr-c5)" />
+        <line x1="30" y1="168" x2="30" y2="14" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr-c5)" />
+        <text x="15" y="22" font-size="13" font-style="italic" font-weight="bold" fill="#0c4b52">P</text>
+        <text x="238" y="181" font-size="13" font-style="italic" font-weight="bold" fill="#0c4b52">V</text>
+        <text x="17" y="181" font-size="12" font-weight="bold" fill="#334155">O</text>
+
+        <path d="M 65 42 Q 112 68 168 78" fill="none" stroke="#0c4b52" stroke-width="2" />
+        <path d="M 168 78 Q 186 114 204 140" fill="none" stroke="#0c4b52" stroke-width="2" />
+        <path d="M 204 140 Q 140 132 95 116" fill="none" stroke="#0c4b52" stroke-width="2" />
+        <path d="M 95 116 Q 78 82 65 42" fill="none" stroke="#0c4b52" stroke-width="2" />
+
+        <!-- Q1 entering AB -->
+        <line x1="115" y1="24" x2="115" y2="62" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-c5b)" />
+        <text x="122" y="38" font-size="11.5" font-weight="bold" fill="#2563eb">Q₁</text>
+        <text x="140" y="65" font-size="11" font-style="italic" font-weight="bold" fill="#c96a1c">T₁</text>
+
+        <!-- Q2 leaving CD -->
+        <line x1="150" y1="132" x2="150" y2="162" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-c5b)" />
+        <text x="157" y="156" font-size="11.5" font-weight="bold" fill="#2563eb">Q₂</text>
+        <text x="120" y="148" font-size="11" font-style="italic" font-weight="bold" fill="#c96a1c">T₂</text>
+
+        <circle cx="65" cy="42" r="3" fill="#c96a1c" />
+        <circle cx="168" cy="78" r="3" fill="#c96a1c" />
+        <circle cx="204" cy="140" r="3" fill="#c96a1c" />
+        <circle cx="95" cy="116" r="3" fill="#c96a1c" />
+        <text x="53" y="38" font-size="11" font-weight="bold">A</text>
+        <text x="174" y="76" font-size="11" font-weight="bold">B</text>
+        <text x="208" y="145" font-size="11" font-weight="bold">C</text>
+        <text x="80" y="124" font-size="11" font-weight="bold">D</text>
+      </svg>
+      <div class="fig-caption">চিত্র: কার্ণো চক্রে তাপের আদান-প্রদান</div>
+    </div>
+  </div>
+
+  <p style="margin: 2px 0 4px 0; font-size: 11pt;">
+    <strong>(গ)</strong> <span class="m-norm">CD</span> লাইনে <span class="m">T</span><sub>2</sub> তাপমাত্রায় <span class="m">Q</span><sub>2</sub> পরিমাণ তাপ বর্জিত হয়, ফলে এন্ট্রপি কমে যায়।
+    &nbsp; <span class="m">&Delta;S</span><sub>CD</sub> = &minus;<span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span>
+  </p>
+  <p style="margin: 2px 0 8px 0; font-size: 11pt;">
+    <strong>(ঘ)</strong> <span class="m-norm">DA</span> রুদ্ধতাপীয় রেখা ফলে এন্ট্রপির কোনো পরিবর্তন হয় না; কেবল তাপমাত্রা <span class="m">T</span><sub>2</sub> থেকে <span class="m">T</span><sub>1</sub> হয়ে যায়। অর্থাৎ,
+    &nbsp; <span class="m">&Delta;S</span><sub>DA</sub> = 0
+  </p>
+
+  <div class="math-block" style="margin: 6px 0; padding: 8px 14px; line-height: 1.85; font-size: 11.4pt;">
+    <div class="math-row">
+      <span>&there4; পূর্ণ চক্রে এন্ট্রপির পরিবর্তন, &nbsp; <span class="m">&Delta;S</span> = <span class="m">&Delta;S</span><sub>AB</sub> + <span class="m">&Delta;S</span><sub>BC</sub> + <span class="m">&Delta;S</span><sub>CD</sub> + <span class="m">&Delta;S</span><sub>DA</sub></span>
+    </div>
+    <div class="math-row" style="padding-left: 175px;">
+      <span>= <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> + 0 &minus; <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> + 0</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; padding-left: 145px;">
+      <span>&there4; <span class="m">&Delta;S</span> = <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> &minus; <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span></span>
+      <span class="eq-num">——— (১)</span>
+    </div>
+  </div>
+
+  <p style="margin: 6px 0 4px 0; font-size: 11pt;">
+    কিন্তু পরম তাপমাত্রা স্কেলে, &nbsp; <span class="frac"><span class="num"><span class="m">Q</span></span><span class="den"><span class="m">T</span></span></span> = ধ্রুবক।
+  </p>
+
+  <div class="math-block" style="margin: 4px 0; padding: 7px 14px; line-height: 1.75; font-size: 11.4pt;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>&there4; <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> = <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span></span>
+      <span class="eq-num">——— (২)</span>
+    </div>
+    <div style="margin-top: 4px;">
+      সমীকরণ (১)-এ মান বসিয়ে পাই: &nbsp;
+      <span class="m">&Delta;S</span> = <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> &minus; <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> = 0
+      &nbsp;&nbsp;&rArr;&nbsp;&nbsp;
+      <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = 0
+      &nbsp;&nbsp;&rArr;&nbsp;&nbsp;
+      <strong><span class="m">S</span><sub>2</sub> = <span class="m">S</span><sub>1</sub></strong>
+    </div>
+  </div>
+
+  <div class="highlight-box" style="padding: 8px 14px; margin: 8px 0 0 0; font-size: 10.8pt; line-height: 1.55;">
+    <div class="highlight-title" style="margin-bottom: 2px;">উপসংহার:</div>
+    <ul style="padding-left: 18px; margin: 2px 0;">
+      <li><strong>প্রথম প্রশ্নের জন্য:</strong> যেহেতু পূর্ণ চক্রে এন্ট্রপির পরিবর্তন শূন্য (<span class="m">&Delta;S</span> = 0), সুতরাং কার্ণো চক্র একটি <strong>প্রত্যাবর্তক চক্র</strong>।</li>
+      <li><strong>দ্বিতীয় প্রশ্নের জন্য:</strong> যেহেতু <span class="m">S</span><sub>2</sub> = <span class="m">S</span><sub>1</sub>, অতএব <strong>প্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি স্থির থাকে</strong> (এন্ট্রপির কোনো পরিবর্তন হয় না)। <strong>(প্রমাণিত)</strong></li>
+    </ul>
+  </div>
+
+  <!-- ==================== PAGE 7: CLASS 5 (PART 2) ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 8px 14px; margin-bottom: 10px;">
+    <div class="class-title">ক্লাস ৬ — অপ্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি বৃদ্ধি পায়</div>
+    <p class="class-link">টপিক: অপ্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি নির্ণয় ও এন্ট্রপি বৃদ্ধির সূত্র</p>
+  </div>
+
+  <div class="question-heading" style="margin: 8px 0 6px 0;">প্রশ্ন: দেখাও যে, অপ্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি বৃদ্ধি পায়? অথবা, এন্ট্রপি বৃদ্ধির সূত্র ব্যাখ্যা করো।</div>
+
+  <div class="two-col" style="margin-bottom: 6px;">
+    <div class="text-col" style="font-size: 11pt; line-height: 1.55;">
+      <p style="margin: 0 0 6px 0;">
+        <strong>উত্তর:</strong> ধরি, একটি অপ্রত্যাবর্তী ইঞ্জিন <span class="m">T</span><sub>1</sub> তাপমাত্রার তাপ উৎস থেকে <span class="m">Q</span><sub>1</sub> পরিমাণ তাপ গ্রহণ করে <span class="m">T</span><sub>2</sub> তাপমাত্রার তাপ গ্রাহকে <span class="m">Q</span><sub>2</sub> পরিমাণ তাপ বর্জন করে (চিত্র-১)।
+      </p>
+      <p style="margin: 0 0 6px 0;">
+        সুতরাং, অপ্রত্যাবর্তী ইঞ্জিনটির কর্মদক্ষতা:
+        &nbsp; <em>(অপ্রত্যাবর্তী ইঞ্জিনের ক্ষেত্রে কর্মদক্ষতা <span class="m">Q</span> দ্বারা লিখতে হয়)</em>
+      </p>
+      <div class="math-block" style="margin: 4px 0; padding: 6px 12px; line-height: 1.7; display: flex; justify-content: space-between; align-items: center;">
+        <span><span class="m">&eta;</span> = 1 &minus; <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub></span></span></span>
+        <span class="eq-num">——— (১)</span>
+      </div>
+      <p style="margin: 6px 0 4px 0;">
+        আবার, একই তাপমাত্রা পরিসরে কোনো প্রত্যাবর্তী ইঞ্জিন কার্যকর থাকলে সেটির কর্মদক্ষতা হবে:
+      </p>
+      <div class="math-block" style="margin: 4px 0; padding: 6px 12px; line-height: 1.7; display: flex; justify-content: space-between; align-items: center;">
+        <span><span class="m">&eta;</span>&prime; = 1 &minus; <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span></span>
+        <span class="eq-num">——— (২)</span>
+      </div>
+    </div>
+    <div class="fig-col" style="padding: 6px; flex: 0.72;">
+      <svg viewBox="0 0 210 190" width="100%" height="168" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr-c5p2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0c4b52" />
+          </marker>
+        </defs>
+        <!-- Sink at top (matching teacher's whiteboard) -->
+        <polygon points="35,10 175,10 160,36 50,36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6" />
+        <text x="105" y="27" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e3a8a">তাপ গ্রাহক, T₂</text>
+
+        <!-- Q2 arrow up -->
+        <line x1="105" y1="68" x2="105" y2="38" stroke="#0c4b52" stroke-width="1.8" marker-end="url(#arr-c5p2)" />
+        <text x="115" y="57" font-size="11.5" font-weight="bold" fill="#0c4b52">Q₂</text>
+
+        <!-- System circle -->
+        <circle cx="105" cy="94" r="24" fill="#ecfeff" stroke="#0c4b52" stroke-width="2" />
+        <text x="105" y="98" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0c4b52">সিস্টেম</text>
+
+        <!-- Q1 arrow up -->
+        <line x1="105" y1="150" x2="105" y2="120" stroke="#0c4b52" stroke-width="1.8" marker-end="url(#arr-c5p2)" />
+        <text x="115" y="139" font-size="11.5" font-weight="bold" fill="#0c4b52">Q₁</text>
+
+        <!-- Source at bottom -->
+        <polygon points="50,152 160,152 175,178 35,178" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" />
+        <text x="105" y="170" text-anchor="middle" font-size="11" font-weight="bold" fill="#7f1d1d">তাপ উৎস, T₁</text>
+      </svg>
+      <div class="fig-caption">চিত্র-১: অপ্রত্যাবর্তী তাপ ইঞ্জিন</div>
+    </div>
+  </div>
+
+  <p style="margin: 4px 0; font-size: 11pt;">
+    <strong>কার্নোর উপপাদ্য অনুসারে:</strong> প্রত্যাবর্তী ইঞ্জিনের কর্মদক্ষতা অপ্রত্যাবর্তী ইঞ্জিনের চেয়ে বেশি হবে; অর্থাৎ <strong><span class="m">&eta;</span>&prime; &gt; <span class="m">&eta;</span></strong>।
+  </p>
+
+  <div class="math-block" style="margin: 4px 0; padding: 8px 14px; line-height: 1.85; font-size: 11.2pt;">
+    <div>
+      বা, &nbsp; 1 &minus; <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>
+      &gt; 1 &minus; <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub></span></span>
+      &nbsp;&nbsp;&rArr;&nbsp;&nbsp;
+      &minus;<span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>
+      &gt; &minus;<span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub></span></span>
+    </div>
+    <div style="margin-top: 4px;">
+      &rArr; <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>
+      &lt; <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub></span></span>
+      &nbsp; <em>(উভয় পক্ষকে &minus;1 দ্বারা গুণ করে অসমতার চিহ্ন পরিবর্তন করে)</em>
+      &nbsp;&nbsp;&rArr;&nbsp;&nbsp;
+      <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>
+      &lt; <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px;">
+      <span>
+        &rArr; 0 &lt; <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> &minus; <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>
+      </span>
+      <span class="eq-num">——— (৩)</span>
+    </div>
+  </div>
+
+  <p style="margin: 4px 0; font-size: 11pt;">
+    এখানে, <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> হলো <strong>এন্ট্রপি হ্রাস</strong> এবং <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> হলো <strong>এন্ট্রপি বৃদ্ধি</strong>।
+    অর্থাৎ, <span style="font-size:13pt;">(</span><span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> &minus; <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span><span style="font-size:13pt;">)</span> হলো <strong>নিট এন্ট্রপির পরিবর্তন</strong> (<span class="m">&Delta;S</span>)।
+  </p>
+
+  <div class="final-eq-box" style="margin: 6px 0; padding: 7px 14px;">
+    <span>
+      সমীকরণ (৩) থেকে: &nbsp;&nbsp;
+      <span class="m">&Delta;S</span> = <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> &minus; <span class="frac"><span class="num"><span class="m">Q</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> &gt; 0
+      &nbsp;&nbsp;&rArr;&nbsp;&nbsp;
+      <strong><span class="m">&Delta;S</span> &gt; 0</strong>
+    </span>
+    <span class="eq-num">——— (প্রমাণিত)</span>
+  </div>
+
+  <div class="highlight-box" style="padding: 8px 14px; margin: 6px 0 0 0; font-size: 10.6pt; line-height: 1.52;">
+    <div class="highlight-title" style="margin-bottom: 2px;">সিদ্ধান্ত ও এন্ট্রপি বৃদ্ধির সূত্র:</div>
+    অর্থাৎ, <strong>অপ্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি বৃদ্ধি পায়</strong> (<span class="m">&Delta;S</span> &gt; 0)। জগতে সংঘটিত অধিকাংশ প্রাকৃতিক প্রক্রিয়াই অপ্রত্যাবর্তী প্রক্রিয়া, এবং প্রতিটি অপ্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি বৃদ্ধি পায়। সুতরাং সমগ্র জগতের এন্ট্রপি দিন দিন বৃদ্ধি পাচ্ছে—একেই <strong>এন্ট্রপি বৃদ্ধির সূত্র</strong> বলে।
+  </div>
+
+  <!-- ==================== PAGE 8: CLASS 7 (PART A & B) ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 8px 14px; margin-bottom: 8px;">
+    <div class="class-title">ক্লাস ৭ — আদর্শ গ্যাসের এন্ট্রপি পরিবর্তনের রাশিমালা</div>
+    <p class="class-link">টপিক: T-V, P-V, P-T ও m ভরের বস্তুর এন্ট্রপি পরিবর্তন</p>
+  </div>
+
+  <div class="highlight-box" style="padding: 7px 12px; margin: 4px 0 8px 0; font-size: 10.3pt; line-height: 1.45;">
+    <div class="highlight-title" style="margin-bottom: 2px;">যে যেভাবে প্রশ্ন আসতে পারে (সবগুলোর মূল সমাধান একই):</div>
+    <ol style="padding-left: 18px; margin: 2px 0;">
+      <li>আদর্শ গ্যাসের (<span class="m">n</span> মোল / <span class="m">m</span> ভরের) জন্য এন্ট্রপি পরিবর্তনের রাশিমালা প্রতিপাদন করো?</li>
+      <li><strong>তাপমাত্রা ও আয়তনের (<span class="m">T, V</span>)</strong> অথবা <strong>চাপ ও আয়তনের (<span class="m">P, V</span>)</strong> অথবা <strong>চাপ ও তাপমাত্রার (<span class="m">P, T</span>)</strong> সাহায্যে এন্ট্রপি পরিবর্তনের সমীকরণ নির্ণয় করো?</li>
+      <li><span class="m">m</span> ভর এবং <span class="m">C</span> ধ্রুবক আপেক্ষিক তাপবিশিষ্ট কোনো বস্তুকে <span class="m">T</span><sub>1</sub> থেকে <span class="m">T</span><sub>2</sub> তাপমাত্রায় নিলে দেখাও যে, <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">mC</span> ln(<span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub>)।</li>
+    </ol>
+  </div>
+
+  <div class="question-heading" style="margin: 6px 0 4px 0;">(১) তাপমাত্রা ও আয়তনের (<span class="m">T, V</span>) সাহায্যে এন্ট্রপির পরিবর্তন:</div>
+  <p style="margin: 0 0 6px 0; font-size: 10.8pt; line-height: 1.5;">
+    মনে করি, একটি সিস্টেমে <span class="m">n</span> মোল আদর্শ গ্যাস আছে যার প্রাথমিক চাপ, আয়তন ও তাপমাত্রা যথাক্রমে <span class="m">P</span><sub>1</sub>, <span class="m">V</span><sub>1</sub> এবং <span class="m">T</span><sub>1</sub>। গ্যাসটিতে <span class="m">dQ</span> পরিমাণ তাপ প্রয়োগ করলে অভ্যন্তরীণ শক্তির পরিবর্তন <span class="m">dU</span> ও কৃতকাজ <span class="m">dW</span> হয় এবং গ্যাসের চূড়ান্ত তাপমাত্রা, আয়তন ও চাপ যথাক্রমে <span class="m">T</span><sub>2</sub>, <span class="m">V</span><sub>2</sub> ও <span class="m">P</span><sub>2</sub> হয়।
+  </p>
+
+  <div class="math-block" style="margin: 4px 0; padding: 7px 12px; line-height: 1.75; font-size: 10.8pt;">
+    <div>&there4; তাপগতিবিদ্যার ১ম সূত্রানুসারে: &nbsp; <span class="m">dQ</span> = <span class="m">dU</span> + <span class="m">dW</span> &nbsp;&rArr;&nbsp; <span class="m">T dS</span> = <span class="m">nC</span><sub>V</sub> <span class="m">dT</span> + <span class="m">P dV</span> &nbsp; <em>[&there4; <span class="m">dQ</span>=<span class="m">T dS</span>, <span class="m">dU</span>=<span class="m">nC</span><sub>V</sub><span class="m">dT</span>, <span class="m">dW</span>=<span class="m">P dV</span>]</em></div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
+      <span>উভয় পক্ষকে <span class="m">T</span> দ্বারা ভাগ করে: &nbsp; <span class="m">dS</span> = <span class="m">nC</span><sub>V</sub> <span class="frac"><span class="num"><span class="m">dT</span></span><span class="den"><span class="m">T</span></span></span> + <span class="frac"><span class="num"><span class="m">P</span></span><span class="den"><span class="m">T</span></span></span> <span class="m">dV</span></span>
+      <span class="eq-num">——— (১)</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
+      <span>আমরা জানি, <span class="m">PV</span> = <span class="m">nRT</span> &nbsp;&rArr;&nbsp; <span class="frac"><span class="num"><span class="m">P</span></span><span class="den"><span class="m">T</span></span></span> = <span class="frac"><span class="num"><span class="m">nR</span></span><span class="den"><span class="m">V</span></span></span></span>
+      <span class="eq-num">——— (২)</span>
+    </div>
+    <div style="margin-top: 2px;">
+      (২)-এর মান (১)-এ বসিয়ে: &nbsp; <span class="m">dS</span> = <span class="m">nC</span><sub>V</sub> <span class="frac"><span class="num"><span class="m">dT</span></span><span class="den"><span class="m">T</span></span></span> + <span class="m">nR</span> <span class="frac"><span class="num"><span class="m">dV</span></span><span class="den"><span class="m">V</span></span></span>
+    </div>
+    <div style="margin-top: 4px;">
+      উভয় পক্ষে নিজ নিজ চলকের সাপেক্ষে সমাকলন করে: &nbsp;
+      &int;<sub><span class="m">S</span><sub>1</sub></sub><sup><span class="m">S</span><sub>2</sub></sup> <span class="m">dS</span> = <span class="m">nC</span><sub>V</sub> &int;<sub><span class="m">T</span><sub>1</sub></sub><sup><span class="m">T</span><sub>2</sub></sup> <span class="frac"><span class="num"><span class="m">dT</span></span><span class="den"><span class="m">T</span></span></span> + <span class="m">nR</span> &int;<sub><span class="m">V</span><sub>1</sub></sub><sup><span class="m">V</span><sub>2</sub></sup> <span class="frac"><span class="num"><span class="m">dV</span></span><span class="den"><span class="m">V</span></span></span>
+    </div>
+    <div style="margin-top: 2px;">
+      &rArr; <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">nC</span><sub>V</sub> [ln <span class="m">T</span>]<sub><span class="m">T</span><sub>1</sub></sub><sup><span class="m">T</span><sub>2</sub></sup> + <span class="m">nR</span> [ln <span class="m">V</span>]<sub><span class="m">V</span><sub>1</sub></sub><sup><span class="m">V</span><sub>2</sub></sup> = <span class="m">nC</span><sub>V</sub> (ln <span class="m">T</span><sub>2</sub> &minus; ln <span class="m">T</span><sub>1</sub>) + <span class="m">nR</span> (ln <span class="m">V</span><sub>2</sub> &minus; ln <span class="m">V</span><sub>1</sub>)
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px; font-weight: 600;">
+      <span>&there4; <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">nC</span><sub>V</sub> ln <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> + <span class="m">nR</span> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span></span>
+      <span class="eq-num">——— (৩) &nbsp; [T ও V-এর সাহায্যে]</span>
+    </div>
+  </div>
+
+  <div class="question-heading" style="margin: 8px 0 4px 0;">(২) <span class="m">m</span> ভরের বস্তুর জন্য <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">mC</span> ln(<span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub>) প্রমাণ:</div>
+  <div class="math-block" style="margin: 4px 0; padding: 6px 12px; line-height: 1.7; font-size: 10.6pt;">
+    <div>
+      মোল সংখ্যা <span class="m">n</span> = <span class="frac"><span class="num"><span class="m">m</span></span><span class="den"><span class="m">M</span></span></span> বসিয়ে পাই: &nbsp;
+      <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="frac"><span class="num"><span class="m">m</span></span><span class="den"><span class="m">M</span></span></span> <span style="font-size:13pt;">(</span> <span class="m">C</span><sub>V</sub> ln <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> + <span class="m">R</span> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span> <span style="font-size:13pt;">)</span>
+    </div>
+    <div>
+      যদি আয়তন স্থির থাকে অর্থাৎ <span class="m">V</span><sub>2</sub> = <span class="m">V</span><sub>1</sub> হয়, তবে ln(<span class="m">V</span><sub>1</sub>/<span class="m">V</span><sub>1</sub>) = ln 1 = 0। এখানে আপেক্ষিক তাপ <span class="m">C</span> = <span class="m">C</span><sub>V</sub>/<span class="m">M</span> ধরলে:
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; font-weight: 600;">
+      <span>&there4; <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">mC</span> ln <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span></span>
+      <span class="eq-num">——— (প্রমাণিত)</span>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 9: CLASS 7 (PART C & D) ==================== -->
+  <div class="page-break"></div>
+
+  <div class="question-heading" style="margin: 0 0 6px 0;">(৩) চাপ ও আয়তনের (<span class="m">P, V</span>) সাহায্যে এন্ট্রপির পরিবর্তন (সমীকরণ ৩ হতে):</div>
+  <div class="math-block" style="margin: 4px 0 10px 0; padding: 8px 12px; line-height: 1.8; font-size: 10.8pt;">
+    <div>
+      আমরা জানি, <span class="m">C</span><sub>P</sub> &minus; <span class="m">C</span><sub>V</sub> = <span class="m">R</span>। সমীকরণ (৩)-এ <span class="m">R</span>-এর মান বসিয়ে পাই:
+    </div>
+    <div>
+      <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">nC</span><sub>V</sub> ln <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> + <span class="m">n</span> (<span class="m">C</span><sub>P</sub> &minus; <span class="m">C</span><sub>V</sub>) ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+      = <span class="m">nC</span><sub>V</sub> ln <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> + <span class="m">nC</span><sub>P</sub> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span> &minus; <span class="m">nC</span><sub>V</sub> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+    </div>
+    <div>
+      = <span class="m">nC</span><sub>V</sub> <span style="font-size:13pt;">(</span> ln <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> &minus; ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span> <span style="font-size:13pt;">)</span> + <span class="m">nC</span><sub>P</sub> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+      = <span class="m">nC</span><sub>V</sub> ln <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub><span class="m">V</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub><span class="m">V</span><sub>2</sub></span></span> + <span class="m">nC</span><sub>P</sub> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+    </div>
+    <div style="margin-top: 2px;">
+      গ্যাসের সমন্বয় সূত্র হতে: &nbsp; <span class="frac"><span class="num"><span class="m">P</span><sub>1</sub><span class="m">V</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> = <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> &nbsp;&rArr;&nbsp; <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub><span class="m">V</span><sub>1</sub></span><span class="den"><span class="m">T</span><sub>1</sub><span class="m">V</span><sub>2</sub></span></span> = <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px; font-weight: 600;">
+      <span>&there4; <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">nC</span><sub>V</sub> ln <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span> + <span class="m">nC</span><sub>P</sub> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span></span>
+      <span class="eq-num">——— (৪) &nbsp; [P ও V-এর সাহায্যে]</span>
+    </div>
+  </div>
+
+  <div class="question-heading" style="margin: 8px 0 6px 0;">(৪) চাপ ও তাপমাত্রার (<span class="m">P, T</span>) সাহায্যে এন্ট্রপির পরিবর্তন (সমীকরণ ৪ হতে):</div>
+  <div class="math-block" style="margin: 4px 0 10px 0; padding: 8px 12px; line-height: 1.8; font-size: 10.8pt;">
+    <div>
+      যেহেতু <span class="m">C</span><sub>P</sub> &minus; <span class="m">C</span><sub>V</sub> = <span class="m">R</span> &nbsp;&rArr;&nbsp; <span class="m">C</span><sub>V</sub> = <span class="m">C</span><sub>P</sub> &minus; <span class="m">R</span>। সমীকরণ (৪)-এ <span class="m">C</span><sub>V</sub>-এর মান বসিয়ে পাই:
+    </div>
+    <div>
+      <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">n</span> (<span class="m">C</span><sub>P</sub> &minus; <span class="m">R</span>) ln <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span> + <span class="m">nC</span><sub>P</sub> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+    </div>
+    <div>
+      = <span class="m">nC</span><sub>P</sub> ln <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span> &minus; <span class="m">nR</span> ln <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span> + <span class="m">nC</span><sub>P</sub> ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span>
+      = <span class="m">nC</span><sub>P</sub> <span style="font-size:13pt;">(</span> ln <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span> + ln <span class="frac"><span class="num"><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">V</span><sub>1</sub></span></span> <span style="font-size:13pt;">)</span> &minus; <span class="m">nR</span> ln <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span>
+    </div>
+    <div>
+      = <span class="m">nC</span><sub>P</sub> ln <span style="font-size:13pt;">(</span> <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub><span class="m">V</span><sub>1</sub></span></span> <span style="font-size:13pt;">)</span> &minus; <span class="m">nR</span> ln <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span>
+      &nbsp;&nbsp; <em>[যেহেতু <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub><span class="m">V</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub><span class="m">V</span><sub>1</sub></span></span> = <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span>]</em>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px; font-weight: 600;">
+      <span>&there4; <span class="m">S</span><sub>2</sub> &minus; <span class="m">S</span><sub>1</sub> = <span class="m">nC</span><sub>P</sub> ln <span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> &minus; <span class="m">nR</span> ln <span class="frac"><span class="num"><span class="m">P</span><sub>2</sub></span><span class="den"><span class="m">P</span><sub>1</sub></span></span></span>
+      <span class="eq-num">——— (৫) &nbsp; [P ও T-এর সাহায্যে]</span>
+    </div>
+  </div>
+
+  <div class="highlight-box" style="padding: 8px 12px; margin: 8px 0 0 0; font-size: 10.4pt; line-height: 1.5;">
+    <div class="highlight-title" style="margin-bottom: 3px;">পরীক্ষায় প্রশ্নের ধরন ও নম্বর অনুযায়ী উত্তর নির্দেশিকা:</div>
+    <ul style="padding-left: 18px; margin: 2px 0;">
+      <li><strong>কম নম্বর (খ-বিভাগ) বা নির্দিষ্ট চলক উল্লেখ থাকলে:</strong> শুধুমাত্র <span class="m">T</span>-<span class="m">V</span> চাইলে সমীকরণ (৩) পর্যন্ত; <span class="m">P</span>-<span class="m">V</span> চাইলে সমীকরণ (৪) পর্যন্ত; <span class="m">P</span>-<span class="m">T</span> চাইলে সমীকরণ (৫) পর্যন্ত লিখতে হবে।</li>
+      <li><strong>বেশি নম্বর (গ-বিভাগ, ১০ নম্বর) ও কোনো চলক উল্লেখ না থাকলে:</strong> সমীকরণ (৩) ও (৪) (এবং চাইলে ৫) পর্যন্ত সম্পূর্ণ প্রতিপাদন লিখতে হবে।</li>
+      <li><strong>ভর (<span class="m">m</span>) উল্লেখ থাকলে:</strong> প্রতিটি চূড়ান্ত সমীকরণে <span class="m">n</span>-এর পরিবর্তে <span class="frac"><span class="num"><span class="m">m</span></span><span class="den"><span class="m">M</span></span></span> বসাতে হবে।</li>
+    </ul>
+  </div>
+
+  <!-- ==================== PAGE 10: CLAUSIUS-CLAPEYRON ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 8px 14px; margin-bottom: 10px;">
+    <div class="class-title">অতিরিক্ত প্রস্তুতি (গ-বিভাগ) — ক্লসিয়াস-ক্ল্যাপেরন সমীকরণ</div>
+    <p class="class-link">কোর্স কোড: 212705 | টপিক: ক্লসিয়াস-ক্ল্যাপেরন সমীকরণ প্রতিপাদন এবং গলনাঙ্ক ও স্ফুটনাঙ্কের ওপর চাপের প্রভাব</p>
+  </div>
+
+  <div class="question-heading" style="margin: 6px 0 4px 0;">প্রশ্ন: ক্লসিয়াস-ক্ল্যাপেরন সমীকরণটি প্রতিপাদন করো এবং এর সাহায্যে গলনাঙ্ক ও স্ফুটনাঙ্কের ওপর চাপের প্রভাব ব্যাখ্যা করো।</div>
+
+  <p style="margin: 2px 0 6px 0; font-size: 10.8pt; line-height: 1.52;">
+    <strong>প্রতিপাদন:</strong> ধরি, স্থির তাপমাত্রা <span class="m">T</span> ও চাপে <span class="m">1 kg</span> (বা একক ভরের) কোনো পদার্থের ১ম দশা (আয়তন <span class="m">V</span><sub>1</sub>) থেকে ২য় দশায় (আয়তন <span class="m">V</span><sub>2</sub>) রূপান্তরিত হতে <span class="m">L</span> পরিমাণ সুপ্ততাপ প্রয়োজন হয়।
+  </p>
+
+  <div class="math-block" style="margin: 4px 0 8px 0; padding: 8px 14px; line-height: 1.8; font-size: 10.8pt;">
+    <div>ম্যাক্সওয়েলের দ্বিতীয় তাপগতীয় সম্পর্ক হতে আমরা জানি:</div>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span><span style="font-size:14pt;">(</span><span class="frac"><span class="num">&part;<span class="m">S</span></span><span class="den">&part;<span class="m">V</span></span></span><span style="font-size:14pt;">)</span><sub><span class="m">T</span></sub> = <span style="font-size:14pt;">(</span><span class="frac"><span class="num">&part;<span class="m">P</span></span><span class="den">&part;<span class="m">T</span></span></span><span style="font-size:14pt;">)</span><sub><span class="m">V</span></sub></span>
+      <span class="eq-num">——— (১)</span>
+    </div>
+    <div style="margin-top: 3px;">
+      উভয় পক্ষকে <span class="m">T</span> দ্বারা গুণ করে পাই: &nbsp;
+      <span class="m">T</span> <span style="font-size:14pt;">(</span><span class="frac"><span class="num">&part;<span class="m">S</span></span><span class="den">&part;<span class="m">V</span></span></span><span style="font-size:14pt;">)</span><sub><span class="m">T</span></sub> = <span class="m">T</span> <span style="font-size:14pt;">(</span><span class="frac"><span class="num">&part;<span class="m">P</span></span><span class="den">&part;<span class="m">T</span></span></span><span style="font-size:14pt;">)</span><sub><span class="m">V</span></sub>
+      &nbsp;&rArr;&nbsp;
+      <span style="font-size:14pt;">(</span><span class="frac"><span class="num">&part;<span class="m">Q</span></span><span class="den">&part;<span class="m">V</span></span></span><span style="font-size:14pt;">)</span><sub><span class="m">T</span></sub> = <span class="m">T</span> <span style="font-size:14pt;">(</span><span class="frac"><span class="num">&part;<span class="m">P</span></span><span class="den">&part;<span class="m">T</span></span></span><span style="font-size:14pt;">)</span><sub><span class="m">V</span></sub>
+      &nbsp;&nbsp; <em>[&there4; &part;<span class="m">Q</span> = <span class="m">T</span> &part;<span class="m">S</span>]</em>
+    </div>
+    <div style="margin-top: 3px;">
+      দশা পরিবর্তনের সময় তাপমাত্রা <span class="m">T</span> স্থির থাকলে চাপ <span class="m">P</span> কেবল <span class="m">T</span>-এর ফাংশন হয়। এখানে গৃহীত তাপ &part;<span class="m">Q</span> = <span class="m">L</span> এবং আয়তন পরিবর্তন &part;<span class="m">V</span> = <span class="m">V</span><sub>2</sub> &minus; <span class="m">V</span><sub>1</sub>। সুতরাং:
+    </div>
+    <div style="margin-top: 3px;">
+      <span class="frac"><span class="num"><span class="m">L</span></span><span class="den"><span class="m">V</span><sub>2</sub> &minus; <span class="m">V</span><sub>1</sub></span></span> = <span class="m">T</span> <span class="frac"><span class="num"><span class="m">dP</span></span><span class="den"><span class="m">dT</span></span></span>
+    </div>
+  </div>
+
+  <div class="final-eq-box" style="margin: 6px 0 10px 0; padding: 7px 14px;">
+    <span>
+      &there4; <span class="frac"><span class="num"><span class="m">dP</span></span><span class="den"><span class="m">dT</span></span></span> = <span class="frac"><span class="num"><span class="m">L</span></span><span class="den"><span class="m">T</span>(<span class="m">V</span><sub>2</sub> &minus; <span class="m">V</span><sub>1</sub>)</span></span>
+      &nbsp;&nbsp;অথবা,&nbsp;&nbsp;
+      <span class="frac"><span class="num"><span class="m">dT</span></span><span class="den"><span class="m">dP</span></span></span> = <span class="frac"><span class="num"><span class="m">T</span>(<span class="m">V</span><sub>2</sub> &minus; <span class="m">V</span><sub>1</sub>)</span><span class="den"><span class="m">L</span></span></span>
+    </span>
+    <span class="eq-num">——— (ক্লসিয়াস-ক্ল্যাপেরন সমীকরণ)</span>
+  </div>
+
+  <div class="question-heading" style="margin: 8px 0 4px 0;">গলনাঙ্ক ও স্ফুটনাঙ্কের ওপর চাপের প্রভাব:</div>
+  <table class="diff-table" style="font-size: 10.6pt;">
+    <thead>
+      <tr>
+        <th style="width: 28%;">প্রক্রিয়া</th>
+        <th>চাপের প্রভাবের ব্যাখ্যা</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>১. স্ফুটনাঙ্কের ওপর প্রভাব</strong><br/>(তরল &rarr; বাষ্প)</td>
+        <td>বাষ্পীভবনের সময় বাষ্পের আয়তন তরলের চেয়ে অনেক বেশি হয়, অর্থাৎ <span class="m">V</span><sub>2</sub> &gt; <span class="m">V</span><sub>1</sub> বা (<span class="m">V</span><sub>2</sub> &minus; <span class="m">V</span><sub>1</sub>) ধনাত্মক। ফলে <span class="m">dT</span>/<span class="m">dP</span> &gt; 0 হয়। অর্থাৎ, <strong>চাপ বাড়ালে তরলের স্ফুটনাঙ্ক বৃদ্ধি পায়</strong> এবং চাপ কমালে স্ফুটনাঙ্ক হ্রাস পায় (যেমন: প্রেসার কুকারে দ্রুত রান্না হয়)।</td>
+      </tr>
+      <tr>
+        <td><strong>২. গলনাঙ্কের ওপর প্রভাব</strong><br/>(কঠিন &rarr; তরল)</td>
+        <td>
+          <strong>(ক) আয়তন বৃদ্ধি পেলে (<span class="m">V</span><sub>2</sub> &gt; <span class="m">V</span><sub>1</sub>):</strong> যেমন মোম, ঘি ইত্যাদির ক্ষেত্রে (<span class="m">V</span><sub>2</sub> &minus; <span class="m">V</span><sub>1</sub>) ধনাত্মক হওয়ায় <span class="m">dT</span>/<span class="m">dP</span> &gt; 0। অর্থাৎ <strong>চাপ বাড়ালে গলনাঙ্ক বাড়ে</strong>।<br/>
+          <strong>(খ) আয়তন হ্রাস পেলে (<span class="m">V</span><sub>2</sub> &lt; <span class="m">V</span><sub>1</sub>):</strong> যেমন বরফ, ঢালাই লোহা ইত্যাদির ক্ষেত্রে (<span class="m">V</span><sub>2</sub> &minus; <span class="m">V</span><sub>1</sub>) ঋণাত্মক হওয়ায় <span class="m">dT</span>/<span class="m">dP</span> &lt; 0। অর্থাৎ <strong>চাপ বাড়ালে গলনাঙ্ক কমে</strong> (বরফে পুনঃশিলীভবন ঘটে)।
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ==================== PAGE 11: HEAT CONDUCTION + EQUIVALENCE + CLAUSIUS THEOREM ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 7px 14px; margin-bottom: 8px;">
+    <div class="class-title">অতিরিক্ত প্রস্তুতি — তাপ পরিবহন, বিবৃতির সমতুল্যতা ও ক্লসিয়াসের উপপাদ্য</div>
+  </div>
+
+  <div class="question-heading" style="margin: 4px 0;">১. (গ-বিভাগ) দেখাও যে, <span class="m">T</span><sub>1</sub> থেকে <span class="m">T</span><sub>2</sub> (<span class="m">T</span><sub>1</sub> &gt; <span class="m">T</span><sub>2</sub>) তাপমাত্রায় তাপ পরিবাহিত হলে মোট এনট্রপি বৃদ্ধি পায়:</div>
+  <div class="math-block" style="margin: 4px 0 8px 0; padding: 7px 12px; line-height: 1.7; font-size: 10.6pt;">
+    <div>ধরি, <span class="m">T</span><sub>1</sub> তাপমাত্রার উষ্ণ বস্তু হতে <span class="m">T</span><sub>2</sub> তাপমাত্রার শীতল বস্তুতে (<span class="m">T</span><sub>1</sub> &gt; <span class="m">T</span><sub>2</sub>) <span class="m">Q</span> পরিমাণ তাপ পরিবাহিত হলো।</div>
+    <div>&bull; উষ্ণ বস্তুর এনট্রপি হ্রাস: <span class="m">&Delta;S</span><sub>1</sub> = &minus;<span class="frac"><span class="num"><span class="m">Q</span></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> &nbsp; এবং &nbsp; &bull; শীতল বস্তুর এনট্রপি বৃদ্ধি: <span class="m">&Delta;S</span><sub>2</sub> = +<span class="frac"><span class="num"><span class="m">Q</span></span><span class="den"><span class="m">T</span><sub>2</sub></span></span></div>
+    <div>
+      &there4; মোট এনট্রপি পরিবর্তন, &nbsp; <span class="m">&Delta;S</span> = <span class="m">&Delta;S</span><sub>1</sub> + <span class="m">&Delta;S</span><sub>2</sub> = <span class="frac"><span class="num"><span class="m">Q</span></span><span class="den"><span class="m">T</span><sub>2</sub></span></span> &minus; <span class="frac"><span class="num"><span class="m">Q</span></span><span class="den"><span class="m">T</span><sub>1</sub></span></span> = <span class="m">Q</span> <span style="font-size:13pt;">(</span><span class="frac"><span class="num"><span class="m">T</span><sub>1</sub> &minus; <span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub><span class="m">T</span><sub>2</sub></span></span><span style="font-size:13pt;">)</span>
+    </div>
+    <div>যেহেতু <span class="m">T</span><sub>1</sub> &gt; <span class="m">T</span><sub>2</sub> এবং <span class="m">Q</span> &gt; 0, তাই <strong><span class="m">&Delta;S</span> &gt; 0</strong>। অর্থাৎ তাপ পরিবহনে মোট এনট্রপি বৃদ্ধি পায়। <strong>(প্রমাণিত)</strong></div>
+  </div>
+
+  <div class="question-heading" style="margin: 6px 0 4px 0;">২. (খ-বিভাগ) ক্লসিয়াস ও কেলভিন-প্ল্যাঙ্কের বিবৃতির সমতুল্যতা:</div>
+  <div style="font-size: 10.5pt; line-height: 1.5; margin-bottom: 6px;">
+    দুটি বিবৃতি সমতুল্য প্রমাণ করতে দেখাতে হয় যে, একটি লঙ্ঘিত হলে অপরটিও লঙ্ঘিত হয়:
+    <ul style="padding-left: 18px; margin: 4px 0;">
+      <li><strong>কেলভিন-প্ল্যাঙ্ক লঙ্ঘন &rArr; ক্লসিয়াস লঙ্ঘন:</strong> ধরি, একটি অসম্ভব ইঞ্জিন <span class="m">E</span> একটিমাত্র উৎস (<span class="m">T</span><sub>1</sub>) থেকে <span class="m">Q</span><sub>1</sub> তাপ নিয়ে কোনো তাপ বর্জন না করেই সম্পূর্ণটা কাজে (<span class="m">W</span> = <span class="m">Q</span><sub>1</sub>) রূপান্তর করে। এই কাজ দিয়ে একটি রেফ্রিজারেটর <span class="m">R</span> চালালে সে গ্রাহক (<span class="m">T</span><sub>2</sub>) থেকে <span class="m">Q</span><sub>2</sub> তাপ নিয়ে উৎসে (<span class="m">T</span><sub>1</sub>) <span class="m">Q</span><sub>1</sub>+<span class="m">Q</span><sub>2</sub> তাপ দেবে। নিট ফলাফলে কোনো বাহ্যিক কাজ ছাড়াই শীতল বস্তু (<span class="m">T</span><sub>2</sub>) থেকে উষ্ণ বস্তুতে (<span class="m">T</span><sub>1</sub>) <span class="m">Q</span><sub>2</sub> তাপ স্থানান্তরিত হলো—যা <strong>ক্লসিয়াসের বিবৃতির পরিপন্থী</strong>।</li>
+      <li><strong>ক্লসিয়াস লঙ্ঘন &rArr; কেলভিন-প্ল্যাঙ্ক লঙ্ঘন:</strong> ধরি, একটি অসম্ভব রেফ্রিজারেটর বাহ্যিক কাজ ছাড়াই <span class="m">T</span><sub>2</sub> থেকে <span class="m">T</span><sub>1</sub>-এ <span class="m">Q</span><sub>2</sub> তাপ পাঠায়। এর সাথে একটি সাধারণ ইঞ্জিন যুক্ত করলে যেটি <span class="m">T</span><sub>1</sub> থেকে <span class="m">Q</span><sub>1</sub> তাপ নিয়ে <span class="m">W</span> কাজ করে এবং <span class="m">Q</span><sub>2</sub> তাপ <span class="m">T</span><sub>2</sub>-এ বর্জন করে, তবে নিট ফলাফলে ব্যবস্থাটি শুধু <span class="m">T</span><sub>1</sub> থেকে (<span class="m">Q</span><sub>1</sub> &minus; <span class="m">Q</span><sub>2</sub>) তাপ নিয়ে কোনো তাপ বর্জন না করেই পুরোটা কাজে (<span class="m">W</span>) পরিণত করছে—যা <strong>কেলভিন-প্ল্যাঙ্কের বিবৃতির পরিপন্থী</strong>।</li>
+    </ul>
+  </div>
+
+  <div class="question-heading" style="margin: 6px 0 4px 0;">৩. (খ-বিভাগ) ক্লসিয়াসের উপপাদ্য: যেকোনো প্রত্যাগামী চক্রের জন্য প্রমাণ করো &oint; <span class="m">dQ</span>/<span class="m">T</span> = 0</div>
+  <div class="math-block" style="margin: 4px 0 0 0; padding: 7px 12px; line-height: 1.7; font-size: 10.6pt;">
+    <div>যেকোনো আবদ্ধ প্রত্যাগামী চক্রকে অসংখ্য ক্ষুদ্র ক্ষুদ্র কার্ণো চক্রে বিভক্ত করা যায়। একটি ক্ষুদ্র <span class="m">i</span>-তম কার্ণো চক্রের জন্য:</div>
+    <div>
+      <span class="frac"><span class="num"><span class="m">dQ</span><sub>1<span class="m">i</span></sub></span><span class="den"><span class="m">T</span><sub>1<span class="m">i</span></sub></span></span> = <span class="frac"><span class="num"><span class="m">dQ</span><sub>2<span class="m">i</span></sub></span><span class="den"><span class="m">T</span><sub>2<span class="m">i</span></sub></span></span> &nbsp;&rArr;&nbsp; <span class="frac"><span class="num"><span class="m">dQ</span><sub>1<span class="m">i</span></sub></span><span class="den"><span class="m">T</span><sub>1<span class="m">i</span></sub></span></span> &minus; <span class="frac"><span class="num"><span class="m">dQ</span><sub>2<span class="m">i</span></sub></span><span class="den"><span class="m">T</span><sub>2<span class="m">i</span></sub></span></span> = 0
+      &nbsp;&nbsp; <em>(যেখানে গৃহীত তাপ ধনাত্মক ও বর্জিত তাপ ঋণাত্মক)</em>
+    </div>
+    <div>
+      সকল ক্ষুদ্র চক্রের সমষ্টি নিয়ে সীমা &Delta;<span class="m">Q</span> &rarr; 0 বসালে অভ্যন্তরীণ রুদ্ধতাপীয় পথগুলো পরস্পরকে নাকচ করে দেয় এবং মূল চক্রের সীমানা বরাবর সমাকলন করে পাই:
+      &nbsp; <strong>&oint; <span class="frac"><span class="num"><span class="m">dQ</span></span><span class="den"><span class="m">T</span></span></span> = 0</strong> &nbsp; <strong>(প্রমাণিত)</strong>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 12: SHORT QUESTIONS & DIFFERENCES ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 7px 14px; margin-bottom: 8px;">
+    <div class="class-title">অতিরিক্ত প্রস্তুতি (খ-বিভাগ) — সংক্ষিপ্ত প্রশ্ন ও গুরুত্বপূর্ণ পার্থক্যসমূহ</div>
+  </div>
+
+  <div style="font-size: 10.4pt; line-height: 1.48;">
+    <p style="margin: 3px 0;">
+      <strong>৪. তাপগতীয় তাপমাত্রা স্কেল ও আদর্শ গ্যাস স্কেলের অভিন্নতা:</strong> দুটি তাপধারকের মধ্যে কার্যরত কার্ণো ইঞ্জিনের জন্য <span class="m">Q</span><sub>1</sub>/<span class="m">Q</span><sub>2</sub> = <span class="m">&theta;</span><sub>1</sub>/<span class="m">&theta;</span><sub>2</sub> (তাপগতীয় স্কেল)। আবার আদর্শ গ্যাসের জন্য আমরা প্রমাণ করেছি <span class="m">Q</span><sub>1</sub>/<span class="m">Q</span><sub>2</sub> = <span class="m">T</span><sub>1</sub>/<span class="m">T</span><sub>2</sub>। সুতরাং <span class="m">&theta;</span><sub>1</sub>/<span class="m">&theta;</span><sub>2</sub> = <span class="m">T</span><sub>1</sub>/<span class="m">T</span><sub>2</sub>। উভয় স্কেলের মৌলিক ব্যবধান (যেমন পানির ত্রৈধ বিন্দু 273.16 K) একই ধরলে <strong><span class="m">&theta;</span> = <span class="m">T</span></strong> হয়; অর্থাৎ উভয় স্কেল অভিন্ন।
+    </p>
+    <p style="margin: 4px 0;">
+      <strong>৫. রেফ্রিজারেটরের কার্যসম্পাদন সহগ (<span class="m">K</span>):</strong> শীতল বস্তু (<span class="m">T</span><sub>2</sub>) থেকে <span class="m">Q</span><sub>2</sub> তাপ অপসারণ করে <span class="m">W</span> কাজে উষ্ণ পরিবেশে (<span class="m">T</span><sub>1</sub>) <span class="m">Q</span><sub>1</sub> তাপ বর্জন করলে,
+      <span class="m">K</span> = <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">W</span></span></span> = <span class="frac"><span class="num"><span class="m">Q</span><sub>2</sub></span><span class="den"><span class="m">Q</span><sub>1</sub> &minus; <span class="m">Q</span><sub>2</sub></span></span> = <strong><span class="frac"><span class="num"><span class="m">T</span><sub>2</sub></span><span class="den"><span class="m">T</span><sub>1</sub> &minus; <span class="m">T</span><sub>2</sub></span></span></strong>।
+      সাধারণত (<span class="m">T</span><sub>1</sub> &minus; <span class="m">T</span><sub>2</sub>) &lt; <span class="m">T</span><sub>2</sub> হয় বলে <strong><span class="m">K</span> &gt; 1</strong> হতে পারে। কিন্তু তাপ ইঞ্জিনে <span class="m">&eta;</span> = 1 &minus; <span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub> হওয়ায় (<span class="m">T</span><sub>2</sub> &gt; 0) কর্মদক্ষতা <span class="m">&eta;</span> কখনোই 1 বা তার বেশি হতে পারে না।
+    </p>
+    <p style="margin: 4px 0;">
+      <strong>৬. কার্নো ইঞ্জিনের সীমাবদ্ধতা (কেন কর্মদক্ষতা ১০০% হয় না):</strong> কর্মদক্ষতা <span class="m">&eta;</span> = (1 &minus; <span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub>) &times; 100%। <span class="m">&eta;</span> = 100% হতে হলে তাপ গ্রাহকের তাপমাত্রা <strong><span class="m">T</span><sub>2</sub> = 0 K</strong> (পরম শূন্য) অথবা উৎসের তাপমাত্রা <strong><span class="m">T</span><sub>1</sub> = &infin;</strong> হতে হবে—যা বাস্তবে অর্জন করা অসম্ভব। তাই কোনো ইঞ্জিনের কর্মদক্ষতা ১০০% হতে পারে না।
+    </p>
+    <p style="margin: 4px 0 8px 0;">
+      <strong>৭. জগতের তাপীয় মৃত্যু (Thermal Death):</strong> এনট্রপি বৃদ্ধির নীতি অনুযায়ী স্বতঃস্ফূর্ত প্রক্রিয়ায় জগতের এনট্রপি ক্রমাগত বাড়ছে এবং উচ্চ তাপমাত্রার বস্তু থেকে নিম্ন তাপমাত্রার বস্তুতে তাপ প্রবাহিত হচ্ছে। এভাবে একসময় মহাবিশ্বের সকল বস্তু সম-তাপমাত্রায় পৌঁছাবে এবং এনট্রপি সর্বোচ্চ হবে। তখন তাপকে আর কাজে রূপান্তর করা যাবে না—মহাবিশ্বের এই স্থবির অবস্থাকেই <strong>জগতের তাপীয় মৃত্যু</strong> বলে।
+    </p>
+  </div>
+
+  <div class="question-heading" style="margin: 4px 0;">৮. গুরুত্বপূর্ণ পার্থক্যসমূহ:</div>
+  <table class="diff-table" style="font-size: 10pt; margin-bottom: 8px;">
+    <thead>
+      <tr>
+        <th style="width: 14%;">বিষয়</th>
+        <th style="width: 43%;">এনট্রপি (<span class="m">S</span>)</th>
+        <th style="width: 43%;">এনথালপি (<span class="m">H</span>)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>সংজ্ঞা</strong></td>
+        <td>রুদ্ধতাপীয় প্রক্রিয়ায় যে রাশি স্থির থাকে বা বিশৃঙ্খলার পরিমাপ (<span class="m">dS</span> = <span class="m">dQ</span>/<span class="m">T</span>)।</td>
+        <td>স্থির চাপে কোনো সিস্টেমের মোট তাপীয় শক্তি (<span class="m">H</span> = <span class="m">U</span> + <span class="m">PV</span>)।</td>
+      </tr>
+      <tr>
+        <td><strong>তাৎপর্য ও একক</strong></td>
+        <td>তাপ প্রবাহের দিক ও বিশৃঙ্খলা নির্দেশ করে। একক: <span class="m-norm">J&middot;K<sup>&minus;1</sup></span>।</td>
+        <td>স্থির চাপে তাপের পরিবর্তন (<span class="m">&Delta;H</span> = <span class="m">&Delta;Q</span>) নির্দেশ করে। একক: জুল (<span class="m-norm">J</span>)।</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table class="diff-table" style="font-size: 10pt;">
+    <thead>
+      <tr>
+        <th style="width: 14%;">বিষয়</th>
+        <th style="width: 43%;">তাপ ইঞ্জিন</th>
+        <th style="width: 43%;">রেফ্রিজারেটর</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>কাজের ধরন</strong></td>
+        <td>উচ্চ তাপমাত্রার উৎস থেকে তাপ গ্রহণ করে এবং কিছু অংশ যান্ত্রিক কাজে রূপান্তর করে।</td>
+        <td>বাহ্যিক যান্ত্রিক কাজ ব্যবহার করে নিম্ন তাপমাত্রার স্থান থেকে তাপ শোষণ করে উচ্চ তাপমাত্রায় বর্জন করে।</td>
+      </tr>
+      <tr>
+        <td><strong>দক্ষতা / সহগ</strong></td>
+        <td>কর্মদক্ষতা <span class="m">&eta;</span> = <span class="m">W</span>/<span class="m">Q</span><sub>1</sub> = 1 &minus; <span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub> (সর্বদা &lt; 1)।</td>
+        <td>কার্যসম্পাদন সহগ <span class="m">K</span> = <span class="m">Q</span><sub>2</sub>/<span class="m">W</span> = <span class="m">T</span><sub>2</sub>/(<span class="m">T</span><sub>1</sub>&minus;<span class="m">T</span><sub>2</sub>) (&gt; 1 হতে পারে)।</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ==================== PAGE 13: PART A + MATH TYPES + FORMULAS ==================== -->
+  <div class="page-break"></div>
+
+  <div class="class-box" style="padding: 7px 14px; margin-bottom: 8px;">
+    <div class="class-title">অতিরিক্ত প্রস্তুতি — ক-বিভাগ (১ নম্বর), গাণিতিক সমস্যা ও সূত্রাবলি</div>
+  </div>
+
+  <div class="question-heading" style="margin: 4px 0;">ক-বিভাগের অতি সংক্ষিপ্ত প্রশ্নোত্তর (জ্ঞানমূলক):</div>
+  <div style="font-size: 9.8pt; line-height: 1.44; margin-bottom: 6px;">
+    <ul style="padding-left: 16px; margin: 2px 0;">
+      <li><strong>এনট্রপি:</strong> রুদ্ধতাপীয় প্রক্রিয়ায় সিস্টেমের যে তাপগতীয় ধর্ম স্থির থাকে তাকে এনট্রপি বলে। <strong>SI একক:</strong> <span class="m-norm">J&middot;K<sup>&minus;1</sup></span>, <strong>মাত্রা:</strong> <span class="m-norm">[ML<sup>2</sup>T<sup>&minus;2</sup>&theta;<sup>&minus;1</sup>]</span>।</li>
+      <li><strong>কার্নো চক্র:</strong> দুটি সমোষ্ণ ও দুটি রুদ্ধতাপীয় প্রক্রিয়া নিয়ে গঠিত আদর্শ প্রত্যাগামী চক্রকে কার্নো চক্র বলে।</li>
+      <li><strong>তাপ ইঞ্জিনের কর্মদক্ষতা:</strong> ইঞ্জিন কর্তৃক কৃতকাজ ও গৃহীত তাপের অনুপাতকে কর্মদক্ষতা (<span class="m">&eta;</span>) বলে।</li>
+      <li><strong>কার্যসম্পাদন সহগ (COP / <span class="m">K</span>):</strong> রেফ্রিজারেটর কর্তৃক শীতল স্থান হতে শোষিত তাপ ও প্রদত্ত কাজের অনুপাত।</li>
+      <li><strong>ক্লসিয়াসের বিবৃতি (২য় সূত্র):</strong> বাহ্যিক শক্তির সাহায্য ছাড়া কোনো স্বয়ংক্রিয় যন্ত্রের পক্ষে নিম্ন তাপমাত্রার বস্তু হতে উচ্চ তাপমাত্রার বস্তুতে তাপ স্থানান্তর সম্ভব নয়।</li>
+      <li><strong>কেলভিন-প্ল্যাঙ্কের বিবৃতি (২য় সূত্র):</strong> কোনো তাপ উৎস থেকে তাপ শোষণ করে অবিরাম কাজে রূপান্তর করে এমন ইঞ্জিন নির্মাণ সম্ভব নয়, যা তাপের কিছু অংশ গ্রাহকে বর্জন করে না।</li>
+    </ul>
+  </div>
+
+  <div class="question-heading" style="margin: 4px 0;">গাণিতিক সমস্যার ৪টি ধরন (খ ও গ বিভাগ):</div>
+  <table class="diff-table" style="font-size: 9.7pt; margin-bottom: 8px;">
+    <thead>
+      <tr>
+        <th style="width: 24%;">অংকের ধরন</th>
+        <th>সমাধানের নিয়ম ও ব্যবহৃত সূত্র</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>১. অবস্থার পরিবর্তন</strong><br/>(বরফ &rarr; পানি &rarr; বাষ্প)</td>
+        <td>ধাপে ধাপে এনট্রপি যোগ করতে হয়: বরফ গলনে <span class="m">&Delta;S</span><sub>1</sub> = <span class="m">mL</span><sub>f</sub>/273; পানির তাপমাত্রা 0&deg;C থেকে 100&deg;C-এ উন্নীতকরণে <span class="m">&Delta;S</span><sub>2</sub> = <span class="m">ms</span> ln(373/273); বাষ্পীভবনে <span class="m">&Delta;S</span><sub>3</sub> = <span class="m">mL</span><sub>v</sub>/373। মোট <span class="m">&Delta;S</span> = <span class="m">&Delta;S</span><sub>1</sub> + <span class="m">&Delta;S</span><sub>2</sub> + <span class="m">&Delta;S</span><sub>3</sub>।</td>
+      </tr>
+      <tr>
+        <td><strong>২. কার্নো ইঞ্জিন</strong><br/>(দক্ষতা বৃদ্ধি)</td>
+        <td><span class="m">&eta;</span> = 1 &minus; <span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub> ব্যবহার করে প্রথমে অজানা <span class="m">T</span><sub>1</sub> বা <span class="m">T</span><sub>2</sub> বের করে, নতুন দক্ষতা <span class="m">&eta;</span>&prime; অনুযায়ী উৎসের তাপমাত্রা বৃদ্ধি (<span class="m">T</span><sub>1</sub>&prime;) বা গ্রাহকের তাপমাত্রা হ্রাস (<span class="m">T</span><sub>2</sub>&prime;) নির্ণয় করা হয়।</td>
+      </tr>
+      <tr>
+        <td><strong>৩. তরলের মিশ্রণ</strong><br/>(গরম ও ঠান্ডা পানি)</td>
+        <td>প্রথমে গৃহীত তাপ = বর্জিত তাপ (<span class="m">m</span><sub>1</sub><span class="m">s</span>(<span class="m">T</span>&minus;<span class="m">T</span><sub>1</sub>) = <span class="m">m</span><sub>2</sub><span class="m">s</span>(<span class="m">T</span><sub>2</sub>&minus;<span class="m">T</span>)) থেকে চূড়ান্ত তাপমাত্রা <span class="m">T</span> বের করে, মোট এনট্রপি পরিবর্তন <span class="m">&Delta;S</span> = <span class="m">m</span><sub>1</sub><span class="m">s</span> ln(<span class="m">T</span>/<span class="m">T</span><sub>1</sub>) + <span class="m">m</span><sub>2</sub><span class="m">s</span> ln(<span class="m">T</span>/<span class="m">T</span><sub>2</sub>) নির্ণয় করতে হয়।</td>
+      </tr>
+      <tr>
+        <td><strong>৪. বৈদ্যুতিক তাপ</strong><br/>(রোধকে তড়িৎ প্রবাহ)</td>
+        <td>তড়িৎ প্রবাহে উৎপন্ন তাপ দ্বারা পানির তাপমাত্রা <span class="m">T</span><sub>1</sub> থেকে <span class="m">T</span><sub>2</sub>-এ বাড়লে, পানির এনট্রপির পরিবর্তন <span class="m">&Delta;S</span> = <span class="m">ms</span> ln(<span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub>) সূত্র দিয়ে সরাসরি নির্ণয় করা হয়।</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="question-heading" style="margin: 4px 0;">দ্রুত রিভিশনের জন্য প্রয়োজনীয় সূত্রাবলি:</div>
+  <table class="diff-table" style="font-size: 9.7pt;">
+    <thead>
+      <tr>
+        <th style="width: 38%;">বিষয়ের নাম</th>
+        <th>গাণিতিক সূত্র</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>এনট্রপির পরিবর্তন</td><td><span class="m">dS</span> = <span class="m">dQ</span>/<span class="m">T</span> &nbsp; বা &nbsp; <span class="m">&Delta;S</span> = &int; <span class="m">dQ</span>/<span class="m">T</span></td></tr>
+      <tr><td>অবস্থার পরিবর্তনে এনট্রপি</td><td><span class="m">&Delta;S</span> = <span class="m">mL</span>/<span class="m">T</span> &nbsp; (গলন বা বাষ্পীভবনের ক্ষেত্রে)</td></tr>
+      <tr><td>তাপমাত্রা পরিবর্তনে এনট্রপি</td><td><span class="m">&Delta;S</span> = <span class="m">ms</span> ln(<span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub>)</td></tr>
+      <tr><td>কার্নো ইঞ্জিনের কর্মদক্ষতা</td><td><span class="m">&eta;</span> = 1 &minus; <span class="m">Q</span><sub>2</sub>/<span class="m">Q</span><sub>1</sub> = 1 &minus; <span class="m">T</span><sub>2</sub>/<span class="m">T</span><sub>1</sub></td></tr>
+      <tr><td>রেফ্রিজারেটরের কার্যসম্পাদন সহগ</td><td><span class="m">K</span> = <span class="m">Q</span><sub>2</sub>/(<span class="m">Q</span><sub>1</sub> &minus; <span class="m">Q</span><sub>2</sub>) = <span class="m">T</span><sub>2</sub>/(<span class="m">T</span><sub>1</sub> &minus; <span class="m">T</span><sub>2</sub>) = (1 &minus; <span class="m">&eta;</span>)/<span class="m">&eta;</span></td></tr>
+      <tr><td>ক্লসিয়াস-ক্ল্যাপেরন সমীকরণ</td><td><span class="m">dP</span>/<span class="m">dT</span> = <span class="m">L</span> / [<span class="m">T</span>(<span class="m">V</span><sub>2</sub> &minus; <span class="m">V</span><sub>1</sub>)]</td></tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
